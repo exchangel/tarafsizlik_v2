@@ -43,7 +43,7 @@ function repoUrl() {
   return `https://github.com/${m[1]}/${repo || `${m[1]}.github.io`}`;
 }
 
-/* ---------- rendering ---------- */
+/* rendering */
 
 function renderStatic() {
   document.documentElement.lang = state.lang;
@@ -171,7 +171,7 @@ function render() {
   if (state.openStory) renderStory();
 }
 
-/* ---------- story dialog ---------- */
+/* story dialog */
 
 // prefer the story as it looks in the current window, so the numbers match the
 // card that was tapped. shared links to older stories fall back to all 30 days.
@@ -267,7 +267,7 @@ function toast(message) {
   toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
 }
 
-/* ---------- theme ---------- */
+/* theme */
 
 const darkQuery = matchMedia("(prefers-color-scheme: dark)");
 const currentTheme = () => document.documentElement.dataset.theme || (darkQuery.matches ? "dark" : "light");
@@ -287,7 +287,7 @@ function toggleTheme() {
   renderStatic();
 }
 
-/* ---------- events ---------- */
+/* events */
 
 function bindEvents() {
   document.addEventListener("click", (e) => {
@@ -354,7 +354,7 @@ function bindEvents() {
   });
 }
 
-/* ---------- start ---------- */
+/* start */
 
 async function loadJson(path) {
   const res = await fetch(path);

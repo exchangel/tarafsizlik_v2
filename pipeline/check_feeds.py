@@ -131,7 +131,7 @@ def main():
         name = source["name"]
         if r["status"] != "OK" or (r.get("hours_since_last") or 0) > STALE_HOURS:
             broken += 1
-            name = f"**{name}** ⚠️"
+            name = f"**{name}** (!)"
         lines.append(row(name, source["group"], r))
         time.sleep(0.5)
 

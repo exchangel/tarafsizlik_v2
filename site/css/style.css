@@ -199,7 +199,7 @@ main {
   flex-direction: column;
 }
 .story::backdrop {
-  background: rgb(20 28 23 / 0.6);
+  background: rgb(24 20 20 / 0.6);
 }
 .story-bar {
   display: flex;

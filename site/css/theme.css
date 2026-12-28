@@ -1,13 +1,13 @@
-/* the look all my projects share. a project only changes --pastel. */
+/* the look all my projects share. only the colours differ per project. */
 
 :root {
-  --pastel: #cdcfbe;
-  --paper: #e9ece0;
-  --surface: #f7f8f0;
-  --ink: #1e2a22;
-  --ink-soft: #4a584d;
-  --line: #a9b3a2;
-  --accent: #2c6b4a;
+  --pastel: #dbd2c4;
+  --paper: #eceae6;
+  --surface: #f8f7f4;
+  --ink: #292622;
+  --ink-soft: #57534e;
+  --line: #b2afa8;
+  --accent: #665b49;
   --on-accent: #ffffff;
   --warn: #a5321a;
   --needle: #d8431f;
@@ -23,28 +23,28 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --pastel: #434a3f;
-    --paper: #161c18;
-    --surface: #1e2620;
-    --ink: #e4e9dc;
-    --ink-soft: #a9b5a8;
-    --line: #455147;
-    --accent: #8fd0a8;
-    --on-accent: #122018;
+    --pastel: #4a443a;
+    --paper: #1c1a18;
+    --surface: #252320;
+    --ink: #e9e6e2;
+    --ink-soft: #b4b1ab;
+    --line: #504d48;
+    --accent: #cabda8;
+    --on-accent: #1f1c18;
     --warn: #f0957d;
     --needle: #f0653f;
     color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
-  --pastel: #434a3f;
-  --paper: #161c18;
-  --surface: #1e2620;
-  --ink: #e4e9dc;
-  --ink-soft: #a9b5a8;
-  --line: #455147;
-  --accent: #8fd0a8;
-  --on-accent: #122018;
+  --pastel: #4a443a;
+  --paper: #1c1a18;
+  --surface: #252320;
+  --ink: #e9e6e2;
+  --ink-soft: #b4b1ab;
+  --line: #504d48;
+  --accent: #cabda8;
+  --on-accent: #1f1c18;
   --warn: #f0957d;
   --needle: #f0653f;
   color-scheme: dark;

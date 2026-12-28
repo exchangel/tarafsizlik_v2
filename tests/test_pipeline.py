@@ -23,7 +23,7 @@ def article(link, story=None, published="2026-10-04T18:00:00Z", source="Sözcü"
     return a
 
 
-# ---------- common ----------
+# common
 
 
 @pytest.mark.parametrize(
@@ -67,7 +67,7 @@ def test_irrelevant_spellings():
     assert not is_irrelevant("Merkez Bankası Faiz Kararı")
 
 
-# ---------- fetch ----------
+# fetch
 
 
 def test_find_image_order():
@@ -94,7 +94,7 @@ def test_parse_entry_skips_bad_links():
     assert fetch_news.parse_entry(entry, {"name": "Sabah", "group": "progov"}) is None
 
 
-# ---------- cluster ----------
+# cluster
 
 
 def test_parse_response_strips_fences():
@@ -251,7 +251,7 @@ def test_prompt_contains_headlines_and_tags():
     assert "#DepremVeAfet" in prompt and "Faiz Kararı" in prompt
 
 
-# ---------- build ----------
+# build
 
 SOURCES = [
     {"name": "Sözcü", "group": "opposition", "active": True},
