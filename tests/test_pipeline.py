@@ -1,10 +1,21 @@
 import json
+import sys
 from datetime import datetime, timedelta, timezone
+from types import SimpleNamespace
 
 import pytest
 
 from pipeline import build_site, cluster_news, fetch_news
-from pipeline.common import is_basket, is_http_url, is_irrelevant, parse_date, slugify, unique_slug
+from pipeline.common import (
+    is_basket,
+    is_http_url,
+    is_irrelevant,
+    iso,
+    now_utc,
+    parse_date,
+    slugify,
+    unique_slug,
+)
 
 NOW = datetime(2026, 10, 4, 20, 0, tzinfo=timezone.utc)
 
@@ -339,3 +350,48 @@ def test_nothing_is_published_in_the_future():
     entry = {"title": "Başlık", "link": "https://a.b/c", "published": "Sun, 04 Oct 2099 14:56:01 +0000"}
     out = fetch_news.parse_entry(entry, {"name": "X", "group": "progov"})
     assert parse_date(out["published"]) <= datetime.now(timezone.utc)
+
+
+# when the models are busy
+
+
+class Client:
+    """Stands in for the Gemini client: fails a few times, then answers."""
+
+    def __init__(self, failures):
+        self.failures = failures
+        self.models = self
+
+    def generate_content(self, **_):
+        if self.failures:
+            self.failures -= 1
+            raise RuntimeError("503 UNAVAILABLE")
+        return SimpleNamespace(text="[]")
+
+
+def test_busy_models_are_asked_again_later(monkeypatch):
+    waits = []
+    monkeypatch.setattr(cluster_news.time, "sleep", waits.append)
+    assert cluster_news.ask_model(Client(failures=5), "prompt") == []
+    assert 120 in waits and 480 not in waits
+    assert cluster_news.ask_model(Client(failures=99), "prompt") is None
+
+
+@pytest.mark.parametrize(("hours", "fails"), [(9, False), (30, True)])
+def test_a_missed_run_only_fails_when_the_data_is_old(tmp_path, monkeypatch, hours, fails):
+    articles, pending = tmp_path / "articles.json", tmp_path / "pending.json"
+    updated = iso(now_utc() - timedelta(hours=hours))
+    articles.write_text(json.dumps({"updated": updated, "stories": {}, "articles": []}))
+    pending.write_text(json.dumps([article("a")]))
+    monkeypatch.setattr(cluster_news, "ARTICLES_FILE", articles)
+    monkeypatch.setattr(cluster_news, "PENDING_FILE", pending)
+    monkeypatch.setattr(cluster_news, "ask_model", lambda *_: None)
+    monkeypatch.setitem(sys.modules, "google", SimpleNamespace(genai=SimpleNamespace(Client=Client)))
+    monkeypatch.setattr(Client, "__init__", lambda self, **_: None)
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    if fails:
+        with pytest.raises(SystemExit):
+            cluster_news.main()
+    else:
+        cluster_news.main()
+        assert json.loads(articles.read_text())["updated"] == updated

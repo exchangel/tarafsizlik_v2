@@ -36,6 +36,12 @@ MODELS = [
     "gemini-3.8-flash",
 ]
 
+# minutes to wait before each round.
+WAITS = [0, 2, 8, 20]
+
+# one missed run is no problem, the next one reads the same headlines again.
+MAX_AGE_HOURS = 20
+
 # how far back we look for story titles the model should reuse.
 REUSE_WINDOW_DAYS = 3
 MAX_REUSE_TITLES = 60
@@ -205,11 +211,8 @@ def merge(store, pending, groups, now):
     return new_store, len(added)
 
 
-def ask_model(prompt):
+def ask_once(client, prompt):
     """Groups from the first model that answers with valid JSON, or None."""
-    from google import genai  # imported here so tests don't need the SDK
-
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     for model in MODELS:
         try:
             print(f"Trying {model}...")
@@ -232,6 +235,18 @@ def ask_model(prompt):
     return None
 
 
+def ask_model(client, prompt):
+    """Asks again later when all models are busy, which is usually over after a few minutes."""
+    for wait in WAITS:
+        if wait:
+            print(f"Trying again in {wait} minutes.", flush=True)
+            time.sleep(wait * 60)
+        groups = ask_once(client, prompt)
+        if groups is not None:
+            return groups
+    return None
+
+
 def main():
     if not os.environ.get("GEMINI_API_KEY"):
         sys.exit("GEMINI_API_KEY is not set")
@@ -247,9 +262,17 @@ def main():
         return
 
     print(f"Clustering {len(pending)} headlines...")
-    groups = ask_model(build_prompt(pending, reusable_titles(store, now)))
+    from google import genai  # imported here so tests don't need the SDK
+
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    groups = ask_model(client, build_prompt(pending, reusable_titles(store, now)))
     if groups is None:
-        sys.exit("No model returned usable output. Check the API key, quota and the log above.")
+        updated = parse_date(store.get("updated"))
+        if not updated or now - updated > timedelta(hours=MAX_AGE_HOURS):
+            sys.exit("No model answered and the data is old. Check the API key, quota and the log.")
+        print("::warning::No model answered, the site keeps the news of the last run.")
+        save_json(PENDING_FILE, [])
+        return
 
     store, matched = merge(store, pending, groups, now)
     save_json(ARTICLES_FILE, store)
