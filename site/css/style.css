@@ -362,3 +362,6 @@ footer {
 footer p {
   margin: 0 0 4px;
 }
+footer .made {
+  margin-top: 12px;
+}

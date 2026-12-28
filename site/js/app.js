@@ -149,7 +149,7 @@ function renderFooter() {
   $("#footer").innerHTML = `
     <p>${esc(t().footer.replace("{n}", sourceCount()))}</p>
     <p><i>${esc(t().disclaimer)}</i></p>
-    <p><b>Tarafsızlık Türkiye</b> © 2026${repo ? ` · <a href="${esc(repo)}" target="_blank" rel="noopener">${esc(t().sourceCode)}</a>` : ""}</p>`;
+    <p class="made" lang="en">made by levent berk in dresden${repo ? ` · <a href="${esc(repo)}">code</a>` : ""} · data: ${sourceCount()} news feeds</p>`;
 }
 
 function render() {

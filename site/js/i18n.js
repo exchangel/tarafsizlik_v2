@@ -49,7 +49,6 @@ export const TEXT = {
     status: { sourced: "Kaynaklı", review: "Değerlendirme sürüyor", disputed: "Tartışmalı" },
     footer: "Başlıklar {n} haber sitesinin RSS akışından gelir, Google Gemini ile gruplanır.",
     disclaimer: "Bu site senin hakkında veri toplamaz, çerez kullanmaz. Haberler yayıncılarına aittir.",
-    sourceCode: "Kaynak kodu",
   },
   en: {
     subtitle: "How opposition, independent and pro-government papers in Turkey cover the same story.",
@@ -98,7 +97,6 @@ export const TEXT = {
     status: { sourced: "Sourced", review: "Under review", disputed: "Disputed" },
     footer: "Headlines come from the RSS feeds of {n} news sites and are grouped with Google Gemini.",
     disclaimer: "This site collects nothing about you and sets no cookies. The news belongs to its publishers.",
-    sourceCode: "Source code",
   },
 };
 
