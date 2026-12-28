@@ -5,6 +5,7 @@ working URL. The report ends up in the Actions run summary.
 
     python -m pipeline.check_feeds
 """
+
 import os
 import re
 import time
@@ -18,20 +19,36 @@ from pipeline.common import active_sources
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                  "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
     "Accept": "application/rss+xml, application/xml, text/xml, text/html;q=0.9, */*;q=0.8",
 }
 
-# A feed with no new item for this long gets flagged.
+# a feed with no new item for this long gets flagged.
 STALE_HOURS = 48
 
-# Candidate outlets: homepage plus guessed feed URLs, first one that works wins.
-# The homepage is scanned for <link rel="alternate" type="application/rss+xml">.
+# candidate outlets: homepage plus guessed feed URLs, first one that works wins.
+# the homepage is scanned for <link rel="alternate" type="application/rss+xml">.
 CANDIDATES = {
-    "T24": ["https://t24.com.tr", "https://t24.com.tr/rss/haber/gundem", "https://t24.com.tr/rss/haber/son-dakika"],
-    "Gazete Oksijen": ["https://gazeteoksijen.com", "https://gazeteoksijen.com/rss.xml", "https://gazeteoksijen.com/feed"],
-    "ANKA Haber Ajansı": ["https://ankahaber.net", "https://ankahaber.net/rss.xml", "https://ankahaber.net/feed"],
-    "Nefes": ["https://www.nefes.com.tr", "https://www.nefes.com.tr/rss.xml", "https://www.nefes.com.tr/feed"],
+    "T24": [
+        "https://t24.com.tr",
+        "https://t24.com.tr/rss/haber/gundem",
+        "https://t24.com.tr/rss/haber/son-dakika",
+    ],
+    "Gazete Oksijen": [
+        "https://gazeteoksijen.com",
+        "https://gazeteoksijen.com/rss.xml",
+        "https://gazeteoksijen.com/feed",
+    ],
+    "ANKA Haber Ajansı": [
+        "https://ankahaber.net",
+        "https://ankahaber.net/rss.xml",
+        "https://ankahaber.net/feed",
+    ],
+    "Nefes": [
+        "https://www.nefes.com.tr",
+        "https://www.nefes.com.tr/rss.xml",
+        "https://www.nefes.com.tr/feed",
+    ],
     "Türkiye Gazetesi": ["https://www.turkiyegazetesi.com.tr/rss/son-dakika-haberleri"],
     "Haber7": ["https://i12.haber7.net/sondakika/newsstand/latest.xml"],
     "Takvim": ["https://www.takvim.com.tr/rss/anasayfa"],
@@ -55,7 +72,7 @@ def find_feed_link(page, base):
             href = re.search(r"href\s*=\s*[\"']([^\"']+)", tag, re.I)
             if href:
                 return urljoin(base, href.group(1))
-    # No <link>, try the first thing that looks like a feed URL.
+    # no <link>, try the first thing that looks like a feed URL.
     href = re.search(r"href\s*=\s*[\"']([^\"']*(?:/rss|/feed|\.rss|rss\.xml)[^\"']*)", text, re.I)
     return urljoin(base, href.group(1)) if href else None
 
@@ -63,7 +80,10 @@ def find_feed_link(page, base):
 def check(url, follow=True):
     status, body = fetch(url)
     if status != 200:
-        return {"url": url, "status": f"HTTP {status}" if isinstance(status, int) else f"connection error ({status})"}
+        return {
+            "url": url,
+            "status": f"HTTP {status}" if isinstance(status, int) else f"connection error ({status})",
+        }
 
     feed = feedparser.parse(body)
     if not feed.entries:
@@ -75,8 +95,11 @@ def check(url, follow=True):
         return {"url": url, "status": "empty feed"}
 
     now = datetime.now(timezone.utc)
-    dates = [datetime(*t[:6], tzinfo=timezone.utc)
-             for e in feed.entries if (t := e.get("published_parsed") or e.get("updated_parsed"))]
+    dates = [
+        datetime(*t[:6], tzinfo=timezone.utc)
+        for e in feed.entries
+        if (t := e.get("published_parsed") or e.get("updated_parsed"))
+    ]
     newest = max(dates) if dates else None
     with_image = sum(1 for e in feed.entries if e.get("media_content") or e.get("enclosures"))
     return {
@@ -90,13 +113,17 @@ def check(url, follow=True):
 
 
 def row(name, group, r):
-    return (f"| {name} | {group} | {r['status']} | {r.get('items', '')} | {r.get('last_24h', '')} | "
-            f"{r.get('hours_since_last', '')} | {r.get('images', '')} | {r['url']} |")
+    return (
+        f"| {name} | {group} | {r['status']} | {r.get('items', '')} | {r.get('last_24h', '')} | "
+        f"{r.get('hours_since_last', '')} | {r.get('images', '')} | {r['url']} |"
+    )
 
 
 def main():
-    header = ("| Source | Group | Status | Items | Last 24h | Hours since last | With image | URL |\n"
-              "|---|---|---|---|---|---|---|---|")
+    header = (
+        "| Source | Group | Status | Items | Last 24h | Hours since last | With image | URL |\n"
+        "|---|---|---|---|---|---|---|---|"
+    )
     lines = ["## Current sources", header]
     broken = 0
     for source in active_sources():
@@ -117,12 +144,14 @@ def main():
         lines.append(row(name, "candidate", r))
         time.sleep(0.5)
 
-    report = "\n".join([
-        f"# Feed check ({datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC)",
-        f"Sources with problems: **{broken}**",
-        "",
-        *lines,
-    ])
+    report = "\n".join(
+        [
+            f"# Feed check ({datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC)",
+            f"Sources with problems: **{broken}**",
+            "",
+            *lines,
+        ]
+    )
     print(report)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:

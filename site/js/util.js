@@ -1,9 +1,9 @@
 const ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 
-/** Escape anything that comes from the data before it goes into innerHTML. */
+/** escape anything that comes from the data before it goes into innerHTML. */
 export const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ESCAPES[c]);
 
-/** Only plain http(s) links get through; no javascript: and friends. */
+/** only plain http(s) links get through; no javascript: and friends. */
 export const safeUrl = (url) => (/^https?:\/\/[^\s"'<>]+$/i.test(url || "") ? url : "");
 
 const LOCALE = { tr: "tr-TR", en: "en-GB" };
@@ -14,7 +14,8 @@ export function percent(value, lang) {
 }
 
 export function timeAgo(iso, lang, now = Date.now()) {
-  const minutes = Math.round((Date.parse(iso) - now) / 60000);
+  // a feed with a wrong clock must not say "in 2 hours"
+  const minutes = Math.min(0, Math.round((Date.parse(iso) - now) / 60000));
   const rtf = new Intl.RelativeTimeFormat(LOCALE[lang], { numeric: "auto", style: "short" });
   if (Math.abs(minutes) < 60) return rtf.format(minutes, "minute");
   const hours = Math.round(minutes / 60);

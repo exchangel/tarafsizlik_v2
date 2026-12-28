@@ -2,8 +2,8 @@ name: Update news
 
 on:
   schedule:
-    # 06:15, 14:15, 22:15 UTC = 09:15, 17:15, 01:15 in Turkey.
-    # Quarter past, because runs on the full hour get delayed a lot.
+    # 06:15, 14:15, 22:15 UTC = 09:15, 17:15, 01:15 in turkey.
+    # quarter past, because runs on the full hour get delayed a lot.
     - cron: "15 6,14,22 * * *"
   workflow_dispatch:
 

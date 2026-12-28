@@ -5,24 +5,32 @@ cluster_news.py picks them up.
 
     python -m pipeline.fetch_news
 """
+
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import feedparser
 
 from pipeline.common import (
-    ARTICLES_FILE, PENDING_FILE, active_sources, iso, is_http_url, load_json,
-    now_utc, parse_date, save_json,
+    ARTICLES_FILE,
+    PENDING_FILE,
+    active_sources,
+    is_http_url,
+    iso,
+    load_json,
+    now_utc,
+    parse_date,
+    save_json,
 )
 
-# Some outlets block anything that doesn't look like a browser.
+# some outlets block anything that doesn't look like a browser.
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                  "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 }
 
-# Busy outlets publish far more than this between two runs (8 hours), and
-# anything we miss counts as "didn't cover it". Keep it generous.
+# busy outlets publish far more than this between two runs (8 hours), and
+# anything we miss counts as "didn't cover it". keep it generous.
 PER_FEED_LIMIT = 50
 IMAGE_EXT = (".jpg", ".jpeg", ".png", ".webp")
 
@@ -52,7 +60,18 @@ def entry_date(entry):
     return parse_date(entry.get("published") or entry.get("updated")) or now_utc()
 
 
-def parse_entry(entry, source):
+def clock_error(dates, now):
+    """How far ahead a feed's clock is.
+
+    Some feeds write Turkish time (UTC+3) but label it as UTC. Their newest articles then lie up
+    to three hours in the future.
+    """
+    ahead = max(dates, default=now) - now
+    turkish_time = timedelta(hours=3)
+    return turkish_time if timedelta(minutes=10) < ahead <= turkish_time else timedelta(0)
+
+
+def parse_entry(entry, source, ahead=timedelta(0)):
     link = (entry.get("link") or "").strip()
     title = (entry.get("title") or "").strip()
     if not title or not is_http_url(link):
@@ -61,7 +80,7 @@ def parse_entry(entry, source):
     return {
         "source": source["name"],
         "group": source["group"],
-        "published": iso(entry_date(entry)),
+        "published": iso(min(entry_date(entry) - ahead, now_utc())),
         "title": title,
         "link": link,
         "image": image if is_http_url(image) else "",
@@ -86,8 +105,10 @@ def main():
             continue
 
         count = 0
-        for entry in feed.entries[:PER_FEED_LIMIT]:
-            article = parse_entry(entry, source)
+        entries = feed.entries[:PER_FEED_LIMIT]
+        ahead = clock_error([entry_date(e) for e in entries], now_utc())
+        for entry in entries:
+            article = parse_entry(entry, source, ahead)
             if article and article["link"] not in known:
                 known.add(article["link"])
                 fresh.append(article)

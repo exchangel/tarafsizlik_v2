@@ -1,9 +1,10 @@
 import { GROUPS, findBlindspots, storiesInWindow, summarize, topTags } from "./coverage.js";
 import { GROUP_LABEL, METHOD, TEXT } from "./i18n.js";
-import { blindspotList, storyCard, storyRow, storyView, tagLabel } from "./render.js";
+import { blindspotList, storyLead, storyRow, storyView, tagLabel } from "./render.js";
 import { esc, formatDateTime, safeUrl } from "./util.js";
 
 const WINDOWS = [1, 7, 30];
+const SHOWN = 12; // the rest folds away, a month has over 700 stories
 const $ = (sel) => document.querySelector(sel);
 
 const state = {
@@ -17,7 +18,7 @@ const state = {
   storyGroup: null, // active tab in the dialog on phones
 };
 
-// Whether the open dialog was reached by clicking inside the app. If so,
+// whether the open dialog was reached by clicking inside the app. if so,
 // closing it can just go back in history; a deep link has nothing to go back to.
 let openedInApp = false;
 
@@ -34,7 +35,7 @@ function initialLang() {
 const t = () => TEXT[state.lang];
 const windowLabel = (days) => t()[`time${days}`];
 
-// GitHub Pages URL -> repo URL, so the footer and issue links work in any fork.
+// GitHub pages URL -> repo URL, so the footer and issue links work in any fork.
 function repoUrl() {
   const m = location.hostname.match(/^([\w-]+)\.github\.io$/);
   if (!m) return "";
@@ -50,16 +51,13 @@ function renderStatic() {
   for (const btn of document.querySelectorAll("[data-lang]")) {
     btn.setAttribute("aria-pressed", String(btn.dataset.lang === state.lang));
   }
-  $("#theme-toggle").setAttribute("aria-label", t().themeToggle);
-  $("#theme-toggle").title = t().themeToggle;
-  $("#story-close").setAttribute("aria-label", t().close);
-  $("#agenda-title").textContent = t().agenda;
+  $("#theme-toggle").textContent = currentTheme() === "dark" ? t().light : t().dark;
+  $("#agenda-title").textContent = windowLabel(state.days);
   $("#blind-title").textContent = t().blindspots;
-  $("#blind-pop").innerHTML = t().blindspotsBody;
-  $("#about-pop").innerHTML = t().aboutBody.replace("{n}", sourceCount());
-  $(".section-tabs [data-section=agenda]").textContent = t().agenda;
-  $(".section-tabs [data-section=blindspots]").textContent = t().blindspots;
-  for (const el of document.querySelectorAll(".window-label")) el.textContent = windowLabel(state.days);
+  $("#blind-text").innerHTML = t().blindspotsBody;
+  $("#about-text").innerHTML = t().aboutBody.replace("{n}", sourceCount());
+  $(".menu [data-section=agenda] span").textContent = t().agenda;
+  $(".menu [data-section=blindspots] span").textContent = t().blindspots;
 }
 
 function sourceCount() {
@@ -77,13 +75,13 @@ function renderMeta() {
 function renderFilters(tags) {
   $("#time-filter").setAttribute("aria-label", t().timeframe);
   $("#time-filter").innerHTML = WINDOWS.map(
-    (d) => `<button type="button" class="pill" data-days="${d}" aria-pressed="${d === state.days}">${esc(windowLabel(d))}</button>`
+    (d) => `<button type="button" data-days="${d}" aria-pressed="${d === state.days}">${esc(windowLabel(d))}</button>`
   ).join("");
 
   $("#tag-filter").setAttribute("aria-label", t().topics);
   const options = [[null, t().allStories], ...tags.map((tag) => [tag, tagLabel(tag, state.lang)])];
   $("#tag-filter").innerHTML = options.map(
-    ([tag, label]) => `<button type="button" class="pill" data-tag="${esc(tag ?? "")}" aria-pressed="${tag === state.tag}">${esc(label)}</button>`
+    ([tag, label]) => `<button type="button" class="tag" data-tag="${esc(tag ?? "")}" aria-pressed="${tag === state.tag}">${esc(label)}</button>`
   ).join("");
 }
 
@@ -91,13 +89,19 @@ function renderAgenda() {
   const lang = state.lang;
   const stories = state.shown;
   if (!stories.length) {
-    const hint = state.days < 7 ? `<button type="button" class="pill" data-days="7">${esc(t().tryWeek)}</button>` : "";
-    $("#agenda-body").innerHTML = `<div class="empty"><p>${esc(t().emptyWindow)}</p>${hint}</div>`;
+    const hint = state.days < 7 ? `<button type="button" class="btn ghost small" data-days="7">${esc(t().tryWeek)}</button>` : "";
+    $("#agenda-body").innerHTML = `<div><p class="muted">${esc(t().emptyWindow)}</p>${hint}</div>`;
     return;
   }
+  const row = (s) => storyRow(s, lang);
+  const rest = stories.slice(SHOWN);
   $("#agenda-body").innerHTML = `
-    <div class="cards">${stories.slice(0, 3).map((s) => storyCard(s, lang)).join("")}</div>
-    <div class="rows">${stories.slice(3).map((s) => storyRow(s, lang)).join("")}</div>`;
+    ${storyLead(stories[0], lang)}
+    <ul class="list">${stories.slice(1, SHOWN).map(row).join("")}</ul>
+    ${rest.length
+      ? `<details><summary>${esc(t().moreStories)} <span class="score">${rest.length}</span></summary>
+          <ul class="list">${rest.map(row).join("")}</ul></details>`
+      : ""}`;
 }
 
 function renderBlindspots() {
@@ -128,11 +132,11 @@ function renderMethod() {
         ${evidence(s.evidence || [])}
       </li>`
     ).join("");
-    return `<h3 class="group-title ${g}">${esc(GROUP_LABEL[lang][g])} (${members.length})</h3><ul class="source-list">${cards}</ul>`;
+    return `<h3 class="${g}"><i class="dot"></i>${esc(GROUP_LABEL[lang][g])} (${members.length})</h3><ul class="source-list">${cards}</ul>`;
   }).join("");
 
   const removed = data.removed?.length
-    ? `<h3 class="group-title">${esc(t().removed)}</h3><ul class="source-list">${data.removed.map(
+    ? `<h3>${esc(t().removed)}</h3><ul class="source-list">${data.removed.map(
         (s) => `<li class="source-card"><div class="source-head"><b>${esc(s.name)}</b></div><p>${esc(s.reason)}</p>${evidence(s.evidence || [])}</li>`
       ).join("")}</ul>`
     : "";
@@ -169,8 +173,8 @@ function render() {
 
 /* ---------- story dialog ---------- */
 
-// Prefer the story as it looks in the current window, so the numbers match the
-// card that was tapped. Shared links to older stories fall back to all 30 days.
+// prefer the story as it looks in the current window, so the numbers match the
+// card that was tapped. shared links to older stories fall back to all 30 days.
 function storyForView(id) {
   const inView = state.shown.find((s) => s.id === id);
   if (inView) return { story: inView, label: windowLabel(state.days) };
@@ -184,12 +188,12 @@ function renderStory() {
   const body = $("#story-body");
   $("#story-share").hidden = !found;
   if (!found) {
-    body.innerHTML = `<p class="empty">${esc(t().storyGone)}</p>`;
+    body.innerHTML = `<p class="muted">${esc(t().storyGone)}</p>`;
     return;
   }
   const { story, label } = found;
   if (!state.storyGroup) {
-    // Start the phone tabs on the side with the most articles.
+    // start the phone tabs on the side with the most articles.
     const count = (g) => story.articles.filter((a) => a.g === g).length;
     state.storyGroup = GROUPS.reduce((best, g) => (count(g) > count(best) ? g : best), GROUPS[0]);
   }
@@ -269,7 +273,7 @@ const darkQuery = matchMedia("(prefers-color-scheme: dark)");
 const currentTheme = () => document.documentElement.dataset.theme || (darkQuery.matches ? "dark" : "light");
 
 function syncThemeColor() {
-  const bg = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+  const bg = getComputedStyle(document.documentElement).getPropertyValue("--paper").trim();
   for (const meta of document.querySelectorAll('meta[name="theme-color"]')) meta.content = bg;
 }
 
@@ -280,32 +284,14 @@ function toggleTheme() {
     localStorage.setItem("theme", next);
   } catch {}
   syncThemeColor();
+  renderStatic();
 }
 
 /* ---------- events ---------- */
 
-function closePopovers(except) {
-  for (const box of document.querySelectorAll(".info.open")) {
-    if (box === except) continue;
-    box.classList.remove("open");
-    box.querySelector(".info-toggle").setAttribute("aria-expanded", "false");
-  }
-}
-
 function bindEvents() {
   document.addEventListener("click", (e) => {
     const target = e.target.closest("button, a");
-
-    // Info popovers: hover on desktop is pure CSS, a tap/click pins them open.
-    const toggle = e.target.closest(".info-toggle");
-    if (toggle) {
-      const box = toggle.closest(".info");
-      closePopovers(box);
-      const open = box.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", String(open));
-      return;
-    }
-    if (!e.target.closest(".popover")) closePopovers();
 
     if (!target) return;
     const { lang, days, tag, section, group } = target.dataset;
@@ -323,11 +309,11 @@ function bindEvents() {
       state.tag = tag || null;
       render();
     } else if (section) {
-      document.querySelector(".layout").dataset.section = section;
-      for (const tab of document.querySelectorAll(".section-tabs [role=tab]")) {
+      $("main").dataset.section = section;
+      for (const tab of document.querySelectorAll(".menu [role=tab]")) {
         tab.setAttribute("aria-selected", String(tab.dataset.section === section));
       }
-      window.scrollTo({ top: $(".filters").offsetTop + $(".filters").offsetHeight - 8 });
+      window.scrollTo({ top: 0 });
     } else if (group && target.closest(".group-tabs")) {
       state.storyGroup = group;
       for (const el of document.querySelectorAll(".group-tabs [data-group]")) {
@@ -339,11 +325,7 @@ function bindEvents() {
     }
   });
 
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closePopovers();
-  });
-
-  // Broken or hotlink-blocked images get the neutral placeholder.
+  // broken or hotlink-blocked images get the neutral placeholder.
   document.addEventListener("error", (e) => {
     const img = e.target;
     if (img.tagName === "IMG" && !img.src.endsWith("placeholder.svg")) img.src = "img/placeholder.svg";
@@ -359,14 +341,17 @@ function bindEvents() {
     e.preventDefault();
     closeStory();
   });
-  // Click on the backdrop (outside the dialog box) closes it.
+  // click on the backdrop (outside the dialog box) closes it.
   dialog.addEventListener("click", (e) => {
     if (e.target === dialog) closeStory();
   });
   $("#story-close").addEventListener("click", closeStory);
   $("#story-share").addEventListener("click", shareStory);
   $("#theme-toggle").addEventListener("click", toggleTheme);
-  darkQuery.addEventListener("change", syncThemeColor);
+  darkQuery.addEventListener("change", () => {
+    syncThemeColor();
+    renderStatic();
+  });
 }
 
 /* ---------- start ---------- */
@@ -386,10 +371,10 @@ async function main() {
     [state.news, state.sources] = await Promise.all([loadJson("data/news.json"), loadJson("data/sources.json")]);
   } catch (e) {
     console.error(e);
-    $("#agenda-body").innerHTML = `<p class="empty">${esc(t().noData)}</p>`;
+    $("#agenda-body").innerHTML = `<p class="muted">${esc(t().noData)}</p>`;
     return;
   }
-  // Nothing in the last 24h (e.g. the pipeline was down)? Start with the week instead.
+  // nothing in the last 24h (e.g. the pipeline was down)? start with the week instead.
   if (!storiesInWindow(state.news.stories, 1, state.news.group_sizes).length) state.days = 7;
   render();
 }

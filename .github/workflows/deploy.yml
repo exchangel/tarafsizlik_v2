@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # update.yml calls this after committing new data. Commits made with
+  # update.yml calls this after committing new data. commits made with
   # GITHUB_TOKEN don't trigger push workflows, so it has to be called directly.
   workflow_call:
 
@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # When called from update.yml, take the branch head (with the new data),
+          # when called from update.yml, take the branch head (with the new data),
           # not the commit the run started from.
           ref: ${{ github.ref_name }}
 

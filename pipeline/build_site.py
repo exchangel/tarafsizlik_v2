@@ -6,14 +6,23 @@ WhatsApp, Telegram etc. get a proper preview.
 
     SITE_URL=https://user.github.io/repo/ python -m pipeline.build_site
 """
-from html import escape as esc
+
 import os
 import shutil
 from collections import Counter
+from html import escape as esc
 
 from pipeline.common import (
-    ARTICLES_FILE, BUILD_DIR, GROUPS, SITE_DIR, SOURCES_FILE, is_basket, iso,
-    load_json, now_utc, save_json,
+    ARTICLES_FILE,
+    BUILD_DIR,
+    GROUPS,
+    SITE_DIR,
+    SOURCES_FILE,
+    is_basket,
+    iso,
+    load_json,
+    now_utc,
+    save_json,
 )
 
 SITE_NAME = "Tarafsızlık Türkiye"
@@ -62,22 +71,29 @@ def build_news(store, sources):
         meta = store["stories"].get(story_id)
         if not meta:
             continue
-        stories.append({
-            "id": story_id,
-            "title": {"tr": meta["title_tr"], "en": meta.get("title_en") or meta["title_tr"]},
-            "summary": {"tr": meta["summary_tr"], "en": meta.get("summary_en") or meta["summary_tr"]},
-            "tags": meta.get("tags", []),
-            "image": story_image(articles),
-            # Catch-all groups the model shouldn't have made; the UI pushes them down.
-            "basket": is_basket(a["title"] for a in articles),
-            # Classification comes from sources.json, so re-grouping an outlet
-            # also moves its older articles.
-            "articles": [
-                {"s": a["source"], "g": group_of.get(a["source"], a["group"]),
-                 "t": a["title"], "l": a["link"], "d": a["published"]}
-                for a in articles
-            ],
-        })
+        stories.append(
+            {
+                "id": story_id,
+                "title": {"tr": meta["title_tr"], "en": meta.get("title_en") or meta["title_tr"]},
+                "summary": {"tr": meta["summary_tr"], "en": meta.get("summary_en") or meta["summary_tr"]},
+                "tags": meta.get("tags", []),
+                "image": story_image(articles),
+                # catch-all groups the model shouldn't have made; the UI pushes them down.
+                "basket": is_basket(a["title"] for a in articles),
+                # classification comes from sources.json, so re-grouping an outlet
+                # also moves its older articles.
+                "articles": [
+                    {
+                        "s": a["source"],
+                        "g": group_of.get(a["source"], a["group"]),
+                        "t": a["title"],
+                        "l": a["link"],
+                        "d": a["published"],
+                    }
+                    for a in articles
+                ],
+            }
+        )
 
     return {
         "generated_at": iso(now_utc()),
@@ -124,7 +140,7 @@ def main():
         page.parent.mkdir(parents=True, exist_ok=True)
         page.write_text(share_page(story, site_url), encoding="utf-8")
 
-    # Pages would otherwise run Jekyll and skip some files.
+    # pages would otherwise run jekyll and skip some files.
     (BUILD_DIR / ".nojekyll").touch()
     print(f"Built {len(news['stories'])} stories into {BUILD_DIR}")
 

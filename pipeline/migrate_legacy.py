@@ -5,14 +5,23 @@ and data/articles.json so the new site doesn't start empty.
 
     python -m pipeline.migrate_legacy path/to/tarafsizlik2026
 """
+
 import csv
 import json
 import sys
 from pathlib import Path
 
 from pipeline.common import (
-    ARTICLES_FILE, SOURCES_FILE, TAGS, iso, is_http_url, is_irrelevant,
-    now_utc, parse_date, save_json, unique_slug,
+    ARTICLES_FILE,
+    SOURCES_FILE,
+    TAGS,
+    is_http_url,
+    is_irrelevant,
+    iso,
+    now_utc,
+    parse_date,
+    save_json,
+    unique_slug,
 )
 
 OLD_GROUPS = {
@@ -63,10 +72,12 @@ def convert_articles(rows, group_of):
             id_by_title[title] = story_id
             summary = (row.get("Grup_Ozeti") or "").strip()
             tags = [t.strip() for t in (row.get("Etiketler") or "").split(",")]
-            # Old data has no English versions; the UI falls back to Turkish.
+            # old data has no english versions; the UI falls back to turkish.
             stories[story_id] = {
-                "title_tr": title, "title_en": title,
-                "summary_tr": summary, "summary_en": summary,
+                "title_tr": title,
+                "title_en": title,
+                "summary_tr": summary,
+                "summary_en": summary,
                 "tags": [t for t in tags if t in TAGS][:3],
             }
         image = (row.get("Gorsel_URL") or "").strip()
@@ -94,8 +105,10 @@ def main(legacy_dir):
 
     save_json(SOURCES_FILE, sources)
     save_json(ARTICLES_FILE, store)
-    print(f"{len(sources['sources'])} sources, {len(store['articles'])} articles, "
-          f"{len(store['stories'])} stories imported.")
+    print(
+        f"{len(sources['sources'])} sources, {len(store['articles'])} articles, "
+        f"{len(store['stories'])} stories imported."
+    )
 
 
 if __name__ == "__main__":

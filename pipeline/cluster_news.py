@@ -5,6 +5,7 @@ then writes the result into data/articles.json (30-day rolling window).
 
     GEMINI_API_KEY=... python -m pipeline.cluster_news
 """
+
 import json
 import os
 import re
@@ -13,11 +14,21 @@ import time
 from datetime import timedelta
 
 from pipeline.common import (
-    ARTICLES_FILE, PENDING_FILE, RETENTION_DAYS, TAGS, is_basket, iso,
-    is_irrelevant, load_json, now_utc, parse_date, save_json, unique_slug,
+    ARTICLES_FILE,
+    PENDING_FILE,
+    RETENTION_DAYS,
+    TAGS,
+    is_basket,
+    is_irrelevant,
+    iso,
+    load_json,
+    now_utc,
+    parse_date,
+    save_json,
+    unique_slug,
 )
 
-# Tried in order until one answers.
+# tried in order until one answers.
 MODELS = [
     "gemini-3.1-flash-lite",
     "gemini-3.5-flash-lite",
@@ -25,11 +36,11 @@ MODELS = [
     "gemini-3.8-flash",
 ]
 
-# How far back we look for story titles the model should reuse.
+# how far back we look for story titles the model should reuse.
 REUSE_WINDOW_DAYS = 3
 MAX_REUSE_TITLES = 60
 
-# The prompt is in Turkish: the headlines are Turkish and the model groups
+# the prompt is in turkish: the headlines are turkish and the model groups
 # them noticeably better this way.
 PROMPT = """
 Sen tarafsız ve titiz bir medya analistisin. Aşağıda Türk haber sitelerinden gelen başlıklar JSON listesi olarak verilmiştir.
@@ -168,7 +179,7 @@ def merge(store, pending, groups, now):
             if isinstance(idx, int) and 0 <= idx < len(pending):
                 added.append({**pending[idx], "story": story_id})
 
-    # Same link analysed again -> keep the newest version.
+    # same link analysed again -> keep the newest version.
     by_link = {a["link"]: a for a in store["articles"]}
     for a in added:
         by_link[a["link"]] = a
@@ -181,7 +192,7 @@ def merge(store, pending, groups, now):
     articles = [a for a in by_link.values() if recent(a["published"])]
     articles.sort(key=lambda a: a["published"], reverse=True)
 
-    # Off-topic links are remembered too, so fetch_news doesn't send them
+    # off-topic links are remembered too, so fetch_news doesn't send them
     # to the model again on every run while they're still in the feed.
     assigned = {a["link"] for a in added}
     skipped = dict(store.get("skipped", {}))
@@ -243,8 +254,10 @@ def main():
     store, matched = merge(store, pending, groups, now)
     save_json(ARTICLES_FILE, store)
     save_json(PENDING_FILE, [])
-    print(f"{matched} of {len(pending)} articles assigned. "
-          f"Store: {len(store['articles'])} articles in {len(store['stories'])} stories.")
+    print(
+        f"{matched} of {len(pending)} articles assigned. "
+        f"Store: {len(store['articles'])} articles in {len(store['stories'])} stories."
+    )
 
 
 if __name__ == "__main__":

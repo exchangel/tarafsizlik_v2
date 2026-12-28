@@ -1,4 +1,4 @@
-// Functions that turn data into HTML strings. Everything from the data goes through esc().
+// functions that turn data into HTML strings. everything from the data goes through esc().
 
 import { GROUPS } from "./coverage.js";
 import { GROUP_LABEL, GROUP_SHORT, TAGS_EN, TEXT } from "./i18n.js";
@@ -7,11 +7,11 @@ import { esc, percent, safeUrl, timeAgo } from "./util.js";
 export function coverageBar(story, lang) {
   const label = GROUPS.map((g) => `${GROUP_SHORT[lang][g]} ${percent(story.percents[g], lang)}`).join(", ");
   const segments = GROUPS.map(
-    (g) => `<span class="seg ${g}" style="width:${story.percents[g].toFixed(2)}%" title="${esc(
+    (g) => `<span class="${g}" style="width:${story.percents[g].toFixed(2)}%" title="${esc(
       `${GROUP_SHORT[lang][g]}: ${percent(story.percents[g], lang)}`
     )}"></span>`
   ).join("");
-  return `<div class="bar" role="img" aria-label="${esc(label)}">${segments}</div>`;
+  return `<div class="cover-bar" role="img" aria-label="${esc(label)}">${segments}</div>`;
 }
 
 function image(url, className) {
@@ -20,43 +20,37 @@ function image(url, className) {
 }
 
 function meta(story, lang) {
-  return `<span class="story-meta">${esc(TEXT[lang].sources(story.total))} · ${esc(timeAgo(new Date(story.latest).toISOString(), lang))}</span>`;
+  return `<span class="where">${esc(TEXT[lang].sources(story.total))} · ${esc(timeAgo(new Date(story.latest).toISOString(), lang))}</span>`;
 }
 
 export const tagLabel = (tag, lang) => (lang === "en" && TAGS_EN[tag]) || tag;
 
 const href = (story) => `#/s/${encodeURIComponent(story.id)}`;
 
-export function storyCard(story, lang) {
-  return `<a class="card" href="${href(story)}">
-    ${image(story.image, "card-img")}
-    <div class="card-body">
-      <h3>${esc(story.title[lang])}</h3>
-      ${coverageBar(story, lang)}
-      ${meta(story, lang)}
-    </div>
+export function storyLead(story, lang) {
+  return `<a class="lead" href="${href(story)}">
+    ${image(story.image, "wide-img")}
+    <h2>${esc(story.title[lang])}</h2>
+    ${coverageBar(story, lang)}
+    ${meta(story, lang)}
   </a>`;
 }
 
 export function storyRow(story, lang) {
-  return `<a class="row" href="${href(story)}">
-    <div class="row-body">
-      <h3>${esc(story.title[lang])}</h3>
-      ${coverageBar(story, lang)}
-      ${meta(story, lang)}
-    </div>
-    ${image(story.image, "row-img")}
-  </a>`;
+  return `<li class="row"><a href="${href(story)}">
+    <div class="row-title"><h3>${esc(story.title[lang])}</h3>${image(story.image, "thumb")}</div>
+    ${coverageBar(story, lang)}
+    ${meta(story, lang)}
+  </a></li>`;
 }
 
-function blindspotItem({ story, share }, group, lang, withImage) {
+function blindspotItem({ story, share }, group, lang) {
   const label = group === "opposition" ? TEXT[lang].oppCoverage : TEXT[lang].progovCoverage;
-  return `<a class="blind-item" href="${href(story)}">
-    ${withImage ? image(story.image, "blind-img") : ""}
+  return `<li class="row"><a href="${href(story)}">
     <h4>${esc(story.title[lang])}</h4>
     ${coverageBar(story, lang)}
-    <span class="blind-share ${group}">${esc(percent(share, lang))} ${esc(label)}</span>
-  </a>`;
+    <span class="where">${esc(percent(share, lang))} ${esc(label)}</span>
+  </a></li>`;
 }
 
 export function blindspotList(items, group, lang) {
@@ -66,18 +60,18 @@ export function blindspotList(items, group, lang) {
 
   let body;
   if (!items.length) {
-    body = `<p class="empty small">${esc(emptyText)}</p>`;
+    body = `<p class="muted">${esc(emptyText)}</p>`;
   } else {
-    body = items.slice(0, 2).map((item, i) => blindspotItem(item, group, lang, i === 0)).join("");
-    const rest = items.slice(2);
+    body = `<ul class="list">${items.slice(0, 4).map((item) => blindspotItem(item, group, lang)).join("")}</ul>`;
+    const rest = items.slice(4);
     if (rest.length) {
-      body += `<details class="more">
-        <summary>${esc(t.moreBlindspots)} (+${rest.length})</summary>
-        ${rest.map((item) => blindspotItem(item, group, lang, false)).join("")}
+      body += `<details>
+        <summary>${esc(t.moreBlindspots)} <span class="score">${rest.length}</span></summary>
+        <ul class="list">${rest.map((item) => blindspotItem(item, group, lang)).join("")}</ul>
       </details>`;
     }
   }
-  return `<section class="blind-group"><h3 class="blind-title ${group}">${esc(heading)}</h3>${body}</section>`;
+  return `<section><h3 class="${group}"><i class="dot"></i>${esc(heading)}</h3>${body}</section>`;
 }
 
 function articleItem(a, lang) {
@@ -90,7 +84,7 @@ function articleItem(a, lang) {
     : `<li><div>${inner}</div></li>`;
 }
 
-/** The story dialog: summary, coverage and the three columns of headlines. */
+/** the story dialog: summary, coverage and the three columns of headlines. */
 export function storyView(story, windowLabel, activeGroup, lang) {
   const t = TEXT[lang];
   const byGroup = Object.fromEntries(GROUPS.map((g) => [g, []]));
@@ -114,19 +108,19 @@ export function storyView(story, windowLabel, activeGroup, lang) {
       <h4><span class="dot"></span>${esc(GROUP_LABEL[lang][g])} <small>${esc(t.articles(byGroup[g].length))}</small></h4>
       ${byGroup[g].length
         ? `<ul>${byGroup[g].map((a) => articleItem(a, lang)).join("")}</ul>`
-        : `<p class="empty small">${esc(t.noArticles)}</p>`}
+        : `<p class="muted">${esc(t.noArticles)}</p>`}
     </section>`
   ).join("");
 
-  const tags = story.tags.length ? `<span class="tags">${story.tags.map((tag) => esc(tagLabel(tag, lang))).join(" ")}</span>` : "";
+  const tags = story.tags.length ? `<span>${story.tags.map((tag) => esc(tagLabel(tag, lang))).join(" ")}</span>` : "";
 
   return `
     <h2 id="story-title">${esc(story.title[lang])}</h2>
-    <p class="story-meta">${esc(windowLabel)} · ${esc(t.sources(story.total))} · ${esc(t.articles(story.articles.length))} ${tags}</p>
-    ${story.summary[lang] ? `<div class="summary"><b>${esc(t.neutralSummary)}:</b> ${esc(story.summary[lang])}</div>` : ""}
+    <p class="where">${esc(windowLabel)} · ${esc(t.sources(story.total))} · ${esc(t.articles(story.articles.length))} ${tags}</p>
+    ${story.summary[lang] ? `<p class="summary">${esc(story.summary[lang])}</p>` : ""}
     <ul class="legend">${legend}</ul>
     ${coverageBar(story, lang)}
-    <h3 class="headlines-title">${esc(t.headlines)}</h3>
-    <div class="group-tabs" role="tablist">${tabs}</div>
+    <h3>${esc(t.headlines)}</h3>
+    <div class="group-tabs seg" role="tablist">${tabs}</div>
     <div class="columns">${columns}</div>`;
 }

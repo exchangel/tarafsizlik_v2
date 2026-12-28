@@ -1,14 +1,14 @@
-// Coverage math. No DOM in here so it can be tested with plain node.
+// coverage math. no DOM in here so it can be tested with plain node.
 
 export const GROUPS = ["opposition", "independent", "progov"];
 
-// With only 1-2 outlets a story is always 0% / 100% somewhere, which would
+// with only 1-2 outlets a story is always 0% / 100% somewhere, which would
 // produce fake blindspots.
 export const BLINDSPOT_MIN_SOURCES = 3;
 export const BLINDSPOT_MAX_SHARE = 10;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
-/** Unique outlets per group. Five articles from one outlet still count once. */
+/** unique outlets per group. five articles from one outlet still count once. */
 export function sourceCounts(articles) {
   const sets = Object.fromEntries(GROUPS.map((g) => [g, new Set()]));
   for (const a of articles) sets[a.g]?.add(a.s);
@@ -16,8 +16,8 @@ export function sourceCounts(articles) {
 }
 
 /**
- * Groups have different numbers of outlets (e.g. 14 vs 10), so raw counts
- * would favour the bigger group. We take each group's share of its own outlets
+ * groups have different numbers of outlets (e.g. 14 vs 10), so raw counts
+ * would favour the bigger group. we take each group's share of its own outlets
  * first and then scale those shares to 100.
  */
 export function coveragePercents(counts, groupSizes) {
@@ -26,7 +26,7 @@ export function coveragePercents(counts, groupSizes) {
   return Object.fromEntries(GROUPS.map((g, i) => [g, total > 0 ? (ratios[i] / total) * 100 : 0]));
 }
 
-/** A story plus the numbers the UI needs, computed for a given set of its articles. */
+/** a story plus the numbers the UI needs, computed for a given set of its articles. */
 export function summarize(story, articles, groupSizes) {
   const counts = sourceCounts(articles);
   return {
@@ -40,8 +40,8 @@ export function summarize(story, articles, groupSizes) {
 }
 
 /**
- * Stories with at least one article in the last `days`, most covered first.
- * Catch-all groups ("basket") go to the end: their outlet count is inflated
+ * stories with at least one article in the last `days`, most covered first.
+ * catch-all groups ("basket") go to the end: their outlet count is inflated
  * by mixing unrelated events, so they'd always top the list otherwise.
  */
 export function storiesInWindow(stories, days, groupSizes, now = Date.now()) {
@@ -57,8 +57,8 @@ export function storiesInWindow(stories, days, groupSizes, now = Date.now()) {
 }
 
 /**
- * Stories one side barely covers. Shares are truncated to whole numbers
- * before comparing, same as the original Streamlit version.
+ * stories one side barely covers. shares are truncated to whole numbers
+ * before comparing, same as the original streamlit version.
  */
 export function findBlindspots(stories) {
   const missedByOpposition = [];
@@ -77,7 +77,7 @@ export function findBlindspots(stories) {
   return { missedByOpposition, missedByProgov };
 }
 
-/** Most used tags, weighted by how many outlets covered each story. */
+/** most used tags, weighted by how many outlets covered each story. */
 export function topTags(stories, limit = 8) {
   const weight = new Map();
   for (const s of stories) {

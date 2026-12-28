@@ -1,4 +1,5 @@
 """Shared paths, constants and small helpers for the pipeline scripts."""
+
 import json
 import re
 from datetime import datetime, timezone
@@ -14,25 +15,42 @@ SOURCES_FILE = DATA_DIR / "sources.json"
 ARTICLES_FILE = DATA_DIR / "articles.json"
 PENDING_FILE = DATA_DIR / "pending.json"
 
-# Order matters: the UI always shows opposition | independent | pro-gov.
+# order matters: the UI always shows opposition | independent | pro-gov.
 GROUPS = ("opposition", "independent", "progov")
 
-# Articles older than this are dropped from the store.
+# articles older than this are dropped from the store.
 RETENTION_DAYS = 30
 
-# Tags the model is allowed to use. Kept in Turkish because they're shown as-is
-# in the TR interface; the frontend has the English names.
+# tags the model is allowed to use. kept in turkish because they're shown as-is
+# in the TR interface; the frontend has the english names.
 TAGS = [
-    "#İçPolitika", "#DışPolitika", "#EkonomiVePiyasalar", "#EnflasyonVeGeçim",
-    "#AdaletVeYargı", "#AnayasaVeMeclis", "#SeçimVePartiler", "#GüvenlikVeTerör",
-    "#SavunmaSanayii", "#GöçVeSığınmacılar", "#Eğitim", "#Sağlık",
-    "#KadınVeÇocukHakları", "#İnsanHaklarıVeHukuk", "#MedyaVeİfadeÖzgürlüğü",
-    "#YerelYönetimler", "#ÇevreVeİklim", "#DepremVeAfet",
-    "#EmekVeÇalışmaHayatı", "#Enerji", "#BilimVeTeknoloji", "#TarımVeGıda",
-    "#KültürVeSanat", "#Spor",
+    "#İçPolitika",
+    "#DışPolitika",
+    "#EkonomiVePiyasalar",
+    "#EnflasyonVeGeçim",
+    "#AdaletVeYargı",
+    "#AnayasaVeMeclis",
+    "#SeçimVePartiler",
+    "#GüvenlikVeTerör",
+    "#SavunmaSanayii",
+    "#GöçVeSığınmacılar",
+    "#Eğitim",
+    "#Sağlık",
+    "#KadınVeÇocukHakları",
+    "#İnsanHaklarıVeHukuk",
+    "#MedyaVeİfadeÖzgürlüğü",
+    "#YerelYönetimler",
+    "#ÇevreVeİklim",
+    "#DepremVeAfet",
+    "#EmekVeÇalışmaHayatı",
+    "#Enerji",
+    "#BilimVeTeknoloji",
+    "#TarımVeGıda",
+    "#KültürVeSanat",
+    "#Spor",
 ]
 
-# Bucket names for off-topic articles. "İlgisiz".lower() keeps a combining dot,
+# bucket names for off-topic articles. "i̇lgisiz".lower() keeps a combining dot,
 # hence the second spelling.
 IRRELEVANT = {"ilgisiz", "i̇lgisiz", "irrelevant", "grup yok"}
 
@@ -90,11 +108,29 @@ def iso(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-_TR_MAP = str.maketrans({
-    "ç": "c", "Ç": "c", "ğ": "g", "Ğ": "g", "ı": "i", "I": "i", "İ": "i",
-    "ö": "o", "Ö": "o", "ş": "s", "Ş": "s", "ü": "u", "Ü": "u",
-    "â": "a", "Â": "a", "î": "i", "Î": "i", "û": "u", "Û": "u",
-})
+_TR_MAP = str.maketrans(
+    {
+        "ç": "c",
+        "Ç": "c",
+        "ğ": "g",
+        "Ğ": "g",
+        "ı": "i",
+        "I": "i",
+        "İ": "i",
+        "ö": "o",
+        "Ö": "o",
+        "ş": "s",
+        "Ş": "s",
+        "ü": "u",
+        "Ü": "u",
+        "â": "a",
+        "Â": "a",
+        "î": "i",
+        "Î": "i",
+        "û": "u",
+        "Û": "u",
+    }
+)
 
 
 def slugify(text, max_len=80):
@@ -123,13 +159,28 @@ def is_irrelevant(title):
     return not title or str(title).strip().lower() in IRRELEVANT
 
 
-# Words that show up in headlines of unrelated events and say nothing about the story.
-_FILLER = {"son", "dakika", "flas", "bakan", "icin", "olarak", "sonra", "kadar", "yeni",
-           "buyuk", "ilgili", "aciklama", "acikladi", "turkiye", "detaylar"}
+# words that show up in headlines of unrelated events and say nothing about the story.
+_FILLER = {
+    "son",
+    "dakika",
+    "flas",
+    "bakan",
+    "icin",
+    "olarak",
+    "sonra",
+    "kadar",
+    "yeni",
+    "buyuk",
+    "ilgili",
+    "aciklama",
+    "acikladi",
+    "turkiye",
+    "detaylar",
+}
 
 
 def _stems(text):
-    # First five letters is a crude stand-in for Turkish stemming, but it's enough
+    # first five letters is a crude stand-in for turkish stemming, but it's enough
     # to match "soruşturması" with "soruşturmasında".
     words = re.findall(r"\w+", str(text).translate(_TR_MAP).lower())
     return {w[:5] for w in words if len(w) > 3 and w not in _FILLER}
@@ -145,6 +196,6 @@ def is_basket(headlines):
     sets = [_stems(h) for h in headlines]
     if len(sets) < 6:
         return False
-    pairs = [(a, b) for i, a in enumerate(sets) for b in sets[i + 1:]]
+    pairs = [(a, b) for i, a in enumerate(sets) for b in sets[i + 1 :]]
     shared = sum(1 for a, b in pairs if a & b) / len(pairs)
     return shared < 0.2
