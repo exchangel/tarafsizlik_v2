@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:48:09Z",
+ "updated": "2026-12-29T04:13:18Z",
  "stories": {
   "iran-ve-abd-gerilimi": {
    "title_tr": "İran ve ABD gerilimi",
@@ -114,24 +114,6 @@
     "#AdaletVeYargı"
    ]
   },
-  "konaklama-vergisi-uygulamalari": {
-   "title_tr": "Konaklama vergisi uygulamaları",
-   "title_en": "Accommodation tax practices",
-   "summary_tr": "Konaklama vergisinin yüzde 1 olarak uygulanacağı açıklanmıştır.",
-   "summary_en": "It has been announced that the accommodation tax will be applied at 1 percent.",
-   "tags": [
-    "#EkonomiVePiyasalar"
-   ]
-  },
-  "tahir-elci-nin-anilmasi": {
-   "title_tr": "Tahir Elçi'nin anılması",
-   "title_en": "Commemoration of Tahir Elçi",
-   "summary_tr": "Diyarbakır'da öldürülen Diyarbakır Baro Başkanı Tahir Elçi ölümünün 11. yılında anılmıştır.",
-   "summary_en": "Tahir Elçi, the murdered head of the Diyarbakır Bar Association, was commemorated in Diyarbakır on the 11th year of his death.",
-   "tags": [
-    "#İnsanHaklarıVeHukuk"
-   ]
-  },
   "turk-hava-kuvvetleri-nin-romanya-daki-nato-gorevi": {
    "title_tr": "Türk Hava Kuvvetleri'nin Romanya'daki NATO görevi",
    "title_en": "Turkish Air Forces' NATO mission in Romania",
@@ -140,25 +122,6 @@
    "tags": [
     "#SavunmaSanayii",
     "#DışPolitika"
-   ]
-  },
-  "fernando-muslera-nin-futbolu-birakmasi": {
-   "title_tr": "Fernando Muslera'nın futbolu bırakması",
-   "title_en": "Fernando Muslera's retirement from football",
-   "summary_tr": "Galatasaray'ın tecrübeli kalecisi Fernando Muslera futbol kariyerini noktaladığını duyurmuştur.",
-   "summary_en": "Galatasaray's experienced goalkeeper Fernando Muslera announced that he has ended his football career.",
-   "tags": [
-    "#Spor"
-   ]
-  },
-  "esenyurt-ta-kiz-cocuklarini-taciz-eden-sahsin-yakalanmasi": {
-   "title_tr": "Esenyurt'ta kız çocuklarını taciz eden şahsın yakalanması",
-   "title_en": "Arrest of the individual who sexually harassed girls in Esenyurt",
-   "summary_tr": "Esenyurt'ta kız çocuklarını taciz ettiği belirlenen bir kişi yakalanarak gözaltına alınmıştır.",
-   "summary_en": "An individual determined to have sexually harassed girls in Esenyurt has been caught and taken into custody.",
-   "tags": [
-    "#KadınVeÇocukHakları",
-    "#AdaletVeYargı"
    ]
   },
   "istanbul-da-firtina-ve-sel-felaketi": {
@@ -324,15 +287,6 @@
    "tags": [
     "#KadınVeÇocukHakları",
     "#AdaletVeYargı"
-   ]
-  },
-  "pkk-kck-operasyonlari-ve-guvenlik-gelismeleri": {
-   "title_tr": "PKK/KCK operasyonları ve güvenlik gelişmeleri",
-   "title_en": "PKK/KCK operations and security developments",
-   "summary_tr": "Güvenlik güçleri tarafından terör örgütlerine yönelik yurt içi ve yurt dışında operasyonlar kararlılıkla sürdürülmektedir.",
-   "summary_en": "Operations against terrorist organizations are resolutely continued by security forces at home and abroad.",
-   "tags": [
-    "#GüvenlikVeTerör"
    ]
   },
   "tapuda-guvenli-odeme-sistemi-1-aralik-ta-basliyor": {
@@ -3979,8 +3933,8 @@
   "israil-in-gazze-ve-lubnan-a-saldirilari": {
    "title_tr": "İsrail'in Gazze ve Lübnan'a saldırıları",
    "title_en": "Israel's attacks on Gaza and Lebanon",
-   "summary_tr": "İsrail'in Gazze ve Lübnan'a yönelik saldırıları ile bölgedeki insani kriz ve can kayıpları sürmektedir.",
-   "summary_en": "Israel's attacks on Gaza and Lebanon continue, causing a humanitarian crisis and significant loss of life.",
+   "summary_tr": "Gazze'deki insani kriz ve İsrail'in bölgedeki saldırılarına yönelik uluslararası tepkiler devam ediyor.",
+   "summary_en": "The humanitarian crisis in Gaza and international reactions to Israel's attacks in the region continue.",
    "tags": [
     "#DışPolitika",
     "#İnsanHaklarıVeHukuk"
@@ -5215,12 +5169,12 @@
   },
   "emekli-maaslarina-yonelik-yeni-duzenleme-ve-aciklamalar": {
    "title_tr": "Emekli maaşlarına yönelik yeni düzenleme ve açıklamalar",
-   "title_en": "New regulations and statements regarding retirement pensions",
-   "summary_tr": "Emekli maaşlarına yapılacak iyileştirmeler ve ek zam beklentileri üzerine açıklamalar yapıldı.",
-   "summary_en": "Statements were made regarding the improvements to be made to retirement pensions and expectations for additional salary increases.",
+   "title_en": "New regulations and statements regarding retiree salaries",
+   "summary_tr": "Ekonomik veriler ışığında emekli ve çalışan maaşlarına yönelik hükümetin planladığı yeni düzenlemeler konuşuluyor.",
+   "summary_en": "New regulations planned by the government for retiree and employee salaries are being discussed in light of economic data.",
    "tags": [
-    "#EmekVeÇalışmaHayatı",
-    "#EkonomiVePiyasalar"
+    "#EkonomiVePiyasalar",
+    "#EmekVeÇalışmaHayatı"
    ]
   },
   "bulgaristan-da-tutuklanan-turk-vatandasinin-serbest-birakilmasi": {
@@ -5327,8 +5281,8 @@
   "ikinci-el-arac-satisinda-yeni-donem": {
    "title_tr": "İkinci el araç satışında yeni dönem",
    "title_en": "New era in second-hand vehicle sales",
-   "summary_tr": "2B arazileri ve benzeri gayrimenkul düzenlemeleri ile tapu engelinin kaldırılması milyonlarca vatandaşı kapsayan bir düzenleme olarak öne çıktı.",
-   "summary_en": "The removal of title deed obstacles through 2B land regulations and similar real estate arrangements has emerged as a regulation affecting millions of citizens.",
+   "summary_tr": "İcra satışları ve araç piyasasına ilişkin yasal düzenlemelerde yeni uygulamalara geçiliyor.",
+   "summary_en": "New practices are being implemented in legal regulations regarding foreclosure sales and the vehicle market.",
    "tags": [
     "#EkonomiVePiyasalar"
    ]
@@ -5394,8 +5348,8 @@
   "kaan-in-seri-uretime-esas-ilk-prototipi-uctu": {
    "title_tr": "KAAN'ın seri üretime esas ilk prototipi uçtu",
    "title_en": "The first prototype of KAAN for mass production has flown",
-   "summary_tr": "Türkiye'nin milli muharip uçağı KAAN'ın geliştirilme süreçleri ve savunma sanayiindeki yerli sistemlerin başarılı testleri kamuoyunda geniş yer buldu.",
-   "summary_en": "The development processes of Turkey's national combat aircraft KAAN and the successful testing of domestic systems in the defense industry have received significant public attention.",
+   "summary_tr": "Türkiye'nin yerli muharip uçağı KAAN'ın gelişimi ve savunma sanayii projelerindeki başarılar değerlendiriliyor.",
+   "summary_en": "The development of Turkey's domestic combat aircraft KAAN and achievements in defense industry projects are being evaluated.",
    "tags": [
     "#SavunmaSanayii",
     "#BilimVeTeknoloji"
@@ -6159,22 +6113,21 @@
   },
   "bahceli-nin-baris-vizyonu-cagrisi": {
    "title_tr": "Bahçeli'nin barış vizyonu çağrısı",
-   "title_en": "Bahçeli's call for a vision of peace",
-   "summary_tr": "MHP Genel Başkanı Devlet Bahçeli, 2027 yılının 'Barış Yılı' ilan edilmesi için 11 maddelik bir vizyon belgesi yayınladı.",
-   "summary_en": "MHP Chairman Devlet Bahçeli released an 11-point vision document calling for 2027 to be declared the 'Year of Peace.'",
+   "title_en": "Bahçeli's call for a peace vision",
+   "summary_tr": "MHP Genel Başkanı Devlet Bahçeli'nin gündeme getirdiği barış ve çözüm süreci çağrısı siyasi çevrelerde tartışılmaya devam ediyor.",
+   "summary_en": "The call for peace and a resolution process initiated by MHP leader Devlet Bahçeli continues to be discussed in political circles.",
    "tags": [
     "#İçPolitika",
-    "#DışPolitika"
+    "#SeçimVePartiler"
    ]
   },
   "abd-ve-kuba-arasindaki-gerilim": {
    "title_tr": "ABD ve Küba arasındaki gerilim",
-   "title_en": "Tensions between USA and Cuba",
-   "summary_tr": "ABD'nin Küba'ya yönelik askeri saldırısı dünya genelinde ve Türkiye'de tepkiyle karşılanırken, taraflar arasında diplomatik gerilim yaşanıyor.",
-   "summary_en": "The US military attack on Cuba has sparked widespread international and domestic protest, leading to diplomatic tensions.",
+   "title_en": "Tension between the USA and Cuba",
+   "summary_tr": "ABD'nin Küba'ya yönelik saldırısı sonrası uluslararası tepkiler ve bölgede yaşanan gelişmeler takip ediliyor.",
+   "summary_en": "International reactions and regional developments following the US attack on Cuba are being monitored.",
    "tags": [
-    "#DışPolitika",
-    "#İnsanHaklarıVeHukuk"
+    "#DışPolitika"
    ]
   },
   "lojistik-sektorunde-dijital-donusum": {
@@ -6595,11 +6548,10 @@
   "saglik-hizmetlerinin-denetiminde-yeni-donem": {
    "title_tr": "Sağlık hizmetlerinin denetiminde yeni dönem",
    "title_en": "New era in the regulation of health services",
-   "summary_tr": "Resmi Gazete'de yayımlanan yönetmeliklerle sağlık turizmi ve sağlık hizmetlerinin denetiminde yeni kurallar getirildi.",
-   "summary_en": "New regulations published in the Official Gazette have introduced updated rules for health tourism and the auditing of health services.",
+   "summary_tr": "Resmi Gazete'de yayımlanan yeni yönetmelikle sağlık kuruluşlarına yönelik denetim ve risk değerlendirme sisteminde değişikliğe gidildi.",
+   "summary_en": "A new regulation published in the Official Gazette introduces changes to the inspection and risk assessment system for healthcare facilities.",
    "tags": [
-    "#Sağlık",
-    "#EkonomiVePiyasalar"
+    "#Sağlık"
    ]
   },
   "kirsehir-de-feci-kaza-4-olu": {
@@ -6683,9 +6635,403 @@
    "tags": [
     "#GüvenlikVeTerör"
    ]
+  },
+  "konya-da-kamyonet-ile-minibus-carpisti-bir-olu-11-yarali": {
+   "title_tr": "Konya'da kamyonet ile minibüs çarpıştı: Bir ölü, 11 yaralı",
+   "title_en": "Collision between a pickup truck and a minibus in Konya: 1 dead, 11 injured",
+   "summary_tr": "Konya'da meydana gelen trafik kazasında bir kişi hayatını kaybetti, on bir kişi yaralandı.",
+   "summary_en": "A traffic accident in Konya resulted in one death and eleven injuries.",
+   "tags": []
   }
  },
  "articles": [
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2026-12-29T04:11:03Z",
+   "title": "Konya'da kamyonet ile minibüs çarpıştı: Bir ölü, 11 yaralı",
+   "link": "https://www.sozcu.com.tr/konya-da-kamyonet-ile-minibus-carpisti-bir-olu-11-yarali-p394474",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/684jpg-yDfxVtCtdUGmy5Ls5DYawA.jpg",
+   "story": "konya-da-kamyonet-ile-minibus-carpisti-bir-olu-11-yarali"
+  },
+  {
+   "source": "Star",
+   "group": "progov",
+   "published": "2026-12-29T04:11:00Z",
+   "title": "Bazı hava yolu şirketleri Küba uçuşlarını askıya aldı",
+   "link": "https://www.star.com.tr/dunya/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-haber-2063016/",
+   "image": "https://imgs.star.com.tr/imgsdisk/2026/12/29/bazi-hava-yolu-sirketleri-804.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "A Haber",
+   "group": "progov",
+   "published": "2026-12-29T04:05:45Z",
+   "title": "ABD bildiğiniz gibi...",
+   "link": "https://www.ahaber.com.tr/yazarlar/hilal-kaplan/2026/12/29/abd-bildiginiz-gibi",
+   "image": "",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "A Haber",
+   "group": "progov",
+   "published": "2026-12-29T04:05:12Z",
+   "title": "Yaşasın Küba",
+   "link": "https://www.ahaber.com.tr/yazarlar/salih-tuna/2026/12/29/yasasin-kuba",
+   "image": "",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "A Haber",
+   "group": "progov",
+   "published": "2026-12-29T04:04:51Z",
+   "title": "Bahçeli’den ezber bozan barış çağrısı",
+   "link": "https://www.ahaber.com.tr/yazarlar/mahmut-ovur/2026/12/29/bahceliden-ezber-bozan-baris-cagrisi",
+   "image": "",
+   "story": "bahceli-nin-baris-vizyonu-cagrisi"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2026-12-29T04:01:50Z",
+   "title": "Ankara: Gelişmeleri yakından takip ediyoruz",
+   "link": "https://www.milliyet.com.tr/gundem/ankara-gelismeleri-yakindan-takip-ediyoruz-7832196",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b32e713d06999b4eafe6cbb.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Akşam",
+   "group": "progov",
+   "published": "2026-12-29T04:01:00Z",
+   "title": "Küba'ya hava yolu ulaşımı sekteye uğradı",
+   "link": "https://www.aksam.com.tr/dunya/kubaya-hava-yolu-ulasimi-sekteye-ugradi/haber-1726090",
+   "image": "https://img3.aksam.com.tr/imgsdisk/2026/12/29/kubaya-hava-yolu-ulasimi--568_2.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2026-12-29T04:01:00Z",
+   "title": "Bazı hava yolu şirketleri Küba uçuşlarını askıya aldı",
+   "link": "https://www.ekonomim.com/dunya/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-haberi-940346",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/12/29/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-4k7d_cover.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2026-12-29T04:00:00Z",
+   "title": "Faize de doyamadılar",
+   "link": "https://www.gazetepencere.com/yazarlar/faize-de-doyamadilar-728234h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2026/12/28/faize-de-doyamadilar-tfn2.jpg",
+   "story": "emekli-maaslarina-yonelik-yeni-duzenleme-ve-aciklamalar"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2026-12-29T03:54:34Z",
+   "title": "Gazzeli yetkili: Ey dünya, 75 bin şehide ulaştık; yoksa alıştınız mı?",
+   "link": "https://www.diken.com.tr/gazzeli-yetkili-ey-dunya-75-bin-sehide-ulastik-yoksa-alistiniz-mi/?utm_source=rss&utm_medium=rss&utm_campaign=gazzeli-yetkili-ey-dunya-75-bin-sehide-ulastik-yoksa-alistiniz-mi",
+   "image": "",
+   "story": "israil-in-gazze-ve-lubnan-a-saldirilari"
+  },
+  {
+   "source": "TRT Haber",
+   "group": "progov",
+   "published": "2026-12-29T03:51:00Z",
+   "title": "İstanbul bir kez daha Gazze'nin sesi olacak",
+   "link": "https://www.trthaber.com/haber/gundem/istanbul-bir-kez-daha-gazzenin-sesi-olacak-968191.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg",
+   "story": "israil-in-gazze-ve-lubnan-a-saldirilari"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2026-12-29T03:50:37Z",
+   "title": "Küba’da beklenen saldırı",
+   "link": "https://www.milliyet.com.tr/dunya/kubada-beklenen-saldiri-7832182",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b32e5afd06999b4eafe6c99.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2026-12-29T03:45:00Z",
+   "title": "Bazı hava yolu şirketleri Küba uçuşlarını askıya aldı",
+   "link": "https://haberglobal.com/dunya/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-560265",
+   "image": "https://i.haberglobal.com/storage/files/images/2026/12/29/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-ienj.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2026-12-29T03:33:45Z",
+   "title": "Bazı hava yolu şirketleri Küba uçuşlarını askıya aldı",
+   "link": "https://www.sozcu.com.tr/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-p394485",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/502jpg-XM1J6RaV00SB6sxTsyf-yw.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2026-12-29T03:25:09Z",
+   "title": "Latin Amerika'nın bazı ülkelerinden ABD'nin Küba'ya saldırısına protesto",
+   "link": "https://www.milliyet.com.tr/dunya/latin-amerikanin-bazi-ulkelerinden-abdnin-kubaya-saldirisina-protesto-7832697",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b3327d1d06999b4eafe6cf7.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2026-12-29T03:22:54Z",
+   "title": "Latin Amerika ülkelerinden ABD'nin Küba saldırısına farklı tepkiler",
+   "link": "https://www.sozcu.com.tr/latin-amerika-ulkelerinden-abd-nin-kuba-saldirisina-farkli-tepkiler-p394484",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/608jpg-qNf6koOJz0WpuY-Q37uR0g.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2026-12-29T03:17:00Z",
+   "title": "Yılın son krizi Karayipler'de patlak verdi! ABD'nin Küba saldırısının perde arkasında ne var?",
+   "link": "https://haberglobal.com/yazarlar/dunya-2027ye-yeni-bir-krizle-giriyor-kuba-gercekten-abd-icin-tehdit-miydi-560263",
+   "image": "https://i.haberglobal.com/storage/files/images/2026/12/29/dunya-2027ye-yeni-bir-krizle-giriyor-kuba-gercekten-abd-icin-tehdit-miydi-mbji.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T03:12:00Z",
+   "title": "Konya’da hafif ticari araç minibüse çarptı: 1 ölü, 11 yaralı",
+   "link": "https://www.birgun.net/haber/konyada-hafif-ticari-arac-minibuse-carpti-1-olu-11-yarali-754585",
+   "image": "https://static.birgun.net/resim/haber/2026/12/29/konyada-hafif-ticari-arac-minibuse-carpti-1-olu-11-yarali.jpg",
+   "story": "konya-da-kamyonet-ile-minibus-carpisti-bir-olu-11-yarali"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2026-12-29T03:03:00Z",
+   "title": "Konya'da yolcu minibüsü ile hafif ticari araç çarpıştı: 1 ölü, 11 yaralı",
+   "link": "https://www.evrensel.net/haber/6015989/konya-da-yolcu-minibusu-ile-hafif-ticari-arac-carpisti-1-olu-11-yarali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/376638.jpg",
+   "story": "konya-da-kamyonet-ile-minibus-carpisti-bir-olu-11-yarali"
+  },
+  {
+   "source": "Hürriyet",
+   "group": "progov",
+   "published": "2026-12-29T03:00:40Z",
+   "title": "Uranyumu değil puroyu zenginleştiriyorlar",
+   "link": "https://www.hurriyet.com.tr/yazarlar/ahmet-hakan/uranyumu-degil-puroyu-zenginlestiriyorlar-43430123",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33224a972beacfe6f50b1f.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T02:40:00Z",
+   "title": "Küba’dan ABD ile diyalog iddialarına yalanlama: Baskı altında görüşmeyiz",
+   "link": "https://www.birgun.net/haber/kubadan-abd-ile-diyalog-iddialarina-yalanlama-baski-altinda-gorusmeyiz-754584",
+   "image": "https://static.birgun.net/resim/haber/2026/12/29/kubadan-abd-ile-diyalog-iddialarina-yalanlama-baski-altinda-gorusmeyiz.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T02:25:00Z",
+   "title": "Lula da Silva’dan Küba çağrısı: BMGK acilen toplanmalı",
+   "link": "https://www.birgun.net/haber/lula-da-silvadan-kuba-cagrisi-bmgk-acilen-toplanmali-754583",
+   "image": "https://static.birgun.net/resim/haber/2026/12/29/lula-da-silvadan-kuba-cagrisi-bmgk-acilen-toplanmali.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2026-12-29T02:08:50Z",
+   "title": "Trump'tan Macron'a Küba tepkisi: Fransız Devrimi'yle uğraş",
+   "link": "https://www.sozcu.com.tr/trump-tan-macron-a-kuba-tepkisi-fransiz-devrimi-yle-ugras-p394482",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/85jpg-hofG1SIXxEinkdEZB_xskw.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T02:06:00Z",
+   "title": "Sağlıkta denetim kuralları değişti: Hastanelere risk puanı verilecek",
+   "link": "https://www.birgun.net/haber/saglikta-denetim-kurallari-degisti-hastanelere-risk-puani-verilecek-754582",
+   "image": "https://static.birgun.net/resim/haber/2026/12/29/saglikta-denetim-kurallari-degisti-hastanelere-risk-puani-verilecek.jpg",
+   "story": "saglik-hizmetlerinin-denetiminde-yeni-donem"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T02:00:00Z",
+   "title": "Kahrolsun emperyalist haydutluk: \"Ya vatan ya ölüm!\"",
+   "link": "https://www.birgun.net/haber/kahrolsun-emperyalist-haydutluk-ya-vatan-ya-olum-754561",
+   "image": "https://static.birgun.net/resim/haber/2026/12/28/kahrolsun-emperyalist-haydutluk-ya-vatan-ya-olum.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T02:00:00Z",
+   "title": "Küba’ya saldırılırken… Bir daha böyle bir yıl yaşamak ister misiniz? (II)",
+   "link": "https://www.birgun.net/makale/kubaya-saldirilirken-bir-daha-boyle-bir-yil-yasamak-ister-misiniz-ii-754574",
+   "image": "",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T02:00:00Z",
+   "title": "Enerji yoksulluğu büyüyecek: Elektrikte zam kapıda",
+   "link": "https://www.birgun.net/haber/enerji-yoksullugu-buyuyecek-elektrikte-zam-kapida-754558",
+   "image": "https://static.birgun.net/resim/haber/2026/12/28/enerji-yoksullugu-buyuyecek-elektrikte-zam-kapida.jpg",
+   "story": "emekli-maaslarina-yonelik-yeni-duzenleme-ve-aciklamalar"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-29T01:45:00Z",
+   "title": "İcra satışlarına ilişkin yönetmelik değişti: Mirasçılara özel düzenleme",
+   "link": "https://www.birgun.net/haber/icra-satislarina-iliskin-yonetmelik-degisti-mirascilara-ozel-duzenleme-754581",
+   "image": "https://static.birgun.net/resim/haber/2026/12/29/icra-satislarina-iliskin-yonetmelik-degisti-mirascilara-ozel-duzenleme.jpg",
+   "story": "ikinci-el-arac-satisinda-yeni-donem"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2026-12-29T01:42:04Z",
+   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
+   "link": "https://www.sozcu.com.tr/kuba-devlet-baskani-diaz-canel-den-abd-iddialarina-yanit-tamamen-asilsiz-p394478",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/887jpg--bj6qpJmNUunrtVsyXD_uw.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "group": "progov",
+   "published": "2026-12-29T01:33:33Z",
+   "title": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
+   "link": "https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098",
+   "image": "",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2026-12-29T01:20:00Z",
+   "title": "Küba'da ABD'nin saldırıları protesto edildi",
+   "link": "https://haberglobal.com/yasam/kubada-abdnin-saldirilari-protesto-edildi-560260",
+   "image": "https://i.haberglobal.com/storage/files/images/2026/12/29/kubada-abdnin-saldirilari-protesto-edildi-oywx.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2026-12-29T01:15:21Z",
+   "title": "Sağlık turizmi yönetmeliğinde değişiklik yapıldı",
+   "link": "https://www.sozcu.com.tr/saglik-turizmi-yonetmeliginde-degisiklik-yapildi-p394475",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/51jpg-hSKJbz9TG0Od-DkYLrzAsQ.jpg",
+   "story": "saglik-hizmetlerinin-denetiminde-yeni-donem"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Trump’ın saçma savaş bahanesi: İHA'sı var diyerek Küba'ya saldırdı",
+   "link": "https://www.yenisafak.com/dunya/trumpin-sacma-savas-bahanesi-ihasi-var-diyerek-kubaya-saldirdi-4886788",
+   "image": "https://img.piri.net/piri/ys/img/2026/12/29/cff89030-trumpin-sacma-savas-bahanesi-ihasi-var-diyerek.webp",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Havana bana Baltıklar sana",
+   "link": "https://www.yenisafak.com/dunya/havana-bana-baltiklar-sana-4886789",
+   "image": "https://img.piri.net/piri/ys/img/2026/12/29/cb78283d-havana-bana-baltiklar-sana.webp",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Küba için sağduyu çağrısı",
+   "link": "https://www.yenisafak.com/gundem/kuba-icin-sagduyu-cagrisi-4886796",
+   "image": "https://img.piri.net/piri/ys/img/2026/12/29/ded3a32b-kuba-icin-sagduyu-cagrisi.webp",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Kurt ile kuzu hikayesi: Küba",
+   "link": "https://www.yenisafak.com/yazarlar/abdullah-muradoglu/kurt-ile-kuzu-hikayesi-kuba-4886803",
+   "image": "https://img.piri.net/piri/ys/img/2026/12/29/b9fde1eb-kurt-ile-kuzu-hikayesi-kuba.webp",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "İHA'sı var diyerek Küba'yı vurdu",
+   "link": "https://www.yenisafak.com/galeri/gundem/ihasi-var-diyerek-kubayi-vurdu-4886812",
+   "image": "https://img.piri.net/piri/ys/img/2026/12/29/f3b76808-qjccjtjdjvjfml6m6poanf.webp",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Eski Küba Büyükelçisi Öktem ve Küba Derneği Başkanı Özkan Cumhuriyet’e konuştu: ‘Amaç Küba’yı Amerikan sermayesine açmak’",
+   "link": "https://www.cumhuriyet.com.tr/dunya/eski-kuba-buyukelcisi-oktem-ve-kuba-dernegi-baskani-ozkan-cumhuriyet-e-konustu-amac-kuba-yi-amerikan-sermayesine-acmak-2568749",
+   "image": "https://media.cumhuriyet.com.tr/Archive/63aec8ca-ebfa-411c-93ba-ef148fffac86.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Roma’dan Havana’ya... - Cengiz Kuday",
+   "link": "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/roma-dan-havana-ya-cengiz-kuday-2568800",
+   "image": "https://media.cumhuriyet.com.tr/Archive/edc9962e-9afc-41e2-b7ce-9b85aac01afd.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Küba’ya karşı ‘yıpratma savaşı’: 'Bu saldırganlığa ser tepki verilmeli'",
+   "link": "https://www.cumhuriyet.com.tr/dunya/kuba-ya-karsi-yipratma-savasi-bu-saldirganliga-ser-tepki-verilmeli-2568816",
+   "image": "https://media.cumhuriyet.com.tr/Archive/d79f6d0b-8226-440d-8ba4-3bd7ffa96ec4.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "Dünya susmadı, biz de susmayacağız",
+   "link": "https://www.yenisafak.com/yazarlar/ihsan-aktas/dunya-susmadi-biz-de-susmayacagiz-4886795",
+   "image": "https://img.piri.net/piri/ys/img/2026/12/29/ee6fdc37-dunya-susmadi-biz-de-susmayacagiz.webp",
+   "story": "israil-in-gazze-ve-lubnan-a-saldirilari"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2026-12-29T01:00:00Z",
+   "title": "İşgalin bilançosu çok ağır",
+   "link": "https://www.yenisafak.com/dunya/isgalin-bilancosu-cok-agir-4886802",
+   "image": "https://img.piri.net/piri/ys/img/2026/12/29/aa30af4c-isgalin-bilancosu-cok-agir.webp",
+   "story": "israil-in-gazze-ve-lubnan-a-saldirilari"
+  },
+  {
+   "source": "Habertürk",
+   "group": "progov",
+   "published": "2026-12-29T00:04:13Z",
+   "title": "Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı",
+   "link": "https://www.haberturk.com/gundem/saglik-turizminde-yonetmelik-degisikligi-resmi-gazete-de-yayimlandi-3938519",
+   "image": "https://im.haberturk.com/l/2026/12/29/ver1798502623/3938519/jpg/1920x1080",
+   "story": "saglik-hizmetlerinin-denetiminde-yeni-donem"
+  },
   {
    "source": "Anadolu Ajansı",
    "group": "progov",
@@ -6777,6 +7123,15 @@
    "story": "egitime-kar-engeli"
   },
   {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-28T22:44:00Z",
+   "title": "Almanya'da 40'a yakın kentte Küba'ya destek eylemi: \"Saldırı boyun eğmeyen herkese\"",
+   "link": "https://www.birgun.net/haber/almanya-da-40-a-yakin-kentte-kuba-ya-destek-eylemi-saldiri-boyun-egmeyen-herkese-754577",
+   "image": "https://static.birgun.net/resim/haber/2026/12/29/almanya-da-40-a-yakin-kentte-kuba-ya-destek-eylemi-saldiri-boyun-egmeyen-herkese.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
    "source": "Akşam",
    "group": "progov",
    "published": "2026-12-28T22:41:00Z",
@@ -6819,6 +7174,15 @@
    "title": "Afrika Birliği'nden Küba'ya destek",
    "link": "https://www.evrensel.net/haber/6015985/afrika-birligi-nden-kuba-ya-destek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
    "image": "https://www.evrensel.net/images/1280/upload/dosya/376634.jpg",
+   "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2026-12-28T22:08:00Z",
+   "title": "Ahmet Hakan'ın programında utandıran görüntüler: Küba saldırısı şov malzemesi yapıldı",
+   "link": "https://www.birgun.net/haber/ahmet-hakan-in-programinda-utandiran-goruntuler-kuba-saldirisi-sov-malzemesi-yapildi-754576",
+   "image": "https://static.birgun.net/resim/haber/2026/12/29/ahmet-hakan-in-programinda-utandiran-goruntuler-kuba-saldirisi-sov-malzemesi-yapildi.jpg",
    "story": "abd-ve-kuba-arasindaki-gerilim"
   },
   {
@@ -6962,6 +7326,15 @@
    "published": "2026-12-28T21:20:32Z",
    "title": "Sağlıkta yeni denetim dönemi! Resmi Gazete’de yayımlanan kararla hastaneler mercek altında",
    "link": "https://www.ahaber.com.tr/gundem/2026/12/29/saglikta-yeni-denetim-donemi-resmi-gazetede-yayimlanan-kararla-hastaneler-mercek-altinda",
+   "image": "https://iaahbr.tmgrup.com.tr/c9f063/1200/1200/235/0/720/486?u=https://iahbr.tmgrup.com.tr/2026/12/29/saglikta-yeni-denetim-donemi-resmi-gazetede-yayimlanan-kararla-hastaneler-mercek-altinda-1798492754049.jpg",
+   "story": "saglik-hizmetlerinin-denetiminde-yeni-donem"
+  },
+  {
+   "source": "A Haber",
+   "group": "progov",
+   "published": "2026-12-28T21:20:32Z",
+   "title": "Sağlıkta yeni denetim dönemi! Resmi Gazete’de yayımlanan kararla hastaneler mercek altında",
+   "link": "https://www.ahaber.com.tr/gundem/2026/12/29/saglikta-yeni-denetim-donemi-resmi-gazetede",
    "image": "https://iaahbr.tmgrup.com.tr/c9f063/1200/1200/235/0/720/486?u=https://iahbr.tmgrup.com.tr/2026/12/29/saglikta-yeni-denetim-donemi-resmi-gazetede-yayimlanan-kararla-hastaneler-mercek-altinda-1798492754049.jpg",
    "story": "saglik-hizmetlerinin-denetiminde-yeni-donem"
   },
@@ -7162,6 +7535,15 @@
    "link": "https://www.gazetepencere.com/dis-haber/berlinde-binler-kubaya-destek-icin-abd-buyukelciligine-yurudu-728264h",
    "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2026/12/28/berlinde-binler-kubaya-destek-icin-abd-buyukelciligine-yurudu-jyxf.jpg",
    "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Sabah",
+   "group": "progov",
+   "published": "2026-12-28T20:42:26Z",
+   "title": "Türkiye, Kızılelma ve Kaan'la büyük sıçrama yaptı",
+   "link": "https://www.sabah.com.tr/gundem/2026/12/29/turkiye-kizilelma-ve-kaanla-buyuk-sicrama-yapti",
+   "image": "https://iasbh.tmgrup.com.tr/7be5f8/1200/675/56/0/777/405?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/turkiye-kizilelma-ve-kaanla-buyuk-sicrama-yapti-1798490489304.jpeg",
+   "story": "kaan-in-seri-uretime-esas-ilk-prototipi-uctu"
   },
   {
    "source": "Haber Global",
@@ -7576,6 +7958,15 @@
    "link": "https://www.cnnturk.com/dunya/kubali-bakan-abdye-meydan-okudu-liderlerimiz-gerekirse-burada-olecek-3514938",
    "image": "",
    "story": "abd-ve-kuba-arasindaki-gerilim"
+  },
+  {
+   "source": "Sabah",
+   "group": "progov",
+   "published": "2026-12-28T19:24:03Z",
+   "title": "Bahçeli’den ezber bozan barış çağrısı",
+   "link": "https://www.sabah.com.tr/yazarlar/ovur/2026/12/29/bahceliden-ezber-bozan-baris-cagrisi",
+   "image": "",
+   "story": "bahceli-nin-baris-vizyonu-cagrisi"
   },
   {
    "source": "Cumhuriyet",
@@ -114442,277 +114833,16 @@
    "link": "https://www.ahaber.com.tr/gundem/2026/11/29/turkiyede-batum-boykotu-buyuyor",
    "image": "https://iaahbr.tmgrup.com.tr/93381a/0/0/0/0/2048/1366?u=https://iahbr.tmgrup.com.tr/2026/11/29/1795926239535.jpg",
    "story": "batum-daki-turk-taraftarlara-mudahale"
-  },
-  {
-   "source": "Milliyet",
-   "group": "progov",
-   "published": "2026-11-29T04:01:26Z",
-   "title": "Konaklama vergisi %1 uygulanacak",
-   "link": "https://www.milliyet.com.tr/ekonomi/konaklama-vergisi-1-uygulanacak-7710087",
-   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b0b3eb8d71aab190dd8180a.jpg",
-   "story": "konaklama-vergisi-uygulamalari"
-  },
-  {
-   "source": "Hürriyet",
-   "group": "progov",
-   "published": "2026-11-29T04:00:00Z",
-   "title": "Tahir Elçi’ye 11. yıl anması",
-   "link": "https://www.hurriyet.com.tr/gundem/tahir-elciye-11-yil-anmasi-43394700",
-   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0b2e7891770ee9b57de21e.jpg",
-   "story": "tahir-elci-nin-anilmasi"
-  },
-  {
-   "source": "Gazete Pencere",
-   "group": "independent",
-   "published": "2026-11-29T04:00:00Z",
-   "title": "Canımız için de ücretimiz için de meydandayız",
-   "link": "https://www.gazetepencere.com/yazarlar/canimiz-icin-de-ucretimiz-icin-de-meydandayiz-724749h",
-   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2026/11/28/canimiz-icin-de-ucretimiz-icin-de-meydandayiz-bsrt.jpg",
-   "story": "kartal-mitingi-adalet-ekmek-ve-ozgurluk"
-  },
-  {
-   "source": "Yeni Akit",
-   "group": "progov",
-   "published": "2026-11-29T03:56:00Z",
-   "title": "Türk F-16'ları Avrupa'ya ulaştı! 1 Nisan'a kadar 7/24 alarm nöbeti tutacaklar",
-   "link": "https://www.yeniakit.com.tr/haber/turk-f-16lari-avrupaya-ulasti-1-nisana-kadar-724-alarm-nobeti-tutacaklar-2036240.html",
-   "image": "",
-   "story": "turk-hava-kuvvetleri-nin-romanya-daki-nato-gorevi"
-  },
-  {
-   "source": "Yeni Akit",
-   "group": "progov",
-   "published": "2026-11-29T03:44:00Z",
-   "title": "Arnavutluk'ta milli bayramda sokaklar karıştı! Binlerce öğrenci meydanlara indi",
-   "link": "https://www.yeniakit.com.tr/haber/arnavutlukta-milli-bayramda-sokaklar-karisti-binlerce-ogrenci-meydanlara-indi-2036239.html",
-   "image": "",
-   "story": "arnavutluk-ta-ogrenci-protestolari"
-  },
-  {
-   "source": "Yeni Akit",
-   "group": "progov",
-   "published": "2026-11-29T03:01:00Z",
-   "title": "Esenyurt'ta kız çocuklarını taciz eden şahıs yakalandı",
-   "link": "https://www.yeniakit.com.tr/haber/esenyurtta-kiz-cocuklarini-taciz-eden-sahis-yakalandi-2036236.html",
-   "image": "",
-   "story": "esenyurt-ta-kiz-cocuklarini-taciz-eden-sahsin-yakalanmasi"
-  },
-  {
-   "source": "Sözcü",
-   "group": "opposition",
-   "published": "2026-11-29T02:07:04Z",
-   "title": "Netanyahu ilk başbakanlık şartından vazgeçti: Eisenkot ile masaya oturacak",
-   "link": "https://www.sozcu.com.tr/netanyahu-ilk-basbakanlik-sartindan-vazgecti-eisenkot-ile-masaya-oturacak-p385200",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/977jpg-w6sGlPppn0GZnF3Un2YG-w.jpg",
-   "story": "iran-abd-ve-israil-gerilimi"
-  },
-  {
-   "source": "CNN Türk",
-   "group": "progov",
-   "published": "2026-11-29T01:38:45Z",
-   "title": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
-   "link": "https://www.cnnturk.com/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-3499221",
-   "image": "",
-   "story": "iran-abd-ve-israil-gerilimi"
-  },
-  {
-   "source": "Sözcü",
-   "group": "opposition",
-   "published": "2026-11-29T01:00:05Z",
-   "title": "Galatasaray'ın efsaneleri arasındaydı! Gözyaşlarıyla futbolu bıraktı",
-   "link": "https://www.sozcu.com.tr/galatasaray-in-efsaneleri-arasindaydi-gozyaslariyla-futbolu-birakti-p385203",
-   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/11/muslera2jpg-RDcTqk4gFUWb9vXADCBo_g.jpg",
-   "story": "fernando-muslera-nin-futbolu-birakmasi"
-  },
-  {
-   "source": "Yeni Şafak",
-   "group": "progov",
-   "published": "2026-11-29T01:00:00Z",
-   "title": "Gazze’de Sınır Tanımayan Doktorlar’a saldırı",
-   "link": "https://www.yenisafak.com/dunya/gazzede-sinir-tanimayan-doktorlara-saldiri-4877551",
-   "image": "https://img.piri.net/piri/ys/img/2026/11/29/773aeb25-gazzede-sinir-tanimayan-doktorlara-saldiri.webp",
-   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
-  },
-  {
-   "source": "Yeni Şafak",
-   "group": "progov",
-   "published": "2026-11-29T01:00:00Z",
-   "title": "Hamas’tan ümmete dayanışma çağrısı",
-   "link": "https://www.yenisafak.com/dunya/hamastan-ummete-dayanisma-cagrisi-4877553",
-   "image": "https://img.piri.net/piri/ys/img/2026/11/29/70fadfac-hamastan-ummete-dayanisma-cagrisi.webp",
-   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
-  },
-  {
-   "source": "Yeni Şafak",
-   "group": "progov",
-   "published": "2026-11-29T01:00:00Z",
-   "title": "İsrail’e artık daha fazlası yok",
-   "link": "https://www.yenisafak.com/dunya/israile-artik-daha-fazlasi-yok-4877554",
-   "image": "https://img.piri.net/piri/ys/img/2026/11/29/7290d873-israile-artik-daha-fazlasi-yok.webp",
-   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
-  },
-  {
-   "source": "Yeni Şafak",
-   "group": "progov",
-   "published": "2026-11-29T01:00:00Z",
-   "title": "İslam dünyasına birlik çağrısı",
-   "link": "https://www.yenisafak.com/gundem/islam-dunyasina-birlik-cagrisi-4877561",
-   "image": "https://img.piri.net/piri/ys/img/2026/11/29/41ea56e3-islam-dunyasina-birlik-cagrisi.webp",
-   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
-  },
-  {
-   "source": "Yeni Şafak",
-   "group": "progov",
-   "published": "2026-11-29T01:00:00Z",
-   "title": "Yüreğimizde hissediyoruz: Gazze sokaklarında Beşiktaş var",
-   "link": "https://www.yenisafak.com/gundem/yuregimizde-hissediyoruz-gazze-sokaklarinda-besiktas-var-4877569",
-   "image": "https://img.piri.net/piri/ys/img/2026/11/29/7aec9efb-yuregimizde-hissediyoruz-gazze-sokaklarinda.webp",
-   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
-  },
-  {
-   "source": "Yeni Şafak",
-   "group": "progov",
-   "published": "2026-11-29T01:00:00Z",
-   "title": "'Dönüşümlü' başbakanlık müzakeresi",
-   "link": "https://www.yenisafak.com/dunya/donusumlu-basbakanlik-muzakeresi-4877552",
-   "image": "https://img.piri.net/piri/ys/img/2026/11/29/a145a91c-donusumlu-basbakanlik-muzakeresi.webp",
-   "story": "iran-abd-ve-israil-gerilimi"
-  },
-  {
-   "source": "Sabah",
-   "group": "progov",
-   "published": "2026-11-29T00:18:25Z",
-   "title": "Mehmetçik, Libyalı denizcileri eğitiyor",
-   "link": "https://www.sabah.com.tr/gundem/2026/11/29/mehmetcik-libyali-denizcileri-egitiyor",
-   "image": "https://iasbh.tmgrup.com.tr/9be335/1200/675/0/0/603/340?u=https://isbh.tmgrup.com.tr/sbh/2026/11/29/mehmetcik-libyali-denizcileri-egitiyor-1795911424809.jpeg",
-   "story": "pkk-kck-operasyonlari-ve-guvenlik-gelismeleri"
-  },
-  {
-   "source": "Sabah",
-   "group": "progov",
-   "published": "2026-11-29T00:02:00Z",
-   "title": "NATO hava sahası Türk F-16’larına emanet",
-   "link": "https://www.sabah.com.tr/gundem/2026/11/29/nato-hava-sahasi-turk-f-16larina-emanet",
-   "image": "https://iasbh.tmgrup.com.tr/83f89f/1200/675/0/263/1687/1212?u=https://isbh.tmgrup.com.tr/sbh/2026/11/29/1795910478717.jpeg",
-   "story": "turk-hava-kuvvetleri-nin-romanya-daki-nato-gorevi"
   }
  ],
  "skipped": {
-  "https://www.milliyet.com.tr/gundem/cankirida-2-katli-evde-yangin-1-kisi-hayatini-kaybetti-7710181": "2026-11-29T01:46:21Z",
-  "https://www.milliyet.com.tr/gundem/nevsehirde-6-farkli-evin-komurluk-ve-odunlugu-yandi-7710180": "2026-11-29T00:28:18Z",
-  "https://www.cnnturk.com/magazin/masterchef-eleme-adayi-28-kasim-2026-masterchefte-eleme-adayi-kim-oldu-dokunulmazlik-oyununu-hangi-takim-kazandi-3499174": "2026-11-29T00:49:32Z",
-  "https://www.cnnturk.com/magazin/guller-ve-gunahlar-43-bolum-izle-kanal-d-full-hd-murat-yildirim-ve-cemre-bayselli-guller-ve-gunahlar-43-bolum-izleme-ekrani-3499188": "2026-11-29T00:48:12Z",
-  "https://www.cnnturk.com/magazin/guller-ve-gunahlar-44-bolum-fragmani-izle-kanal-d-murat-yildirim-ve-cemre-bayselli-guller-ve-gunahlar-44-bolum-fragmani-yayinlandi-mi-3499189": "2026-11-29T00:48:24Z",
-  "https://www.cnnturk.com/turkiye/selcuk-bayraktar-avrupanin-bir-yilda-yaptigi-yeniligi-bir-gunde-yapiyoruz-3499216": "2026-11-29T00:05:48Z",
-  "https://www.cnnturk.com/resmi-ilanlar/uskudar-belediye-baskanligi-3499162": "2026-11-29T00:00:50Z",
-  "https://www.cnnturk.com/resmi-ilanlar/trabzon-buyuksehir-belediyesi-destek-hizmetleri-dairesi-baskanligi-3499166": "2026-11-29T00:00:50Z",
-  "https://www.cnnturk.com/video/turkiye/teror-gitti-simdi-uretim-ve-kesif-var-diyarbakirda-7-noktada-petrol-aranacak-3499215": "2026-11-29T00:33:30Z",
-  "https://www.yenisafak.com/yazarlar/hayreddin-karaman/bir-yazimin-ettikleri-4877535": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/formula-1-istanbul-zirveye-cikti-4877537": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/hayat/sairler-sehrinde-edebiyat-soleni-4877539": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/yasar-sungu/mal-musteriye-satilir-4877540": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/ekonomi/emekli-zammina-840-milyar-liralik-ilave-odenek-4877541": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/yusuf-dinc/zimem-defterinin-suphan-gogusluleri-4877542": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/ekonomi/faizsiz-dayanisma-modeli-dunyaya-aciliyor-4877543": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/ahmet-unlu/memurun-yol-izni-amirin-lutfu-olmaktan-cikarilmalidir-4877544": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/teknoloji/sirketlere-siber-kalkan-sart-4877546": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/ekonomi/ticaretin-de-otesinde-bir-yol-4877547": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/yusuf-kaplan/kitapsiz-bir-dunya-kurulamaz-oncu-kusaklari-ve-medeniyeti-yeniden-insa-yolculuklari-4877548": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/kievden-karadenizde-ateskes-cagrisi-4877549": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/abdullah-muradoglu/soykirima-karsi-providence-modeli-4877550": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/ihsan-aktas/dogu-akdeniz-jeopolitigi-kokten-degisiyor-4877555": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/mecliste-cilingir-sofrasi-4877556": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/borc-icindeki-belplastan-405-milyonluk-sponsorluk-4877557": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/telefonundan-fuhus-pazarligi-cikti-4877558": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/ersin-celik/silinenin-yerine-yazilanlar-4877559": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/ege-ve-d-akdeniz-baris-denizi-olmali-4877560": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/fatma-barbarosoglu/erkekler-yorgun-kadinlar-parlak-ve-kivrak-4877562": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/polise-mesai-geliyor-emniyette-tarihi-reform-4877563": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/fonlarda-nihai-odeme-hesabi-cikarilamadi-4877564": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/ismail-kilicarslan/sen-ne-guzelsin-4877565": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/hayat-kurtaran-uyari-sabit-kalin-yardim-cagirin-4877566": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/gundem/10-saat-sonra-guzel-haber-4877567": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/yazarlar/dursun-gurlek/hazreti-mevlananin-el-yazisi-nasil-bulundu-4877568": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/hayat/ofiste-neden-uyku-bastirir-4877571": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/hayat/alerji-her-yasta-kapinizi-calabilir-4877572": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/hayat/baharatlar-yemegin-sadece-tadini-degistirmiyor-4877573": "2026-11-29T01:00:00Z",
-  "https://www.yenisafak.com/galeri/gundem/polise-mesai-geliyor-4877574": "2026-11-29T01:00:00Z",
-  "https://www.haberturk.com/gundem/bir-saatte-6-yer-kundakladi-3930928": "2026-11-29T00:13:23Z",
-  "https://www.ntv.com.tr/turkiye/galeri-kisliklari-cikartin-istanbulda-hava-buz-kesecek-tum-ilcelere-sari-kodlu-uyari-yapildi-1753058": "2026-11-29T00:18:13Z",
-  "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-29-kasim-2026-1753048": "2026-11-29T03:00:00Z",
-  "https://www.sozcu.com.tr/yangin-cikan-evde-faruk-donmezin-cansiz-bedeni-bulundu-p385204": "2026-11-29T02:10:06Z",
-  "https://www.sozcu.com.tr/mahallede-ayni-anda-cikan-6-yangin-polisleri-harekete-gecirdi-p385202": "2026-11-29T00:36:16Z",
-  "https://www.cumhuriyet.com.tr/turkiye/akp-li-belediyede-adrese-teslim-arac-kiralama-ihaleleri-6-yilda-52-9-milyon-liralik-arac-ihalesi-2560267": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/turkiye/menzil-de-rotterdam-dergahina-iliskin-kardesler-arasi-suren-dava-hararetlenerek-suruyor-seyh-dergahi-haciz-kondurdu-2560268": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/turkiye/2027-butcesi-tbmm-plan-ve-butce-komisyonu-nda-yaklasik-38-gun-suren-gorusmelerin-ardindan-kabul-edildi-muhalefete-virgul-degistirtmediler-2560269": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/turkiye/umraniye-de-yapilmasi-planlanan-cami-projesinde-soru-isaretleri-yer-secimi-dikkat-cekti-2560300": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/kultur-sanat/dramatik-gerilim-kagittan-kaplan-ile-fantastik-kara-komedi-buddy-gosterimde-aile-baginin-gucu-2560302": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/cizerler/kim-kime-dum-duma-29-kasim-2026-2560304": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/pazar-yazilari/kadina-siddet-toplumun-utanci-2560291": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/pazar-yazilari/bruksel-satisa-cikarildi-2560292": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/pazar-yazilari/sehir-hakki-barinma-hakki-yasam-hakki-2560293": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/saglik/el-temizlerken-yapilan-bes-hata-enfeksiyon-riskini-artiriyor-dogru-bilinen-yanlislar-2560294": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/saglik/bobrek-hastaligi-sinsi-ilerliyor-erken-beslenme-destegi-kritik-onem-tasiyor-2560295": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/saglik/ara-tatil-bitti-okul-basladi-cocuklarin-duygularini-gozardi-etmeyin-2560297": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/saglik/antibiyotik-direnci-alarm-veriyor-dogru-tani-ve-akilci-kullanim-2560298": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/bilim-teknoloji/bilimde-kasim-kirilmasi-makine-cozdu-insan-anlamaya-calisiyor-2560303": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/emre-kongar/turkiye-boyle-degildi-anilar-ve-yorumlar-2560274": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/ozdemir-ince/ak-parti-degil-akp-2560276": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/elektronik-oy-sistemine-hayir-2560277": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/orhan-bursali/yeni-parti-uzerindeki-pkk-ve-iktidar-baskisi-2560279": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/nilgun-cerrahoglu/ne-yaptiysam-devlet-icin-yaptim-2560280": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/mine-g-kirikkanat/bir-varmis-bir-yokmus-2560281": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/isil-ozgenturk/biz-hepimiz-eskiyayiz-hatirlatalim-2560282": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/zeynep-oral/kiriklar-ve-kirginliklar-2560283": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/erman-kunter/satranc-ve-basketbol-2560284": "2026-11-29T01:00:00Z",
-  "https://www.cumhuriyet.com.tr/yazarlar/tugrul-aksar/havuzu-buyut-dengeyi-koru-2560285": "2026-11-29T01:00:00Z",
-  "https://www.birgun.net/makale/meydanlarda-yeni-bir-muhalefet-doguyor-749040": "2026-11-29T02:38:00Z",
-  "https://www.birgun.net/makale/cop-31-halklarin-zirvesi-ve-antalya-altin-portakal-film-festivalinden-artakalan-749039": "2026-11-29T02:37:00Z",
-  "https://www.birgun.net/makale/emeklilik-reformist-olmayan-bir-reform-mumkun-mu-749038": "2026-11-29T02:21:00Z",
-  "https://www.birgun.net/makale/bir-skandalin-orttugu-iktidar-iliskisi-yapay-zeka-caginda-mulkiyet-devlet-ve-mesruiyet-749037": "2026-11-29T02:19:00Z",
-  "https://www.birgun.net/makale/muzik-sende-3-bin-400-uye-resmi-kayitta-21-749036": "2026-11-29T02:17:00Z",
-  "https://www.birgun.net/makale/beyni-emekli-etmeden-once-otopsi-yapalim-mi-749031": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/bilim-ve-demokrasi-749032": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/ozbekistanda-kimlik-insasi-749016": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/3-aralikta-kutlama-mesaji-yayimlamayin-hesap-verin-749034": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/metafor-749033": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/mazgaldan-mazgala-749027": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/altyapi-yoksa-749024": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/turkiyenin-vergilendirme-kapasitesi-749020": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/makale/700-milyon-dolarlik-vitrin-749017": "2026-11-29T02:00:00Z",
-  "https://www.birgun.net/haber/yalcin-kucuk-le-iki-yil-ayni-cezaevinde-anilar-kitap-oldu-749035": "2026-11-29T01:39:00Z",
-  "https://www.birgun.net/haber/iceriden-disariya-mektuplar-ilk-nefes-son-nefes-749030": "2026-11-29T01:27:00Z",
-  "https://www.birgun.net/haber/beslenme-cantasi-pahalandi-meb-ucretsiz-yemek-talebine-sessiz-749029": "2026-11-29T01:26:00Z",
-  "https://www.birgun.net/haber/cocuk-adaleti-yetiskin-cezaevlerinde-hak-ihlalleri-buyuyor-749028": "2026-11-29T01:21:00Z",
-  "https://www.birgun.net/haber/fon-vurgununda-tahliyeler-pes-pese-akp-baglantilari-yanit-bekliyor-749026": "2026-11-29T00:54:00Z",
-  "https://www.birgun.net/haber/saray-rejimine-karsi-yan-yana-birlesik-mucadele-cagrisi-749025": "2026-11-29T00:45:00Z",
-  "https://www.birgun.net/haber/yoksulluga-yolsuzluga-baskiya-karsi-bugun-adres-kartal-749023": "2026-11-29T00:34:00Z",
-  "https://www.birgun.net/haber/odtu-de-promosyon-tepkisi-irademizi-yok-sayamazsiniz-749022": "2026-11-29T00:04:00Z",
-  "https://www.birgun.net/haber/emekli-zam-bekliyor-imf-vergi-istiyor-749021": "2026-11-28T23:57:00Z",
-  "https://www.evrensel.net/haber/6011653/evrensel-in-manseti-dugumu-emekci-cozecek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2026-11-29T00:00:00Z",
-  "https://www.diken.com.tr/arastirma-diller-degisse-de-beynin-anlami-isleyisi-degismiyor/?utm_source=rss&utm_medium=rss&utm_campaign=arastirma-diller-degisse-de-beynin-anlami-isleyisi-degismiyor": "2026-11-29T03:00:00Z",
-  "https://www.diken.com.tr/dunyaya-yakin-bir-supernova-yildiz-patlamasindaki-sirlarini-aciga-cikarabilir/?utm_source=rss&utm_medium=rss&utm_campaign=dunyaya-yakin-bir-supernova-yildiz-patlamasindaki-sirlarini-aciga-cikarabilir": "2026-11-29T01:30:00Z",
-  "https://www.diken.com.tr/beynimizin-gercekten-yalniz-yuzde-10unu-mu-kullaniyoruz/?utm_source=rss&utm_medium=rss&utm_campaign=beynimizin-gercekten-yalniz-yuzde-10unu-mu-kullaniyoruz": "2026-11-29T00:00:06Z",
-  "https://kisadalga.net/yazar/emekciler-kartal-meydaninda-yoksulluga-yolsuzluga-ve-emperyalist-savasa-karsi-insanca-yasam-141966": "2026-11-29T01:32:00Z",
   "https://www.sabah.com.tr/gundem/2026/11/29/tbmm-baskani-kurtulmus-melbournede-turk-toplumu-bulusmasi-programinda-konustu": "2026-11-29T10:29:07Z",
-  "https://www.sabah.com.tr/gundem/2026/11/29/ysk-siber-saldirilara-karsi-secim-provasi-yapiyor": "2026-11-29T00:40:36Z",
-  "https://www.sabah.com.tr/gundem/2026/11/29/hukuk-karsisinda-hic-kimse-imtiyazli-degil": "2026-11-29T00:35:08Z",
-  "https://www.sabah.com.tr/gundem/2026/11/29/istanbuldan-xe-siber-saldiri-iddiasi": "2026-11-29T00:34:02Z",
-  "https://www.sabah.com.tr/gundem/2026/11/29/egeyi-baris-denizi-yapalim": "2026-11-28T23:48:25Z",
   "https://www.ahaber.com.tr/gundem/2026/11/29/halkali-kapikule-hizli-tren-hatti-ne-zaman-bitecek": "2026-11-29T08:17:36Z",
   "https://www.ahaber.com.tr/gundem/2026/11/29/unlu-profesore-buyuk-sok-hocam-bu-ne-demek-mesajiyla-fark-etti-korkutucu-ve-urkutucu": "2026-11-29T08:00:10Z",
   "https://www.ahaber.com.tr/gundem/2026/11/29/dogadan-tek-tek-toplayip-yapiyor-emeklilik-hobisi-sanata-donustu": "2026-11-29T07:32:07Z",
-  "https://www.ahaber.com.tr/yazarlar/erhan-afyoncu/2026/11/29/saraya-gelen-elcileri-aslanla-korkuturduk": "2026-11-29T04:04:45Z",
-  "https://www.ahaber.com.tr/yazarlar/mahmut-ovur/2026/11/29/besiktasin-itiraz-ruhu": "2026-11-29T04:04:25Z",
-  "https://www.ahaber.com.tr/yazarlar/hasmet-babaoglu/2026/11/29/bu-kosturmacada-biz-kimiz": "2026-11-29T04:04:11Z",
-  "https://www.ahaber.com.tr/yazarlar/okan-muderrisoglu/2026/11/29/milli-kimliginizden-kopmadan-guclenin": "2026-11-29T04:03:58Z",
-  "https://www.ahaber.com.tr/yazarlar/melih-altinok/2026/11/29/ozgur-ozel-kimi-aciklayacak": "2026-11-29T04:03:44Z",
-  "https://www.ahaber.com.tr/yazarlar/ekrem-kiziltas/2026/11/29/fon-krizi-erken-patlatilan-tezgah": "2026-11-29T04:02:53Z",
-  "https://www.ahaber.com.tr/yazarlar/bulent-erandac/2026/11/29/2027-yili-27-trilyon": "2026-11-29T04:02:31Z",
   "https://www.hurriyet.com.tr/sporarena/marcadan-mourinhoya-arda-guler-elestirisi-yapilan-hatanin-bedeli-agir-oldu-43394871": "2026-11-29T07:35:23Z",
   "https://www.hurriyet.com.tr/gundem/davetle-gittigi-evde-pusu-iddiasi-tavayla-vurulup-parasi-alindi-43395373": "2026-11-29T14:45:00Z",
   "https://www.hurriyet.com.tr/gundem/dukkanini-kapatip-evine-cikti-apartman-merdivenlerinde-olu-bulundu-43395343": "2026-11-29T14:06:00Z",
-  "https://www.hurriyet.com.tr/dunya/kievde-savas-kisi-korkusu-43394753": "2026-11-29T04:00:00Z",
   "https://www.hurriyet.com.tr/aile/galeri-populer-guzellik-trendlerine-bilimsel-mercek-gua-sha-ve-yuz-rolleri-gercekten-ise-yariyor-mu-43392035": "2026-11-29T06:03:11Z",
   "https://www.hurriyet.com.tr/gundem/samsunda-baris-gorusmesi-silahli-kavgayla-bitti-iki-yarali-43395207": "2026-11-29T11:58:00Z",
   "https://www.hurriyet.com.tr/gundem/bir-anlik-temas-faciaya-donustu-kozalak-toplarken-akima-kapildi-43395141": "2026-11-29T10:53:34Z",
@@ -114720,17 +114850,10 @@
   "https://www.hurriyet.com.tr/gundem/sabah-yuruyusunde-fark-edildi-sahilde-olu-yavru-yunus-bulundu-43395027": "2026-11-29T08:57:48Z",
   "https://www.hurriyet.com.tr/gundem/istanbuldaki-mekan-iki-gun-arayla-kursunlanmisti-saldirinin-nedeni-ortaya-cikti-43394942": "2026-11-29T08:10:00Z",
   "https://www.hurriyet.com.tr/gundem/taslara-hayat-veriyor-emeklilikte-kurdugu-minyatur-dunya-dikkat-cekiyor-43394905": "2026-11-29T07:23:33Z",
-  "https://www.hurriyet.com.tr/gundem/ibb-meclisinde-kritik-denge-4-uye-ak-partiye-gecti-43394702": "2026-11-29T04:00:00Z",
   "https://www.hurriyet.com.tr/yazarlar/barbaros-tapan/musluman-karakterler-hakkinda-yeterince-iyi-hikaye-anlatilmiyor-43394799": "2026-11-29T04:23:31Z",
   "https://www.hurriyet.com.tr/kelebek/magazin/kanserle-savasini-anlattigi-goruntuler-olay-oldu-cocuklarindan-gelen-mesajlari-okurken-gozyaslarina-boguldu-cok-guclusun-43394999": "2026-11-29T09:27:10Z",
   "https://www.hurriyet.com.tr/kelebek/hayat/yahudi-kokenli-sarkici-linet-soykirimi-lanetliyorum-43394970": "2026-11-29T08:15:00Z",
   "https://www.hurriyet.com.tr/kelebek/hayat/sessizligin-nedeni-cezaevi-43394809": "2026-11-29T04:48:00Z",
-  "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/bizim-evde-de-gundelik-hayat-var-isler-yemek-sohbet-kediler-43394745": "2026-11-29T04:00:00Z",
-  "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/genclerimizin-desteklenmesi-toplumsal-ve-kulturel-bir-sorumluluk-43394756": "2026-11-29T04:00:00Z",
-  "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/genc-ardanin-kararlari-43394760": "2026-11-29T04:00:00Z",
-  "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/surdurulebilir-ekonomi-gezegene-ve-dogaya-zarar-vermez-43394725": "2026-11-29T04:00:00Z",
-  "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/kiviler-dondu-flamingolar-kaldi-43394759": "2026-11-29T04:00:00Z",
-  "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/hic-gormemis-olan-nasil-hayal-ediyor-43394659": "2026-11-29T04:00:00Z",
   "https://www.hurriyet.com.tr/sporarena/burak-yilmazdan-istifa-tezahuratlarina-yanit-cok-kirildim-43395313": "2026-11-29T13:33:01Z",
   "https://www.hurriyet.com.tr/gundem/yapay-zekayla-profesorun-sesini-kopyaladilar-iyi-olmazsaniz-diplomami-yakarim-dedirttiler-43394859": "2026-11-29T06:54:00Z",
   "https://www.hurriyet.com.tr/gundem/okul-onundeki-vahsette-aci-detaylar-ortaya-cikti-filiz-16-yil-once-severek-evlenmis-43394979": "2026-11-29T08:38:00Z",
@@ -114747,9 +114870,6 @@
   "https://www.milliyet.com.tr/gundem/kar-trakyadan-geliyor-istanbul-beyaza-burunecek-mi-orhan-senden-7-8-aralik-uyarisi-7710469": "2026-11-29T15:07:34Z",
   "https://www.milliyet.com.tr/gundem/eskisehirde-kokorecci-dukkanini-kapatip-evine-cikti-merdivenlerde-olu-bulundu-7710453": "2026-11-29T13:11:08Z",
   "https://www.milliyet.com.tr/ekonomi/ticaret-bakani-bolattan-uyusturucuyla-mucadele-mesaji-7710499": "2026-11-29T14:17:25Z",
-  "https://www.milliyet.com.tr/ekonomi/cuma-alisverisine-yapay-zeka-destegi-7710147": "2026-11-29T04:01:28Z",
-  "https://www.milliyet.com.tr/ekonomi/yuksek-fiyatlar-frene-bastiriyor-7710146": "2026-11-29T04:01:27Z",
-  "https://www.milliyet.com.tr/ekonomi/ticari-sirlari-icin-applea-dava-acti-7710140": "2026-11-29T04:01:26Z",
   "https://www.cnnturk.com/video/turkiye/bakan-ciftci-acikladi-polise-izin-gununde-goreve-ek-ucret-geliyor-3499349": "2026-11-29T18:17:53Z",
   "https://www.cnnturk.com/ekonomi/super-loto-sonuc-sorgula-29-kasim-super-loto-sonuclari-aciklandi-mi-iste-super-loto-sonuc-sorgulama-ekrani-2026-3499348": "2026-11-29T18:16:23Z",
   "https://www.cnnturk.com/turkiye/istanbulda-yarin-okullar-tatil-mi-30-kasim-istanbul-kar-yagisi-okullar-tatil-mi-gozler-istanbul-valiliginde-3499342": "2026-11-29T18:01:26Z",
@@ -114859,7 +114979,6 @@
   "https://www.yeniakit.com.tr/haber/ece-sevim-halk-tvdeki-carpik-maas-duzenini-anlatti-ece-uner-ve-esine-ayda-1-milyon-650-bin-tl-2036252.html": "2026-11-29T06:04:00Z",
   "https://www.yeniakit.com.tr/haber/antikacilar-luks-villaya-girdi-polis-dugmeye-basti-unlu-ilac-sanayicisinin-cocuklari-sucustu-yakalandi-2036247.html": "2026-11-29T05:15:00Z",
   "https://www.yeniakit.com.tr/haber/fon-vurgununda-hasar-cok-buyuk-algisi-ali-karahasanoglu-yazdi-2036246.html": "2026-11-29T04:54:00Z",
-  "https://www.yeniakit.com.tr/haber/ozgur-ozel-cuma-gunu-ne-aciklayacak-ahmet-hakan-o-ihtimali-yazdi-2036241.html": "2026-11-29T04:12:00Z",
   "https://www.dirilispostasi.com/cin-yer-gozlem-uydulari-firlatti-congki-12-ve-13-yorungede": "2026-11-29T15:00:17Z",
   "https://www.dirilispostasi.com/irandan-abdnin-deniz-ablukasini-kirmaya-yonelik-askeri-plan-aciklamasi": "2026-11-29T14:35:00Z",
   "https://www.dirilispostasi.com/fransa-ekonomisi-ihracat-ve-yatirimlardaki-dususle-3-ceyrekte-daraldi": "2026-11-29T14:31:00Z",
@@ -114954,12 +115073,6 @@
   "https://www.gazetepencere.com/gundem/ayni-mahallede-pes-pese-yanginlar-kundaklama-suphesi-724767h": "2026-11-29T05:55:34Z",
   "https://www.gazetepencere.com/gundem/cok-carpici-egitim-izleme-raporu-580-bin-cocuk-okula-gitmiyor-724766h": "2026-11-29T05:48:44Z",
   "https://www.gazetepencere.com/gundem/meteorolojiden-39-il-icin-sari-kodlu-uyari-724765h": "2026-11-29T05:33:13Z",
-  "https://www.gazetepencere.com/yazarlar/yaban-atlari-colu-nasil-kurtardi-724595h": "2026-11-29T04:00:00Z",
-  "https://www.gazetepencere.com/yasam/nurcan-zeyrek-hayat-devam-ediyor-ama-hicbir-sey-eskisi-gibi-degil-724599h": "2026-11-29T04:00:00Z",
-  "https://www.gazetepencere.com/yazarlar/riemann-hipotezini-kim-cozdu-724618h": "2026-11-29T04:00:00Z",
-  "https://www.gazetepencere.com/yazarlar/ilk-kadin-ogretmenlerden-refet-angin-724623h": "2026-11-29T04:00:00Z",
-  "https://www.gazetepencere.com/yazarlar/canavar-susmak-yaralanmak-ve-yuzlesmek-724639h": "2026-11-29T04:00:00Z",
-  "https://www.gazetepencere.com/yazarlar/zeytin-cok-toplayan-yok-724752h": "2026-11-29T04:00:00Z",
   "https://medyascope.tv/2026/11/29/mete-kaan-kaynar-yazdi-kurt-cografyasindan-chpli-belediyelere-chpden-medyaya-kayyim/": "2026-11-29T15:18:31Z",
   "https://medyascope.tv/2026/11/29/imanin-zehirli-yilanlarla-sinandigi-yer-appalachia-daglarinin-son-yilan-kilisesi/": "2026-11-29T09:26:28Z",
   "https://medyascope.tv/2026/11/29/toplum-ve-siyaset-45-arda-eksigil-ile-soylesi-cumhuriyette-iktidar-sadakat-ve-servet-mehmet-mithat-beyin-munasebetsiz-tarihi/": "2026-11-29T10:56:35Z",
@@ -115286,7 +115399,6 @@
   "https://www.ahaber.com.tr/gundem/2026/11/29/bakirkoyde-panik-anlari-yolcu-almak-icin-duraga-yanasan-minibus-alevlere-teslim-oldu": "2026-11-29T17:22:47Z",
   "https://www.ahaber.com.tr/gundem/2026/11/29/usakta-paramotor-kazasi-ucus-sirasinda-golete-dustu": "2026-11-29T16:42:56Z",
   "https://www.hurriyet.com.tr/sporarena/milan-skriniar-kariyer-rekoruna-dogru-sanssiz-seri-son-buldu-43395462": "2026-11-29T18:17:08Z",
-  "https://www.hurriyet.com.tr/kelebek/hurriyet-pazar/ben-kendim-yapabilirim-43394674": "2026-11-29T04:00:00Z",
   "https://www.hurriyet.com.tr/dunya/rum-basinindan-dikkat-ceken-analiz-avrupanin-turkiyeye-ihtiyaci-var-43395451": "2026-11-29T17:31:00Z",
   "https://www.hurriyet.com.tr/sporarena/emre-belozoglu-ikinci-yari-daha-keskindik-oyuncularimi-tebrik-ediyorum-43395493": "2026-11-29T18:40:00Z",
   "https://www.milliyet.com.tr/dunya/israilde-koalisyon-pazarligi-devam-ediyor-eisenkota-son-cagrisi-tutmadi-netanyahu-donemi-sona-eriyor-7710541": "2026-11-29T16:38:50Z",
@@ -146330,6 +146442,131 @@
   "https://artigercek.com/dunya/secimi-kaybeden-netanyahu-protesto-cagrilarini-surduruyor-354366h": "2026-12-28T17:01:33Z",
   "https://artigercek.com/gozden-kacmasin/istanbulun-yani-basindaki-cennet-ilce-hafta-sonlari-cinarcika-akin-var-354365h": "2026-12-28T16:34:28Z",
   "https://bianet.org/haber/can-atalay-dan-surec-degerlendirmesi-israr-da-destek-de-yerindedir-326724": "2026-12-28T23:12:00Z",
-  "https://serbestiyet.com/featured/tkpnin-son-genel-sekreteri-nabi-yagci-hayatini-kaybetti-256640/": "2026-12-28T17:55:29Z"
+  "https://serbestiyet.com/featured/tkpnin-son-genel-sekreteri-nabi-yagci-hayatini-kaybetti-256640/": "2026-12-28T17:55:29Z",
+  "https://www.sabah.com.tr/yazarlar/muderrisoglu/2026/12/29/dijital-reklam-pastasi-turkiyede-kalmali-1798497170": "2026-12-28T20:59:21Z",
+  "https://www.sabah.com.tr/gundem/2026/12/29/saglikta-batidan-cok-ilerideyiz": "2026-12-28T20:49:50Z",
+  "https://www.sabah.com.tr/gundem/2026/12/29/tayfundan-cifte-gurur": "2026-12-28T20:43:52Z",
+  "https://www.sabah.com.tr/gundem/2026/12/29/savas-pandemisi-sona-ermeli": "2026-12-28T20:41:07Z",
+  "https://www.sabah.com.tr/yazarlar/babaoglu/2026/12/29/ne-biliyorlar": "2026-12-28T20:14:27Z",
+  "https://www.sabah.com.tr/gundem/2026/12/29/500-yillik-miras-yeniden-hayat-buldu": "2026-12-28T19:32:15Z",
+  "https://www.sabah.com.tr/gundem/2026/12/29/sabah-turk-basininin-oncu-markasi": "2026-12-28T19:16:54Z",
+  "https://www.ahaber.com.tr/yazarlar/okan-muderrisoglu/2026/12/29/dijital-reklam-pastasi-turkiyede-kalmali": "2026-12-29T04:06:01Z",
+  "https://www.ahaber.com.tr/yazarlar/hasmet-babaoglu/2026/12/29/ne-biliyorlar": "2026-12-29T04:05:30Z",
+  "https://www.ahaber.com.tr/yazarlar/ekrem-kiziltas/2026/12/29/darisi-istanbulun-basina": "2026-12-29T04:03:25Z",
+  "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaza-premier-ligde-cifte-kanca-temsilcisi-ingilterede-43429990": "2026-12-28T16:47:42Z",
+  "https://www.milliyet.com.tr/dunya/kimin-kizi-luks-kaydi-7832050": "2026-12-29T04:01:45Z",
+  "https://www.milliyet.com.tr/dunya/nostradamusun-yeni-yil-kehanetleri-yangin-kriz-savas-2027-kara-bir-yil-mi-olacak-7832054": "2026-12-29T03:43:15Z",
+  "https://www.milliyet.com.tr/gundem/yeni-parti-lideri-ozgur-ozel-millet-sandiga-uzatilan-eli-reddeder-7832183": "2026-12-29T04:01:49Z",
+  "https://www.milliyet.com.tr/gundem/tam-bir-devrim-7832178": "2026-12-29T04:01:49Z",
+  "https://www.milliyet.com.tr/gundem/kizilay-2026da-39-milyon-hayataa-umut-oldu-7832170": "2026-12-29T04:01:49Z",
+  "https://www.milliyet.com.tr/gundem/hedef-2-yilda-1-milyon-kadina-ulasmak-7832168": "2026-12-29T04:01:48Z",
+  "https://www.milliyet.com.tr/ekonomi/made-in-eu-ekk-masasinda-7832174": "2026-12-29T04:01:47Z",
+  "https://www.milliyet.com.tr/ekonomi/ihtiyacla-cozum-arasi-mesafeyi-kisaltacak-7832173": "2026-12-29T04:01:47Z",
+  "https://www.milliyet.com.tr/ekonomi/yuz-binlerce-konutu-bir-yila-sigdirdik-7832164": "2026-12-29T04:01:47Z",
+  "https://www.milliyet.com.tr/ekonomi/dunyanin-10-tatil-rotasindan-biri-bodrum-7832062": "2026-12-29T04:01:46Z",
+  "https://www.milliyet.com.tr/ekonomi/10-acigi-saatler-icinde-birlestirip-saldiriyor-7832171": "2026-12-29T04:06:15Z",
+  "https://www.trthaber.com/haber/gundem/hava-sicakliklari-persembe-gununden-itibaren-artacak-968188.html": "2026-12-29T03:16:00Z",
+  "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086": "2026-12-28T22:43:48Z",
+  "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083": "2026-12-28T22:37:54Z",
+  "https://www.aa.com.tr/tr/kultur/turk-dunyasi-kutuphaneciler-vakfi-ortak-alfabe-ve-mufredat-icin-calisiyor/4174081": "2026-12-28T22:31:50Z",
+  "https://www.yenisafak.com/yazarlar/omer-lekesiz/soyle-ey-kus-4886769": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/medaim-hoca-vefat-etti-4886770": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/cuma-icin-dukkani-kapatmak-yasak-4886772": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/ali-saydam/yemegini-suyunu-ver-cekil-4886775": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/izmirde-180-bin-binaya-acil-donusum-4886776": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/yapay-zeka-riskli-yapilari-tespit-edecek-4886777": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/dunya-markalarindan-turk-tasarimcilara-luks-alisverisin-yeni-bulusma-noktasi-trendyol-luxe-4886778": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/yan-haklar-sirketlerin-stratejik-gundemine-yerlesti-4886779": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/finansman-ucuzlar-ekonomi-toparlanir-4886780": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/yusuf-dinc/erdogan-secimi-neden-sadece-yuzde-70-ile-kazanacak-4886781": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/akkuyudan-ilk-elektrik-3-ay-sonra-4886782": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/yapay-zekayla-vergide-120-milyarlik-hedef-4886783": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/ulkerden-genclere-basketbolda-tam-destek-4886784": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/yahya-bostan/guney-cephesinde-tuhaf-bir-oruntu-var-4886785": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/dunya/hasina-provokasyonu-sinirdan-dondu-4886786": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/dunya/dogu-afrikada-savas-riski-4886787": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/tayvani-gozden-mi-cikardi-4886790": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/teknoloji/teknoloji-milyarderleri-neye-hazirlaniyor-4886791": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/ibrahim-karagul/patron-devletler-ve-guclu-liderler-dort-buyuk-lider-dunya-duzenini-sekillendiriyorpeki-ikinci-kusak-yeni-nesil-liderler-nasil-olacak-ne-tur-ozellikler-aranacaksaida-mirziyoyeva-orneginden-hareketle-ulkeleri-nasil-bir-tartisma-bekliyor-4886792": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/liste-savaslari-kilicdaroglu-10-isme-kapiyi-kapatti-4886793": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/chpde-meclis-uyeleri-mercekte-4886794": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/saglikta-fersah-fersah-ilerideyiz-4886797": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/yapay-zekada-kadin-hamlesi-4886798": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/fatma-barbarosoglu/bu-urun-insan-elinden-cikti-human-made-4886799": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/ismail-kilicarslan/koket-olmaya-cabalayan-kokonalarin-kokinasi-4886800": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/turk-devletleri-hukukta-birlesiyor-4886801": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/gundem/infazin-altindan-kiralik-katil-cikti-4886804": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/dusunce-gunlugu/bir-dolma-kalemin-zaferi-byung-chul-han-istanbulda-4886805": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/mehmet-seker/benden-sonra-tufan-kafasi-4886806": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/hayat/gisede-yabancilar-zirvede-4886807": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/hayat/osmanlida-en-cok-okutulan-eserin-tipkibasimi-tanitildi-4886808": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/hayat/akifin-cizgileri-odullendirildi-4886809": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/hayat/cevat-ozkayaya-kultur-dunyasina-katki-odulu-4886810": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/hayat/somut-olmayan-kulturel-miras-muzede-4886811": "2026-12-29T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/serdar-tuncer/hazer-kil-4886813": "2026-12-29T01:00:00Z",
+  "https://www.aksam.com.tr/yasam/16-katli-binayi-e-5e-devirdiler/haber-1726091": "2026-12-29T04:07:00Z",
+  "https://www.star.com.tr/yasam/balikesirde-otomobil-tira-carpti-1-kisi-oldu-4-kisi-yaralandi-haber-2063015/": "2026-12-29T04:10:00Z",
+  "https://www.haberturk.com/gundem/fatih-te-cansiz-bir-beden-bulundu-3938525": "2026-12-29T03:47:38Z",
+  "https://www.haberturk.com/gundem/bursa-da-ayni-evde-20-yil-sonra-yine-yangin-cikti-3938521": "2026-12-29T03:18:31Z",
+  "https://www.haberturk.com/gundem/mehmet-ucum-dan-nabi-yagci-icin-bassagligi-mesaji-3938520": "2026-12-29T00:50:08Z",
+  "https://www.ntv.com.tr/turkiye/fatihte-denizde-bulunan-ceset-yasli-adama-ait-cikti-1757703": "2026-12-29T03:46:17Z",
+  "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-29-aralik-2026-1757700": "2026-12-29T03:10:01Z",
+  "https://www.ntv.com.tr/turkiye/semdinlide-yildirim-panigi-3-evde-yangin-cikti-15-kisi-olumden-dondu-1757699": "2026-12-29T03:02:44Z",
+  "https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698": "2026-12-29T01:58:30Z",
+  "https://www.ntv.com.tr/turkiye/otoparkta-yangin-panigi-4-arac-zarar-gordu-20-tir-yanmaktan-kurtarildi-1757697": "2026-12-29T01:29:34Z",
+  "https://www.ekonomim.com/ekonomi/pet-cips-icin-tarife-kontenjani-acildi-haberi-940345": "2026-12-28T23:51:00Z",
+  "https://haberglobal.com/gundem/istanbul-halic-kiyisinda-hareketli-saatler-ekipler-suyun-yuzeyindekini-fark-edip-mudahale-etti-560266": "2026-12-29T03:48:00Z",
+  "https://haberglobal.com/gundem/ege-denizinde-36-buyuklugunde-deprem-560264": "2026-12-29T03:29:00Z",
+  "https://haberglobal.com/gundem/29-aralik-2026-hava-durumu-meteorolojiden-76-il-icin-kar-ve-saganak-uyarisi-560262": "2026-12-29T03:08:00Z",
+  "https://haberglobal.com/dunya/hurmuz-bogazinda-irana-ait-insansiz-deniz-araci-imha-edildi-560261": "2026-12-29T01:54:00Z",
+  "https://haberglobal.com/yasam/corumda-otoparkta-yangin-4-arac-zarar-gordu-560259": "2026-12-29T00:35:00Z",
+  "https://haberglobal.com/yasam/bursada-ayni-evde-20-yil-sonra-yeniden-yangin-cikti-560258": "2026-12-28T23:53:00Z",
+  "https://www.sozcu.com.tr/lojmanlarda-yeni-kira-tarifesi-15-ocak-ta-yururluge-girecek-p394486": "2026-12-29T04:11:10Z",
+  "https://www.sozcu.com.tr/2027-arabuluculuk-ucret-tarifesi-aciklandi-p394480": "2026-12-29T00:27:35Z",
+  "https://www.cumhuriyet.com.tr/turkiye/okullarda-ara-tatil-tartismasi-suruyor-cocugun-kendini-gelistirecegi-sekilde-duzenlenmeli-2568751": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/savunma-sanayi-bor-karburde-yerli-uretim-yerine-ithalati-tercih-etti-borda-yerli-ve-milli-unutuldu-2568752": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/botas-ta-cumhurbaskani-karari-na-uyulmadan-odemeler-yapilmis-sansli-personel-2568753": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/2026-yili-sefalet-raporu-devrim-onur-erbag-2568801": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/emre-kongar/soygun-ve-bilissel-tutarliligin-cokusu-2568802": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/ozdemir-ince/ahmet-hakan-2568804": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/mehmet-sakir-ors/yapay-zeka-ve-slopaganda-yili-2568806": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/mustafa-balbay/baku-tiflis-ceyhan-dan-trump-koridoru-na-2568808": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/orhan-bursali/2013-2026-kimseyi-vermediler-ki-2568809": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/deniz-berktay/2027-baris-getirir-mi-2568810": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/murat-agirel/kime-gore-neye-gore-adalet-2568811": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/aysegul-yuksel/aziz-nesin-usta-nin-toplumuna-guldurucu-buruk-bakisi-2568812": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/cizerler/igneli-firca-29-aralik-2026-2568813": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/gundogmus-ta-mermer-ocagina-tepki-bu-daglar-bizim-yasam-alanimiz-2568814": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/ticaret-bakanligi-ndan-habas-sorularina-yanit-internetten-bakin-2568815": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/ilk-dokuz-ayda-hasar-dosyasi-basina-ortalama-odemedeki-artislar-onemli-trafikte-56-bin-tl-kaskoda-66-bin-tl-2568817": "2026-12-29T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/tiyatro-kuruluslari-sorularini-kultur-ve-turizm-bakanligi-na-duyurma-cabasinda-adil-seffaf-ve-ozgur-sanat-2568818": "2026-12-29T01:00:00Z",
+  "https://www.birgun.net/haber/tmo-ya-milyarlik-fatura-lisansli-depolara-7-6-milyar-tl-754566": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/devrimcilerin-sumer-annesine-veda-754569": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/en-garantili-yatirim-1-milyar-tlye-dayanan-garanti-754565": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/hayati-asilyazici-ya-veda-karanfillerle-ugurlanacak-754568": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/milyarlarca-lira-tahsil-edilemedi-62-5-milyar-tl-takipte-754564": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/fon-vurgunu-sonrasi-guven-dibe-indi-754557": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/yargidan-donen-maden-yine-masada-754553": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/200-bin-bina-risk-altinda-754552": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/sanat-tarihinin-unuttugu-kadin-julide-atilmaz-754567": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/ges-ugruna-tarih-yok-edilecek-754555": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/makale/tekin-de-ozata-da-para-kazanmis-754572": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/makale/yerli-yurtlu-754575": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/vesuvius-direnisi-21-inci-gununde-korkmuyoruz-teslim-olmayacagiz-754570": "2026-12-29T02:00:00Z",
+  "https://www.birgun.net/haber/kamu-lojmanlarina-zam-yeni-kira-bedelleri-belli-oldu-754580": "2026-12-29T01:00:00Z",
+  "https://www.birgun.net/haber/2027-yili-arabuluculuk-ucretleri-belli-oldu-kim-ne-kadar-odeyecek-754579": "2026-12-29T00:27:00Z",
+  "https://www.evrensel.net/haber/6015991/doviz-fiyatlari-yukselise-gecti-dolar-5167-avro-5516-lira-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2026-12-29T03:43:00Z",
+  "https://www.evrensel.net/haber/6015990/izmir-de-kadin-cinayeti-acik-cezaevinden-izinli-cikti-bosandigi-kadini-bicaklayarak-oldurdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2026-12-29T03:14:00Z",
+  "https://www.diken.com.tr/taha-akyol-iktidar-secimlerden-telasli-iki-faktor-hayati-derecede-onemli/?utm_source=rss&utm_medium=rss&utm_campaign=taha-akyol-iktidar-secimlerden-telasli-iki-faktor-hayati-derecede-onemli": "2026-12-29T04:09:49Z",
+  "https://www.diken.com.tr/osman-kavala-3-bin-347-gundur-hapiste/?utm_source=rss&utm_medium=rss&utm_campaign=osman-kavala-3-bin-347-gundur-hapiste": "2026-12-29T03:35:00Z",
+  "https://www.karar.com/hayat-haberleri/9-saniyede-gizli-kertenkeleyi-yakalayabilir-misin-gozlem-gucunu-2093273": "2026-12-29T04:08:31Z",
+  "https://www.karar.com/guncel-haberler/300-yildir-donuyor-60-koye-ekmek-oluyor-bir-zamanlar-dort-olan-sayisi-2093272": "2026-12-29T03:00:00Z",
+  "https://www.karar.com/ekonomi-haberleri/saglikli-atistirmaliklar-denilince-ilk-akla-gelen-markalardandi-delly-2093271": "2026-12-29T02:30:00Z",
+  "https://www.karar.com/guncel-haberler/kolunu-kaybetti-ama-yasam-sevincini-kaybetmedi-gelistirdigi-tarakli-2093270": "2026-12-29T02:00:00Z",
+  "https://www.karar.com/guncel-haberler/cocuk-yaslarda-basladi-20-yasinda-usta-oldu-kilisli-kadayif-ustasi-aile-2093269": "2026-12-29T01:22:21Z",
+  "https://www.yenicaggazetesi.com/milli-piyangoda-1-milyar-tlnin-tamami-talihliye-kalmayacak-devletin-kesecegi-vergi-belli-oldu-1100430h.htm": "2026-12-29T04:12:22Z",
+  "https://www.yenicaggazetesi.com/turkiyede-hava-degisiyor-yagmur-kar-ve-don-bir-arada-29-aralik-hava-durumu-1100429h.htm": "2026-12-29T03:44:04Z",
+  "https://www.yenicaggazetesi.com/2027-yili-arabuluculuk-ucretleri-belli-oldu-ilk-iki-saat-icin-6-bin-lira-odenecek-1100428h.htm": "2026-12-28T23:52:50Z",
+  "https://bianet.org/haber/sirbistan-ogrenci-listesi-meclis-ve-cumhurbaskanliginin-ardindan-hukumeti-de-belirledi-326725": "2026-12-28T23:44:00Z"
  }
 }
