@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:55:31Z",
+ "updated": "2027-01-02T02:41:41Z",
  "stories": {
   "iran-ve-abd-gerilimi": {
    "title_tr": "İran ve ABD gerilimi",
@@ -8,16 +8,6 @@
    "summary_en": "While the tension between Iran and the US continues, the military mobility in the region draws attention.",
    "tags": [
     "#DışPolitika"
-   ]
-  },
-  "meteorolojik-uyarilar-ve-hava-durumu": {
-   "title_tr": "Meteorolojik Uyarılar ve Hava Durumu",
-   "title_en": "Meteorological Warnings and Weather",
-   "summary_tr": "Türkiye genelinde etkili olan kar yağışı, soğuk hava dalgaları ve ilgili valilik duyuruları haberleştirilmiştir.",
-   "summary_en": "Snowfall, cold weather waves, and related official provincial warnings across Turkey are reported.",
-   "tags": [
-    "#DepremVeAfet",
-    "#ÇevreVeİklim"
    ]
   },
   "iran-abd-ve-israil-gerilimi": {
@@ -31,12 +21,12 @@
   },
   "israil-in-gazze-ye-saldirilari-ve-insani-kriz": {
    "title_tr": "İsrail'in Gazze'ye saldırıları ve insani kriz",
-   "title_en": "Israel's attacks on Gaza and the humanitarian crisis",
-   "summary_tr": "İsrail'in Gazze'ye yönelik saldırıları yılın son gününde de sürerken, can kayıpları ve bölgedeki insani kriz derinleşiyor.",
-   "summary_en": "Israel's attacks on Gaza continued on the last day of the year, deepening the humanitarian crisis and rising casualties.",
+   "title_en": "Israel's attacks on Gaza and humanitarian crisis",
+   "summary_tr": "Türkiye Dışişleri Bakanlığı, İsrail'in Gazze'ye yönelik saldırılarını kınadı.",
+   "summary_en": "The Turkish Ministry of Foreign Affairs condemned Israel's attacks on Gaza.",
    "tags": [
-    "#İnsanHaklarıVeHukuk",
-    "#DışPolitika"
+    "#DışPolitika",
+    "#İnsanHaklarıVeHukuk"
    ]
   },
   "kadin-cinayeti-ve-siddet-olaylari": {
@@ -560,15 +550,6 @@
    "summary_en": "Messages regarding the rights and accessibility of disabled individuals were published within the scope of World Disability Day.",
    "tags": [
     "#İnsanHaklarıVeHukuk"
-   ]
-  },
-  "turkiye-suriye-ve-urdun-den-ulastirma-is-birligi": {
-   "title_tr": "Türkiye, Suriye ve Ürdün'den ulaştırma iş birliği",
-   "title_en": "Transportation cooperation from Turkey, Syria and Jordan",
-   "summary_tr": "Bölgesel ulaştırma hatlarının geliştirilmesi amacıyla Türkiye, Suriye ve Ürdün arasında ortak adımlar atıldı.",
-   "summary_en": "Joint steps were taken between Turkey, Syria, and Jordan to develop regional transportation lines.",
-   "tags": [
-    "#DışPolitika"
    ]
   },
   "habur-sinir-kapisi-tatbikati": {
@@ -5001,8 +4982,8 @@
   "abd-ve-kuba-gerilimi": {
    "title_tr": "ABD ve Küba gerilimi",
    "title_en": "US and Cuba tension",
-   "summary_tr": "ABD'nin Küba'ya yönelik saldırıları ve bölgedeki gerilim uluslararası gündemde yer aldı.",
-   "summary_en": "The US attacks on Cuba and the tension in the region have been on the international agenda.",
+   "summary_tr": "ABD ile Küba arasındaki gerilim ve saldırı iddiaları gündemdeki yerini koruyor.",
+   "summary_en": "The tension between the US and Cuba and allegations of attacks remain on the agenda.",
    "tags": [
     "#DışPolitika"
    ]
@@ -6344,9 +6325,2268 @@
    "tags": [
     "#GüvenlikVeTerör"
    ]
+  },
+  "abd-ve-israil-in-iran-a-saldirilari": {
+   "title_tr": "ABD ve İsrail'in İran'a saldırıları",
+   "title_en": "US and Israeli attacks on Iran",
+   "summary_tr": "ABD ve İsrail'in İran'a düzenlediği askeri saldırılar ve bölgedeki gerilim devam ediyor.",
+   "summary_en": "Military attacks by the US and Israel on Iran and regional tensions are ongoing.",
+   "tags": [
+    "#DışPolitika",
+    "#GüvenlikVeTerör"
+   ]
+  },
+  "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu": {
+   "title_tr": "Konya'da çöken binada 3 kişi hayatını kaybetmişti: Yapı denetim sorumlusu tutuklandı",
+   "title_en": "Structural supervisor arrested in Konya building collapse incident where 3 people died",
+   "summary_tr": "Konya'da çöken bina ile ilgili soruşturmada yapı denetim sorumlusu tutuklandı.",
+   "summary_en": "The structural supervisor was arrested in the investigation regarding the building that collapsed in Konya.",
+   "tags": [
+    "#AdaletVeYargı",
+    "#DepremVeAfet"
+   ]
+  },
+  "akin-gurlek-ile-turhan-comez-arasindaki-tartisma": {
+   "title_tr": "Akın Gürlek ile Turhan Çömez arasındaki tartışma",
+   "title_en": "Dispute between Akın Gürlek and Turhan Çömez",
+   "summary_tr": "Bakan Gürlek ile İYİ Parti Milletvekili Turhan Çömez arasında 'Pinokyo' ifadesi üzerine tartışma yaşandı.",
+   "summary_en": "A dispute broke out between Minister Gürlek and IYI Party MP Turhan Çömez over the use of the term 'Pinocchio'.",
+   "tags": [
+    "#İçPolitika",
+    "#SeçimVePartiler"
+   ]
+  },
+  "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari": {
+   "title_tr": "Galatasaray ve Fenerbahçe'ye verilen seyircisiz oynama cezaları",
+   "title_en": "Empty stadium penalties given to Galatasaray and Fenerbahçe",
+   "summary_tr": "Basketbol derbisindeki olaylar nedeniyle Galatasaray ve Fenerbahçe'ye seyircisiz oynama cezası verildi.",
+   "summary_en": "Galatasaray and Fenerbahçe received empty stadium penalties due to incidents in the basketball derby.",
+   "tags": [
+    "#Spor"
+   ]
+  },
+  "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi": {
+   "title_tr": "Fatma Betül Sayan Kaya'nın ev hapsi tartışması",
+   "title_en": "House arrest controversy of Fatma Betül Sayan Kaya",
+   "summary_tr": "Fatma Betül Sayan Kaya'nın ev hapsindeyken AVM'ye gittiği iddiaları Başsavcılık tarafından yalanlandı.",
+   "summary_en": "The Public Prosecutor's Office denied allegations that Fatma Betül Sayan Kaya went to a shopping mall while under house arrest.",
+   "tags": [
+    "#AdaletVeYargı",
+    "#İçPolitika"
+   ]
+  },
+  "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi": {
+   "title_tr": "Tarım ve Orman Bakanlığı'nın beyaz et açıklaması",
+   "title_en": "Ministry of Agriculture and Forestry's statement on white meat",
+   "summary_tr": "Bakanlık, beyaz et arzında bir kesinti veya daralma beklenmediğini açıkladı.",
+   "summary_en": "The Ministry stated that no disruption or contraction is expected in the white meat supply.",
+   "tags": [
+    "#TarımVeGıda",
+    "#EkonomiVePiyasalar"
+   ]
+  },
+  "abd-de-siber-saldiri-alarmi": {
+   "title_tr": "ABD'de siber saldırı alarmı",
+   "title_en": "Cyber attack alert in the US",
+   "summary_tr": "ABD'nin 5 eyaletinde siber saldırılar nedeniyle olağanüstü hal ilan edildi.",
+   "summary_en": "A state of emergency was declared in 5 US states due to cyber attacks.",
+   "tags": [
+    "#GüvenlikVeTerör"
+   ]
+  },
+  "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli": {
+   "title_tr": "Şırnak Valisi Demiryürek'in sosyal medya hesabına erişim engeli",
+   "title_en": "Access restriction to Şırnak Governor Demiryürek's social media account",
+   "summary_tr": "Şırnak Valisi Demiryürek'in X hesabına getirilen erişim engelinin kendi talebi üzerine yapıldığı açıklandı.",
+   "summary_en": "It was announced that the access restriction on Şırnak Governor Demiryürek's X account was carried out at his own request.",
+   "tags": [
+    "#MedyaVeİfadeÖzgürlüğü"
+   ]
+  },
+  "emine-erdogan-in-rize-kultur-ve-sanat-merkezi-ziyareti": {
+   "title_tr": "Emine Erdoğan'ın Rize Kültür ve Sanat Merkezi ziyareti",
+   "title_en": "Emine Erdoğan's visit to Rize Culture and Art Center",
+   "summary_tr": "Emine Erdoğan, Rize'de Kültür ve Sanat Merkezi'ni ziyaret etti.",
+   "summary_en": "Emine Erdoğan visited the Culture and Art Center in Rize.",
+   "tags": [
+    "#KültürVeSanat"
+   ]
+  },
+  "bakan-ciftci-nin-belediyelerdeki-memur-alimi-sorusturmasi": {
+   "title_tr": "Bakan Çiftçi'nin belediyelerdeki memur alımı soruşturması",
+   "title_en": "Minister Çiftçi's investigation into municipal staff recruitment",
+   "summary_tr": "Bakan Çiftçi, belediyelerdeki memur alımlarına ilişkin iddiaların incelenmesi için talimat verdi.",
+   "summary_en": "Minister Çiftçi gave instructions to investigate allegations regarding municipal staff recruitment.",
+   "tags": [
+    "#İçPolitika",
+    "#AdaletVeYargı"
+   ]
+  },
+  "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara": {
+   "title_tr": "Muradiye'de deprem konutları çalışmaları ve eğitime ara",
+   "title_en": "Earthquake housing works in Muradiye and education break",
+   "summary_tr": "Van'ın Muradiye ilçesinde depremler nedeniyle eğitime ara verildi ve konteyner çalışmaları devam ediyor.",
+   "summary_en": "Education in Muradiye, Van, was suspended due to earthquakes, and container city works continue.",
+   "tags": [
+    "#DepremVeAfet",
+    "#Eğitim"
+   ]
+  },
+  "gazeteci-huseyin-aykol-un-anilmasi": {
+   "title_tr": "Gazeteci Hüseyin Aykol'un anılması",
+   "title_en": "Commemoration of journalist Hüseyin Aykol",
+   "summary_tr": "Gazeteci Hüseyin Aykol, vefatının birinci yıl dönümünde anıldı.",
+   "summary_en": "Journalist Hüseyin Aykol was commemorated on the first anniversary of his passing.",
+   "tags": [
+    "#MedyaVeİfadeÖzgürlüğü"
+   ]
+  },
+  "korfez-basketbol-takiminin-maclari": {
+   "title_tr": "Körfez Basketbol takımının maçları",
+   "title_en": "Körfez Basketball team's matches",
+   "summary_tr": "Körfez Basketbol takımı, Bordo Bandırma'yı yenerek geri dönüşe imza attı.",
+   "summary_en": "The Körfez Basketball team defeated Bordo Bandırma with a comeback.",
+   "tags": [
+    "#Spor"
+   ]
+  },
+  "richarlison-un-trabzonspor-a-transferi": {
+   "title_tr": "Richarlison'un Trabzonspor'a transferi",
+   "title_en": "Richarlison's transfer to Trabzonspor",
+   "summary_tr": "Trabzonspor'un yeni transferi Richarlison takımla ilk antrenmanlarına çıktı.",
+   "summary_en": "Trabzonspor's new signing Richarlison attended his first training sessions with the team.",
+   "tags": [
+    "#Spor"
+   ]
+  },
+  "genc-satranccilarin-basarilari": {
+   "title_tr": "Genç satranççıların başarıları",
+   "title_en": "Success of young chess players",
+   "summary_tr": "Milli satranççılar dünya sıralamasında üst basamaklara yükseldi.",
+   "summary_en": "National chess players rose to the top spots in the world rankings.",
+   "tags": [
+    "#Spor"
+   ]
+  },
+  "abdullah-avci-nin-babasinin-vefati": {
+   "title_tr": "Abdullah Avcı'nın babasının vefatı",
+   "title_en": "Death of Abdullah Avcı's father",
+   "summary_tr": "Abdullah Avcı'nın babası Muhsin Avcı hayatını kaybetti.",
+   "summary_en": "Abdullah Avcı's father, Muhsin Avcı, passed away.",
+   "tags": [
+    "#Spor"
+   ]
+  },
+  "hulusi-akar-in-fon-iddialari-ve-hukuki-sureci": {
+   "title_tr": "Hulusi Akar'ın fon iddiaları ve hukuki süreci",
+   "title_en": "Hulusi Akar's fund allegations and legal process",
+   "summary_tr": "Hulusi Akar'ın avukatı, fon iddialarıyla ilgili hukuki süreç başlatılacağını açıkladı.",
+   "summary_en": "Hulusi Akar's lawyer announced that legal proceedings would be initiated regarding the fund allegations.",
+   "tags": [
+    "#AdaletVeYargı",
+    "#İçPolitika"
+   ]
+  },
+  "basaksehirli-davie-selke-nin-transferi": {
+   "title_tr": "Başakşehirli Davie Selke'nin transferi",
+   "title_en": "Transfer of Başakşehir's Davie Selke",
+   "summary_tr": "Başakşehir'in golcüsü Davie Selke, Bundesliga ekibine transfer oldu.",
+   "summary_en": "Başakşehir's striker Davie Selke transferred to a Bundesliga team.",
+   "tags": [
+    "#Spor"
+   ]
+  },
+  "fransa-da-eric-firtinasi": {
+   "title_tr": "Fransa'da Eric Fırtınası",
+   "title_en": "Storm Eric in France",
+   "summary_tr": "Eric Fırtınası Fransa'da büyük çaplı elektrik kesintilerine ve hayatın aksamasına neden oldu.",
+   "summary_en": "Storm Eric caused large-scale power outages and disruptions to life in France.",
+   "tags": [
+    "#ÇevreVeİklim"
+   ]
+  },
+  "merkez-bankasi-temerrut-faizi-guncellemesi": {
+   "title_tr": "Merkez Bankası temerrüt faizi güncellemesi",
+   "title_en": "Central Bank default interest rate update",
+   "summary_tr": "Merkez Bankası ticari işlemlerdeki temerrüt faiz oranını güncelledi.",
+   "summary_en": "The Central Bank updated the default interest rate for commercial transactions.",
+   "tags": [
+    "#EkonomiVePiyasalar"
+   ]
+  },
+  "yeni-yil-zamlari-ve-vergi-duzenlemeleri": {
+   "title_tr": "Yeni yıl zamları ve vergi düzenlemeleri",
+   "title_en": "New year price hikes and tax regulations",
+   "summary_tr": "Yeni yılla birlikte vergi, trafik cezaları ve köprü ücretlerinde artışa gidildi.",
+   "summary_en": "With the new year, tax, traffic fines, and bridge tolls were increased.",
+   "tags": [
+    "#EkonomiVePiyasalar",
+    "#EnflasyonVeGeçim"
+   ]
+  },
+  "besim-dutlulu-nun-siyasi-gelecegi": {
+   "title_tr": "Besim Dutlulu'nun siyasi geleceği",
+   "title_en": "Besim Dutlulu's political future",
+   "summary_tr": "Besim Dutlulu'nun AK Parti'ye geçeceği iddiaları tartışılmaya devam ediyor.",
+   "summary_en": "Allegations that Besim Dutlulu will join the AK Party continue to be discussed.",
+   "tags": [
+    "#SeçimVePartiler"
+   ]
   }
  },
  "articles": [
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-02T02:39:39Z",
+   "title": "Son Dakika:... Trump: Mücteba Hamaney % 70 öldü",
+   "link": "https://www.sozcu.com.tr/son-dakika-trump-mucteba-hamaney-70-oldu-p395565",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/627jpg-G00BOEu6KUicUuLDGrFKMw.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "group": "progov",
+   "published": "2027-01-02T02:36:50Z",
+   "title": "ABD'nin ilk Müslüman senatöründen, İran'a yönelik saldırılar için \"yasa dışı ve ahlak dışı\" nitelemesi",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-ilk-musluman-senatorunden-irana-yonelik-saldirilar-icin-yasa-disi-ve-ahlak-disi-nitelemesi/4178864",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-02T02:31:45Z",
+   "title": "Körfezde sular ısındı: İsrail ordusu, ABD ile İran'a yönelik ortak saldırılar başlatıldığını duyurdu",
+   "link": "https://www.sozcu.com.tr/korfezde-sular-isindi-israil-ordusu-abd-ile-iran-a-yonelik-ortak-saldirilar-baslatildigini-duyurdu-p395563",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/346jpg-AnIf-DhWekeCUOivyiCflA.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "group": "progov",
+   "published": "2027-01-02T02:30:25Z",
+   "title": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Celili, ABD-İsrail saldırılarında hayatını kaybetti",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti/4178854",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2027-01-02T02:26:48Z",
+   "title": "İran'ın farklı noktalarında peş peşe patlamalar! Trump: Eşine az rastlanır bir saldırı gerçekleştirdik",
+   "link": "https://www.milliyet.com.tr/dunya/live-son-dakika-iranin-meshed-kentinde-pes-pese-patlamalar-7837954",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b3829a6c0312ab24ed281c1.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-02T02:16:41Z",
+   "title": "YENİÇAĞ Gazetesi: Üretimi duran tavuk eti kırmızı et fiyatını aşabilir",
+   "link": "https://www.yenicaggazetesi.com/yenicag-gazetesi-uretimi-duran-tavuk-eti-kirmizi-et-fiyatini-asabilir-1101023h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/02/yenicag-gazetesi-uretimi-duran-tavuk-eti-kirmizi-et-fiyatini-asabilir-lfxi.jpg",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-02T02:08:55Z",
+   "title": "İran'da 6 kentte patlama sesleri duyuldu",
+   "link": "https://www.sozcu.com.tr/iran-da-6-kentte-patlama-sesleri-duyuldu-p395562",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/486jpg-8BBF65zvw0ypyKEHym5_8A.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-02T02:00:00Z",
+   "title": "Yurttaş 2027'ye zam yağmuruyla girdi",
+   "link": "https://www.birgun.net/haber/yurttas-2027-ye-zam-yagmuruyla-girdi-755249",
+   "image": "https://static.birgun.net/resim/haber/2027/01/02/yurttas-2027-ye-zam-yagmuruyla-girdi.jpg",
+   "story": "yeni-yil-zamlari-ve-vergi-duzenlemeleri"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-02T01:51:55Z",
+   "title": "ABD basını, saldırılarda hedef alınan İranlı üst düzey yöneticileri tek tek duyurdu",
+   "link": "https://www.sozcu.com.tr/abd-basini-saldirilarda-hedef-alinan-iranli-ust-duzey-yoneticileri-tek-tek-duyurdu-p395564",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/602jpg-ncM09N9Ky0yW6iUJkD7ohw.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Anadolu Ajansı",
+   "group": "progov",
+   "published": "2027-01-02T01:50:25Z",
+   "title": "İsrail Başbakanı Eisenkot, saldırıların İran'ın nükleer ve askeri kapasitesini hedef alacağını iddia etti",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-saldirilarin-iranin-nukleer-ve-askeri-kapasitesini-hedef-alacagini-iddia-etti/4178805",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "BBC Türkçe",
+   "group": "independent",
+   "published": "2027-01-02T01:50:19Z",
+   "title": "ABD ve İsrail'in İran'a ikinci saldırısı ile İran'ın misillemeleri hakkında neler biliniyor?",
+   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/393b/live/2d4fe130-0640-11f2-857b-116d6e26972c.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-02T01:33:24Z",
+   "title": "SON DAKİKA HABERİ: İran'ın Meşhed kentinde peş peşe patlamalar! Mücteba Hamaney hedef alındı",
+   "link": "https://www.cnnturk.com/dunya/live-son-dakika-haberi-iranin-meshed-kentinde-pes-pese-patlamalar-3519979",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-02T01:18:00Z",
+   "title": "Üç lider Trump'ı İran saldırısından vazgeçiremedi: Prens Selman, Katar Emiri ve Burnham",
+   "link": "https://www.karar.com/dunya-haberleri/uc-lider-trumpi-iran-saldirisindan-vazgeciremedi-prens-selman-katar-2094090",
+   "image": "https://cdn.karar.com/news/1957862.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-02T01:00:00Z",
+   "title": "ABD ve İsrail’in İran’da körüklediği ateş Hürmüz Boğazı’ndan Kızıldeniz’e tüm bölgeyi sardı: Ortadoğu’da 2026",
+   "link": "https://www.cumhuriyet.com.tr/dunya/abd-ve-israil-in-iran-da-korukledigi-ates-hurmuz-bogazi-ndan-kizildeniz-e-tum-bolgeyi-sardi-ortadogu-da-2026-2569954",
+   "image": "https://media.cumhuriyet.com.tr/Archive/a1100885-d848-46cb-ae97-47139d20ea4a.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-02T01:00:00Z",
+   "title": "Köprü ve otoyollara yüzde 28’i aşan zamlar hem yurttaşı hem de nakliyeciyi vurdu: Gişeden sofraya zam",
+   "link": "https://www.cumhuriyet.com.tr/turkiye/kopru-ve-otoyollara-yuzde-28-i-asan-zamlar-hem-yurttasi-hem-de-nakliyeciyi-vurdu-giseden-sofraya-zam-2569956",
+   "image": "https://media.cumhuriyet.com.tr/Archive/658f89cd-0d69-4e77-925e-80e5d501db3a.jpg",
+   "story": "yeni-yil-zamlari-ve-vergi-duzenlemeleri"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-02T00:47:00Z",
+   "title": "Eisenkot'tan saldırı mesajı: Ortadoğu'da yeni bir gerçeklik oluşturma zamanı",
+   "link": "https://www.evrensel.net/haber/6016545/eisenkot-tan-saldiri-mesaji-ortadogu-da-yeni-bir-gerceklik-olusturma-zamani?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/375899.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-02T00:38:00Z",
+   "title": "ABD ve İsrail, barış çabaları sürerken İran'ı yine vurdu: Hedefte Mücteba Hamaney iddiası",
+   "link": "https://www.karar.com/dunya-haberleri/abd-ve-israil-baris-cabalari-surerken-irani-yine-vurdu-hedefte-mucteba-2094089",
+   "image": "https://cdn.karar.com/news/1957860.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-02T00:34:00Z",
+   "title": "İsrail Başbakanı Eisenkot, İran'a saldırının amacını açıkladı",
+   "link": "https://www.cumhuriyet.com.tr/dunya/israil-basbakani-eisenkot-iran-a-saldirinin-amacini-acikladi-2569976",
+   "image": "https://media.cumhuriyet.com.tr/Archive/225db25f-fbd9-4aaa-b45b-f06791f74354.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-02T00:33:00Z",
+   "title": "Demokratlardan İran saldırılarına tepki: \"Derhal sona ermesi gereken bir felaket\"",
+   "link": "https://www.evrensel.net/haber/6016544/demokratlardan-iran-saldirilarina-tepki-derhal-sona-ermesi-gereken-bir-felaket?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377157.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-02T00:27:44Z",
+   "title": "ABD ve İsrail'den İran'a 'büyük' saldırı! Tahran'dan misilleme",
+   "link": "https://www.gazetepencere.com/dis-haber/abd-ve-israilden-irana-buyuk-saldiri-tahrandan-misilleme-728677h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/02/abd-ve-israilden-irana-buyuk-saldiri-tahrandan-misilleme-cdlz.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-02T00:17:14Z",
+   "title": "ABD basınından dikkat çeken iddia: İran'a yönelik saldırılar günlerce sürebilir",
+   "link": "https://www.cnnturk.com/dunya/abd-basinindan-dikkat-ceken-iddia-irana-yonelik-saldirilar-gunlerce-surebilir-3519984",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-02T00:16:00Z",
+   "title": "Beş soruda ABD ve İsrail’in İran’a yönelik yeni saldırıları",
+   "link": "https://www.evrensel.net/haber/6016543/bes-soruda-abd-ve-israil-in-iran-a-yonelik-yeni-saldirilari?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377156.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-02T00:07:00Z",
+   "title": "İran Başsavcılığından 10 maddelik savaş uyarısı: Starlink kullanımı ve saldırı görüntüleri yasaklandı",
+   "link": "https://www.cumhuriyet.com.tr/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-starlink-kullanimi-ve-saldiri-goruntuleri-yasaklandi-2569975",
+   "image": "https://media.cumhuriyet.com.tr/Archive/62f69240-e59d-44ec-a1a6-b0ae020721c8.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-02T00:02:59Z",
+   "title": "Wall Street Journal: ABD, Küba'ya yönelik ikinci saldırı dalgasına hazırlanıyor",
+   "link": "https://www.yenicaggazetesi.com/wall-street-journal-abd-kubaya-yonelik-ikinci-saldiri-dalgasina-hazirlaniyor-1101022h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/02/wall-street-journal-abd-kubaya-yonelik-ikinci-saldiri-dalgasina-hazirlaniyor-nhz3.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-02T00:01:11Z",
+   "title": "Axios: İsrail, Mücteba Hamaney'e suikast girişiminde bulundu",
+   "link": "https://www.diken.com.tr/axios-israil-mucteba-hamaneye-suikast-girisiminde-bulundu/?utm_source=rss&utm_medium=rss&utm_campaign=axios-israil-mucteba-hamaneye-suikast-girisiminde-bulundu",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-02T00:00:37Z",
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "link": "https://www.cnnturk.com/dunya/son-dakika-haberi-iran-israile-fuze-saldirisi-baslatti-3519983",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T23:59:00Z",
+   "title": "ABD ve İsrail'den İran'a saldırı! İran'dan misilleme saldırıları",
+   "link": "https://haberglobal.com/dunya/abd-ve-israilden-irana-saldiri-irandan-misilleme-saldirilari-560863",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/02/abd-ve-israilden-irana-saldiri-irandan-misilleme-saldirilari-djeu.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T23:56:00Z",
+   "title": "İran'dan İsrail'e misilleme: Balistik füzeler ateşlendi",
+   "link": "https://www.cumhuriyet.com.tr/dunya/iran-dan-israil-e-misilleme-balistik-fuzeler-ateslendi-2569974",
+   "image": "https://media.cumhuriyet.com.tr/Archive/7f1118d4-eb8e-470a-a8bc-e0eb86cdb0db.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T23:49:00Z",
+   "title": "İran'dan ABD ve İsrail saldırganlığına misilleme: \"Alevleri coğrafi sınır tanımayan bir ateş yaktınız\"",
+   "link": "https://www.evrensel.net/haber/6016542/iran-dan-abd-ve-israil-saldirganligina-misilleme-alevleri-cografi-sinir-tanimayan-bir-ates-yaktiniz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377155.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T23:44:27Z",
+   "title": "İran'a yönelik saldırının ardından Trump'tan ilk açıklama: İran asla nükleer silaha sahip olamayacak",
+   "link": "https://www.yenicaggazetesi.com/irana-yonelik-saldirinin-ardindan-trumptan-ilk-aciklama-iran-asla-nukleer-silaha-sahip-olamayacak-1101021h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/02/irana-yonelik-saldirinin-ardindan-trumptan-ilk-aciklama-iran-asla-nukleer-silaha-sahip-olamayacak-rnbz.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T23:38:14Z",
+   "title": "ABD ve İsrail'den İran'a yeni saldırılar: Birçok şehirde patlama sesleri",
+   "link": "https://www.diken.com.tr/abd-ve-israilden-irana-yeni-saldirilar-bircok-sehirde-patlama-sesleri/?utm_source=rss&utm_medium=rss&utm_campaign=abd-ve-israilden-irana-yeni-saldirilar-bircok-sehirde-patlama-sesleri",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T23:32:00Z",
+   "title": "ABD’nin İran saldırısı sonrası Trump’tan ilk açıklama: 'İran asla nükleer silaha sahip olamayacak'",
+   "link": "https://www.cumhuriyet.com.tr/dunya/abd-nin-iran-saldirisi-sonrasi-trump-tan-aciklama-2569973",
+   "image": "https://media.cumhuriyet.com.tr/Archive/a26024d5-38d6-4249-aeef-f24dd5e00beb.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T23:26:00Z",
+   "title": "Axios: İsrail, İran'ın dini lideri Hamaney'i hedef aldı",
+   "link": "https://www.cumhuriyet.com.tr/dunya/axios-israil-iran-in-dini-lideri-hamaney-i-hedef-aldi-2569972",
+   "image": "https://media.cumhuriyet.com.tr/Archive/5cbbf49e-fab2-4be1-bcf2-8a1fb779c3fa.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T23:22:00Z",
+   "title": "Trump'tan ilk açıklama: İran’ın enerji altyapısını yok etme tehdidi",
+   "link": "https://www.evrensel.net/haber/6016541/trump-tan-ilk-aciklama-iran-in-enerji-altyapisini-yok-etme-tehdidi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/319564.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2027-01-01T23:07:27Z",
+   "title": "Diplomasi beklenirken bomba yağdı: ABD ve İsrail İran'a yeniden saldırdı",
+   "link": "https://www.yenisafak.com/dunya/diplomasi-beklenirken-bomba-yagdi-abd-ve-israil-irana-yeniden-saldirdi-4887840",
+   "image": "https://img.piri.net/piri/ys/img/2027/01/02/7772591a-abd-ve-israil-irana-genis-capli-saldiri-baslatti-6.webp",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T23:05:00Z",
+   "title": "ABD ve İsrail, İran'a yeniden saldırdı! İran karşı saldırıya geçti",
+   "link": "https://www.ekonomim.com/dunya/son-dakika-abd-yeniden-irana-saldirdi-tahranda-patlama-sesleri-haberi-941146",
+   "image": "https://img.ekonomim.com/storage/files/images/2027/01/02/abd-ve-israil-irana-yeniden-saldirdi-iran-karsi-saldira-gecti-bolo_cover.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T22:58:00Z",
+   "title": "İsrail'den İran, Suriye ve Lübnan'ın güneyine saldırılar",
+   "link": "https://www.cumhuriyet.com.tr/dunya/israil-den-suriye-ve-lubnan-in-guneyine-saldirilar-2569971",
+   "image": "https://media.cumhuriyet.com.tr/Archive/33de0655-8e1c-47eb-929b-779dccfd73c5.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T22:53:38Z",
+   "title": "İran'da peş peşe patlamalar: İsrail basını ABD ve İsrail'in ortak saldırı düzenlediğini duyurdu",
+   "link": "https://www.yenicaggazetesi.com/iranda-pes-pese-patlamalar-israil-basini-abd-ve-israilin-ortak-saldiri-duzenledigini-duyurdu-1101020h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/02/iranda-pes-pese-patlamalar-israil-basini-abd-ve-israilin-ortak-saldiri-duzenledigini-duyurdu-cguq.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T22:52:00Z",
+   "title": "Fon iddiası! Akar'ın avukatları devreye girdi",
+   "link": "https://www.yeniakit.com.tr/haber/fon-iddiasi-akarin-avukatlari-devreye-girdi-2042108.html",
+   "image": "",
+   "story": "hulusi-akar-in-fon-iddialari-ve-hukuki-sureci"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T22:52:00Z",
+   "title": "Hulusi Akar’ın avukatı açıkladı: Fon yatırımı iddialara ilişkin hukuki yollara başvurulacak",
+   "link": "https://www.ekonomim.com/gundem/hulusi-akarin-avukati-acikladi-fon-yatirimi-iddialara-iliskin-hukuki-yollara-basvurulacak-haberi-941145",
+   "image": "https://img.ekonomim.com/storage/files/images/2024/05/30/hulusi-akardan-f-35-aciklamasi-ihtiyacimiz-olmayacak-sekilde-bxrj_cover.jpg",
+   "story": "hulusi-akar-in-fon-iddialari-ve-hukuki-sureci"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T22:51:30Z",
+   "title": "WSJ: Pentagon, Küba'ya yönelik ikinci bir saldırıya hazırlanıyor",
+   "link": "https://www.sozcu.com.tr/wsj-pentagon-kuba-ya-yonelik-ikinci-bir-saldiriya-hazirlaniyor-p395561",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/270jpg-p55ztQP_Tk_p42l8Uc5FiQ.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T22:49:36Z",
+   "title": "ABD medyasından flaş iddia! Teçhizat sevkiyatı başladı: Küba'ya ikinci saldırı dalgası!",
+   "link": "https://www.cnnturk.com/dunya/abd-medyasindan-fals-iddia-techizat-sevkiyati-basladi-kubaya-ikinci-saldiri-dalgasi-3519980",
+   "image": "",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2027-01-01T22:40:44Z",
+   "title": "Bakan Gürlek’ten Çömez’e: Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi",
+   "link": "https://www.milliyet.com.tr/gundem/bakan-gurlekten-comeze-geppetto-seni-tanisaydi-pinokyoyu-yapmaktan-imtina-ederdi-7837938",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b3825f4c0312ab24ed281b3.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-01T22:40:03Z",
+   "title": "İran'ın Meşhed kentinde peş peşe 3 patlama",
+   "link": "https://www.karar.com/dunya-haberleri/iranin-meshed-kentinde-pes-pese-3-patlama-2094087",
+   "image": "https://cdn.karar.com/news/1957857.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T22:35:00Z",
+   "title": "ABD ve İsrail İran'ı vurdu: Tahran'dan misilleme geldi",
+   "link": "https://www.cumhuriyet.com.tr/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-2569970",
+   "image": "https://media.cumhuriyet.com.tr/Archive/807802d4-245e-4f6b-901d-d46e4f3ec355.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Star",
+   "group": "progov",
+   "published": "2027-01-01T22:34:00Z",
+   "title": "İran'da peş peşe patlama sesleri! Meşhed'de 3 patlama duyuldu",
+   "link": "https://www.star.com.tr/dunya/iranda-pes-pese-patlama-sesleri-meshedde-3-patlama-duyuldu-haber-2063780/",
+   "image": "https://imgs.star.com.tr/imgsdisk/2027/01/02/iranda-pes-pese-patlama-s-457.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T22:31:33Z",
+   "title": "Merkez Bankası ticari ödemelerde uygulanacak temerrüt faizini yüzde 41 olarak belirledi",
+   "link": "https://www.yenicaggazetesi.com/merkez-bankasi-ticari-odemelerde-uygulanacak-temerrut-faizini-yuzde-41-olarak-belirledi-1101019h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/02/merkez-bankasi-ticari-odemelerde-uygulanacak-temerrut-faizini-yuzde-41-olarak-belirledi-hxfc.jpg",
+   "story": "merkez-bankasi-temerrut-faizi-guncellemesi"
+  },
+  {
+   "source": "Habertürk",
+   "group": "progov",
+   "published": "2027-01-01T22:30:25Z",
+   "title": "Bakan Gürlek'ten Turhan Çömez'e sert tepki",
+   "link": "https://www.haberturk.com/gundem/adalet-bakani-gurlek-ten-turhan-comez-e-sert-tepki-3939527",
+   "image": "https://im.haberturk.com/l/2027/01/02/ver1798842225/3939527/jpg/1920x1080",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Star",
+   "group": "progov",
+   "published": "2027-01-01T22:30:00Z",
+   "title": "Richarlison, Trabzonspor'da ilk antrenmanını yaptı",
+   "link": "https://www.star.com.tr/spor/richarlison-trabzonsporda-ilk-antrenmanini-yapti-haber-2063779/",
+   "image": "https://imgs.star.com.tr/imgsdisk/2027/01/02/richarlison-trabzonsporda-415.jpg",
+   "story": "richarlison-un-trabzonspor-a-transferi"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T22:28:40Z",
+   "title": "Abdullah Avcı’nın acı günü",
+   "link": "https://www.cnnturk.com/yerel-haberler/istanbul/abdullah-avcinin-aci-gunu-3519978",
+   "image": "",
+   "story": "abdullah-avci-nin-babasinin-vefati"
+  },
+  {
+   "source": "Hürriyet",
+   "group": "progov",
+   "published": "2027-01-01T22:25:11Z",
+   "title": "Adalet Bakanı Gürlek'ten İYİ Parti Grup Başkanvekili Çömez'e tepki",
+   "link": "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3827c597324a74a9898764.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Diriliş Postası",
+   "group": "progov",
+   "published": "2027-01-01T22:25:00Z",
+   "title": "İran'a saldırı ihtimali gündemde: ABD'den İsrail'e uçak sevkiyatı",
+   "link": "https://www.dirilispostasi.com/irana-saldiri-ihtimali-gundemde-abdden-israile-ucak-sevkiyati",
+   "image": "https://dirilispostasicom.teimg.com/crop/1280x720/dirilispostasi-com/uploads/2027/01/thumbs-b-c-2838e30241f8cfe2c9ef38d5714b5a35.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-01T22:24:48Z",
+   "title": "WSJ:Pentagon Küba'ya ikinci saldırı için hazırlık yapıyor",
+   "link": "https://www.karar.com/dunya-haberleri/wsjpentagon-kubaya-ikinci-saldiri-icin-hazirlik-yapiyor-2094086",
+   "image": "https://cdn.karar.com/news/1957856.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Diriliş Postası",
+   "group": "progov",
+   "published": "2027-01-01T22:23:00Z",
+   "title": "ABD'nin Küba'ya yönelik yeni saldırı ihtimali gündemde!",
+   "link": "https://www.dirilispostasi.com/abdnin-kubaya-yonelik-yeni-saldiri-ihtimali-gundemde",
+   "image": "https://dirilispostasicom.teimg.com/crop/1280x720/dirilispostasi-com/uploads/2027/01/thumbs-b-c-1e14af57d8ac4756c9116584aa301950.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T22:21:00Z",
+   "title": "ABD ve İsrail, İran'a saldırıları yeniden başlattı",
+   "link": "https://www.evrensel.net/haber/6016540/abd-ve-israil-iran-a-saldirilari-yeniden-baslatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377152.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T22:20:00Z",
+   "title": "WSJ: Pentagon, Küba'ya yönelik ikinci bir saldırıya hazırlanıyor",
+   "link": "https://www.evrensel.net/haber/6016539/wsj-pentagon-kuba-ya-yonelik-ikinci-bir-saldiriya-hazirlaniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/341546.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T22:19:00Z",
+   "title": "ABD-İsrail'den İran'a saldırı: İran misilleme başlattığını duyurdu",
+   "link": "https://www.birgun.net/haber/abd-israil-den-iran-a-saldiri-iran-misilleme-baslattigini-duyurdu-755268",
+   "image": "https://static.birgun.net/resim/haber/2027/01/02/abd-israil-den-iran-a-saldiri-iran-misilleme-baslattigini-duyurdu-2.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "NTV",
+   "group": "independent",
+   "published": "2027-01-01T22:16:17Z",
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "link": "https://www.ntv.com.tr/turkiye/fatma-betul-sayanin-avmde-goruldugunu-iddia-eden-paylasimlara-sorusturma-1758335",
+   "image": "https://images.ntv.com.tr/images/fatma-bet_C3_BCl-sayan-941856-974044.png",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T22:09:00Z",
+   "title": "Fatma Betül Sayan Kaya iddialarına ilişkin paylaşımlara soruşturma",
+   "link": "https://www.ekonomim.com/gundem/fatma-betul-sayan-kaya-iddialarina-iliskin-paylasimlara-sorusturma-haberi-941144",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/11/05/fatma-betul-sayan-kaya-hakkinda-adli-kontrol-talebi-pw0e_cover.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T22:08:00Z",
+   "title": "İsrail basını, İran'ın birkaç gün sürecek hava saldırılarıyla hedef alınacağını ileri sürdü",
+   "link": "https://www.evrensel.net/haber/6016538/israil-basini-iran-in-birkac-gun-surecek-hava-saldirilariyla-hedef-alinacagini-ileri-surdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/338648.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T22:04:00Z",
+   "title": "İran’dan yanıt geldi: ABD’nin olası yeni saldırılarına karşılık veririz",
+   "link": "https://www.ekonomim.com/dunya/irandan-yanit-geldi-abdnin-olasi-yeni-saldirilarina-karsilik-veririz-haberi-941143",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/10/25/abd-iran-catismalarinda-yeni-gelisme-katarli-arabulucularin-tahrana-gitti-oza0_cover.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T22:03:59Z",
+   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
+   "link": "https://www.cnnturk.com/turkiye/turkiyeden-israilin-gazzedeki-saldirilarina-kinama-3519929",
+   "image": "",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T22:02:00Z",
+   "title": "WSJ'den Küba iddiası: Pentagon ikinci saldırıya hazırlanıyor",
+   "link": "https://www.birgun.net/haber/wsj-den-kuba-iddiasi-pentagon-ikinci-saldiriya-hazirlaniyor-755267",
+   "image": "https://static.birgun.net/resim/haber/2027/01/02/wsj-den-kuba-iddiasi-pentagon-ikinci-saldiriya-hazirlaniyor.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Star",
+   "group": "progov",
+   "published": "2027-01-01T21:55:00Z",
+   "title": "Fatma Betül Sayan Kaya hakkında AVM iddiasına resmi yanıt! Sosyal medya hesapları mercek altında",
+   "link": "https://www.star.com.tr/guncel/fatma-betul-sayan-kaya-hakkinda-avm-iddiasina-resmi-yanit-sosyal-medya-hesaplari-mercek-altinda-haber-2063777/",
+   "image": "https://imgs.star.com.tr/imgsdisk/2027/01/02/fatma-betul-sayan-kaya-ha-349.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2027-01-01T21:53:06Z",
+   "title": "Vali Demiryürek'in sosyal medya hesabına erişim engeli getirildiği iddiasına ilişkin açıklama",
+   "link": "https://www.milliyet.com.tr/gundem/vali-demiryurekin-sosyal-medya-hesabina-erisim-engeli-getirildigi-iddiasina-iliskin-aciklama-7837894",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b382024c0312ab24ed28190.jpg",
+   "story": "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T21:51:00Z",
+   "title": "ABD basını: Trump, İran'a karşı yeni hava saldırılarına yeşil ışık yakabilir",
+   "link": "https://haberglobal.com/dunya/abd-basini-trump-irana-karsi-yeni-hava-saldirilarina-yesil-isik-yakabilir-560862",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/02/abd-basini-trump-irana-karsi-yeni-hava-saldirilarina-yesil-isik-yakabilir-m2zs.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Star",
+   "group": "progov",
+   "published": "2027-01-01T21:51:00Z",
+   "title": "ABD'de siber saldırı alarmı! 5 eyalette OHAL ilan edildi",
+   "link": "https://www.star.com.tr/guncel/abdde-siber-saldiri-alarmi-5-eyalette-ohal-ilan-edildi-haber-2063776/",
+   "image": "https://imgs.star.com.tr/imgsdisk/2027/01/02/abdde-siber-saldiri-alarm-556.jpg",
+   "story": "abd-de-siber-saldiri-alarmi"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T21:44:23Z",
+   "title": "Akın Gürlek'ten Turhan Çömez'e sert sözler: Geppetto seni tanısaydı Pinokyo'yu yapmazdı",
+   "link": "https://www.yenicaggazetesi.com/akin-gurlekten-turhan-comeze-sert-sozler-geppetto-seni-tanisaydi-pinokyoyu-yapmazdi-1101018h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/02/akin-gurlekten-turhan-comeze-sert-sozler-geppetto-seni-tanisaydi-pinokyoyu-yapmazdi-c8bz.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2027-01-01T21:44:03Z",
+   "title": "Şırnak Valisi Demiryürek'in X hesabındaki engelin nedeni ortaya çıktı: Talep kendisinden geldi",
+   "link": "https://www.yenisafak.com/gundem/sirnak-valisi-demiryurekin-x-hesabindaki-engelin-nedeni-ortaya-cikti-talep-kendisinden-geldi-4887820",
+   "image": "https://img.piri.net/piri/ys/img/2027/01/02/ecdb9dba-sirnak-valisi-demiryurekin-x-hesabindaki-engelin.webp",
+   "story": "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T21:43:00Z",
+   "title": "Şırnak Valisi Demiryürek'in sosyal medya hesabı kendi talebi üzerine engellenmiş",
+   "link": "https://www.evrensel.net/haber/6016537/sirnak-valisi-demiryurek-in-sosyal-medya-hesabi-kendi-talebi-uzerine-engellenmis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377151.jpg",
+   "story": "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli"
+  },
+  {
+   "source": "Dünya Gazetesi",
+   "group": "independent",
+   "published": "2027-01-01T21:43:00Z",
+   "title": "ABD istihbaratından Kongre'ye Küba uyarısı: İHA programı hızla ilerliyor",
+   "link": "https://www.dunya.com/dunya/abd-istihbaratindan-kongreye-kuba-uyarisi-iha-programi-hizla-ilerliyor-haberi-852888",
+   "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/02/yeni-proje-2027-01-02t004352-kaqs_cover.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T21:40:00Z",
+   "title": "İran'dan ABD'ye uyarı: Olası saldırı küresel ekonomik krize yol açabilir",
+   "link": "https://www.birgun.net/haber/iran-dan-abd-ye-uyari-olasi-saldiri-kuresel-ekonomik-krize-yol-acabilir-755266",
+   "image": "https://static.birgun.net/resim/haber/2027/01/02/iran-dan-abd-ye-uyari-olasi-saldiri-kuresel-ekonomik-krize-yol-acabilir.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T21:40:00Z",
+   "title": "Merkez Bankası, ticari işlemlerde geç ödemelere uygulanacak temerrüt faizini yüzde 41 olarak belirledi",
+   "link": "https://www.evrensel.net/haber/6016536/merkez-bankasi-ticari-islemlerde-gec-odemelere-uygulanacak-temerrut-faizini-yuzde-41-olarak-belirledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/201079.jpg",
+   "story": "merkez-bankasi-temerrut-faizi-guncellemesi"
+  },
+  {
+   "source": "Yeni Şafak",
+   "group": "progov",
+   "published": "2027-01-01T21:37:46Z",
+   "title": "Başsavcılıktan Fatma Betül Sayan Kaya açıklaması: AVM iddiasına soruşturma",
+   "link": "https://www.yenisafak.com/gundem/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-avm-iddiasina-sorusturma-4887816",
+   "image": "https://img.piri.net/piri/ys/img/2027/01/02/956fa4fe-bassavciliktan-fatma-betul-sayan-kaya-aciklamasi.webp",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Sabah",
+   "group": "progov",
+   "published": "2027-01-01T21:35:46Z",
+   "title": "Bakan Gürlek'ten İYİ Partili Çömez’e \"Pinokyo\" göndermesi",
+   "link": "https://www.sabah.com.tr/gundem/2027/01/01/bakan-gurlekten-iyi-partili-comeze-pinokyo-gondermesi",
+   "image": "https://iasbh.tmgrup.com.tr/d98937/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2027/01/02/bakan-gurlekten-iyi-partili-comeze-pinokyo-gondermesi-1798839320786.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T21:35:15Z",
+   "title": "Hulusi Akar'ın avukatından iddialara yanıt",
+   "link": "https://www.cnnturk.com/turkiye/hulusi-akarin-avukatindan-iddialara-yanit-3519941",
+   "image": "",
+   "story": "hulusi-akar-in-fon-iddialari-ve-hukuki-sureci"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T21:34:00Z",
+   "title": "Akın Gürlek'ten Turhan Çömez'e 'pinokyo' göndermesi: \"Geppetto seni tanısaydı...\"",
+   "link": "https://www.gazetepencere.com/gundem/akin-gurlekten-turhan-comeze-pinokyo-gondermesi-geppetto-seni-tanisaydi-728675h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/02/akin-gurlekten-turhan-comeze-pinokyo-gondermesi-geppetto-seni-tanisaydi-i7gc.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T21:27:00Z",
+   "title": "Bakan Gürlek’ten Turhan Çömez'e Fatma Betül Sayan Kaya yanıtı: Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi",
+   "link": "https://www.ekonomim.com/gundem/bakan-gurlekten-turhan-comeze-fatma-betul-sayan-kaya-yaniti-geppetto-seni-tanisaydi-pinokyoyu-yapmaktan-imtina-ederdi-haberi-941142",
+   "image": "https://img.ekonomim.com/storage/files/images/2027/01/02/bakan-gurlekten-turhan-comeze-fatma-betul-sayan-kaya-yaniti-geppetto-seni-tanisaydi-pinokyoyu-yapmaktan-imtina-ederdi-sn0u_cover.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T21:23:56Z",
+   "title": "Trabzonspor'un yeni transferi Richarlison ilk idmanına çıktı",
+   "link": "https://www.sozcu.com.tr/trabzonspor-un-yeni-transferi-richarlison-ilk-idmanina-cikti-p395555",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/f529e11611664c57b248659fc7900075jpg-l5BOItKIvUeVcEKoTPi1Pg.jpg",
+   "story": "richarlison-un-trabzonspor-a-transferi"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T21:23:00Z",
+   "title": "Başsavcılıktan Fatma Betül Sayan Kaya açıklaması: 'Ev hapsini ihlal ettiğine dair tespit yok'",
+   "link": "https://www.cumhuriyet.com.tr/turkiye/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-ev-hapsini-ihlal-ettigine-dair-tespit-yok-2569968",
+   "image": "https://media.cumhuriyet.com.tr/Archive/12aecd73-e809-4984-b126-c203c75c2a17.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T21:22:00Z",
+   "title": "'İran'a saldırı' gündemi: Trump, Eisenkot'la görüşmüş",
+   "link": "https://www.diken.com.tr/irana-saldiri-gundemi-trump-eisenkotla-gorusmus/?utm_source=rss&utm_medium=rss&utm_campaign=irana-saldiri-gundemi-trump-eisenkotla-gorusmus",
+   "image": "",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T21:21:46Z",
+   "title": "Eric Fırtınası Fransa'da hayatı altüst etti",
+   "link": "https://www.cnnturk.com/dunya/eric-firtinasi-fransada-hayati-altust-etti-3519942",
+   "image": "",
+   "story": "fransa-da-eric-firtinasi"
+  },
+  {
+   "source": "Dünya Gazetesi",
+   "group": "independent",
+   "published": "2027-01-01T21:20:00Z",
+   "title": "Trump ve Eisenkot İran’ı görüştü: Yeni askeri harekat iddiası",
+   "link": "https://www.dunya.com/dunya/trump-ve-eisenkot-irani-gorustu-yeni-askeri-harekat-iddiasi-haberi-852887",
+   "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/02/yeni-proje-2027-01-02t002052-r6on_cover.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T21:19:00Z",
+   "title": "Bakan Gürlek’ten İYİ Parti’li Çömez’e yanıt: Geppetto seni tanısaydı Pinokyo’yu yapmaktan imtina ederdi",
+   "link": "https://haberglobal.com/gundem/bakan-gurlekten-iyi-partili-comeze-yanit-geppetto-seni-tanisaydi-pinokyoyu-yapmaktan-imtina-ederdi-560860",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/02/bakan-gurlekten-iyi-partili-comeze-yanit-geppetto-seni-tanisaydi-pinokyoyu-yapmaktan-imtina-ederdi-lhcd.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T21:15:37Z",
+   "title": "İstanbul başsavcılığından İYİ Partili Çömez'in 'Sayan Kaya' iddiasına soruşturma",
+   "link": "https://www.diken.com.tr/istanbul-bassavciligindan-iyi-partili-comezin-sayan-kaya-iddiasina-sorusturma/?utm_source=rss&utm_medium=rss&utm_campaign=istanbul-bassavciligindan-iyi-partili-comezin-sayan-kaya-iddiasina-sorusturma",
+   "image": "",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T21:15:00Z",
+   "title": "Fatma Betül Sayan Kaya iddiasının ardından… Gürlek’ten Çömez’e ‘soruşturma’ yanıtı",
+   "link": "https://www.cumhuriyet.com.tr/turkiye/fatma-betul-sayan-kaya-iddiasinin-ardindan-gurlek-ten-comez-e-sorusturma-yaniti-2569967",
+   "image": "https://media.cumhuriyet.com.tr/Archive/4b1be825-9d1c-4360-ab2e-9c04219b42fc.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Star",
+   "group": "progov",
+   "published": "2027-01-01T21:11:00Z",
+   "title": "Bakan Gürlek'ten Çömez'e sert tepki: Geppetto seni tanısaydı Pinokyo'yu yapmazdı",
+   "link": "https://www.star.com.tr/guncel/bakan-gurlekten-comeze-sert-tepki-geppetto-seni-tanisaydi-pinokyoyu-yapmazdi-haber-2063774/",
+   "image": "https://imgs.star.com.tr/imgsdisk/2027/01/02/bakan-gurlekten-comeze-se-614.jpg",
+   "story": "akin-gurlek-ile-turhan-comez-arasindaki-tartisma"
+  },
+  {
+   "source": "Diriliş Postası",
+   "group": "progov",
+   "published": "2027-01-01T21:10:00Z",
+   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+   "link": "https://www.dirilispostasi.com/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-en-guclu-sekilde-kinadi",
+   "image": "https://dirilispostasicom.teimg.com/crop/1280x720/dirilispostasi-com/uploads/2027/01/thumbs-b-c-ff50a7eadf3f629eace72efd3c57d53c.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T21:09:00Z",
+   "title": "Dominik Cumhuriyeti Komünist Emek Partisi Siyasi Büro Üyesi Manuel Salazar: ABD, 1898’den beri Karayipler’i kontrol altına almak istiyor",
+   "link": "https://www.evrensel.net/haber/6016495/dominik-cumhuriyeti-komunist-emek-partisi-siyasi-buro-uyesi-manuel-salazar-abd-1898-den-beri-karayipler-i-kontrol-altina-almak-istiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377135.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T21:08:00Z",
+   "title": "Ticari borcunu geç ödeyenlere kötü haber: 2027 faiz oranı belli oldu",
+   "link": "https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/12/14/tcmb-rezervlerinde-toparlanma-sinyali-son-bir-ayin-zirvesi-bekleniyor-wih8_cover.jpg",
+   "story": "merkez-bankasi-temerrut-faizi-guncellemesi"
+  },
+  {
+   "source": "Diriliş Postası",
+   "group": "progov",
+   "published": "2027-01-01T21:05:00Z",
+   "title": "İsrail, İran'a olası saldırılar için en üst düzey alarma geçti",
+   "link": "https://www.dirilispostasi.com/israil-irana-olasi-saldirilar-icin-en-ust-duzey-alarma-gecti",
+   "image": "https://dirilispostasicom.teimg.com/crop/1280x720/dirilispostasi-com/uploads/2027/01/thumbs-b-c-26e0ae7430f898ff84e1c35feea8fd20.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T21:04:00Z",
+   "title": "İran: Yeni bir saldırıya daha önce kullanılmamış askeri kapasitemizle karşılık veririz",
+   "link": "https://www.evrensel.net/haber/6016535/iran-yeni-bir-saldiriya-daha-once-kullanilmamis-askeri-kapasitemizle-karsilik-veririz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/369635.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T21:01:32Z",
+   "title": "ABD basınından İran'a yeni saldırı iddiası: İngiltere büyükelçilik personelini çekti",
+   "link": "https://www.yenicaggazetesi.com/abd-basinindan-irana-yeni-saldiri-iddiasi-ingiltere-buyukelcilik-personelini-cekti-1101014h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/02/abd-basinindan-irana-yeni-saldiri-iddiasi-ingiltere-buyukelcilik-personelini-cekti-6bfu.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Dünya Gazetesi",
+   "group": "independent",
+   "published": "2027-01-01T21:00:00Z",
+   "title": "Yeni yıl zamlarla geldi: Trafik cezaları, MTV ve köprü ücretleri arttı",
+   "link": "https://www.dunya.com/ekonomi/yeni-yil-zamlarla-geldi-trafik-cezalari-mtv-ve-kopru-ucretleri-artti-haberi-852886",
+   "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t235415-q4vp_cover.jpg",
+   "story": "yeni-yil-zamlari-ve-vergi-duzenlemeleri"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T21:00:00Z",
+   "title": "Yeni yılın vergi ve ceza ödeme tutarları netleşti",
+   "link": "https://www.ekonomim.com/ekonomi/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-haberi-941134",
+   "image": "https://img.ekonomim.com/storage/files/images/2027/01/01/yeni-yilin-vergi-ve-ceza-odeme-tutarlari-netlesti-r96d_cover.jpg",
+   "story": "yeni-yil-zamlari-ve-vergi-duzenlemeleri"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T20:59:00Z",
+   "title": "Fransa'da Eric Fırtınası nedeniyle 550 bin hane elektriksiz kaldı",
+   "link": "https://www.evrensel.net/haber/6016534/fransa-da-eric-firtinasi-nedeniyle-550-bin-hane-elektriksiz-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377150.jpg",
+   "story": "fransa-da-eric-firtinasi"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T20:58:37Z",
+   "title": "Hulusi Akar'ın avukatından fon iddialarına yanıt: Hukuki süreç başlatılacak",
+   "link": "https://www.gazetepencere.com/gundem/hulusi-akarin-avukatindan-fon-iddialarina-yanit-hukuki-surec-baslatilacak-728673h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/01/hulusi-akarin-avukatindan-fon-iddialarina-yanit-hukuki-surec-baslatilacak-bsvu.jpg",
+   "story": "hulusi-akar-in-fon-iddialari-ve-hukuki-sureci"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T20:55:17Z",
+   "title": "Galatasaray ve Fenerbahçe’ye ceza yağdı",
+   "link": "https://www.cnnturk.com/spor/basketbol/galatasaray-ve-fenerbahceye-ceza-yagdi-3519938",
+   "image": "",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-01T20:54:00Z",
+   "title": "Başsavcılıktan Fatma Betül Sayan Kaya’nın AVM’de görüntülendiği iddiasına açıklama: Paylaşımlara soruşturma başlatıldı",
+   "link": "https://www.karar.com/guncel-haberler/bassavciliktan-fatma-betul-sayan-kayanin-avmde-goruntulendigi-iddiasina-2094084",
+   "image": "https://cdn.karar.com/news/1957854.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T20:53:00Z",
+   "title": "İran'dan sert uyarı: Küresel ekonomik krizin sorumluluğunu siz taşıyacaksınız",
+   "link": "https://haberglobal.com/dunya/irandan-sert-uyari-kuresel-ekonomik-krizin-sorumlulugunu-siz-tasiyacaksiniz-560857",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/irandan-sert-uyari-kuresel-ekonomik-krizin-sorumlulugunu-siz-tasiyacaksiniz-skur.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Independent Türkçe",
+   "group": "independent",
+   "published": "2027-01-01T20:43:23Z",
+   "title": "İsrail'in İran'a muhtemel yeni saldırılara ilişkin \"en üst düzey\" alarm durumuna geçtiği bildirildi",
+   "link": "https://www.indyturk.com/node/787190/d%C3%BCnya/i%CC%87srailin-i%CC%87rana-muhtemel-yeni-sald%C4%B1r%C4%B1lara-ili%C5%9Fkin-en-%C3%BCst-d%C3%BCzey-alarm-durumuna",
+   "image": "https://www.indyturk.com/sites/default/files/article/main_image/2027/01/01/1386719-1095916040.png",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Diriliş Postası",
+   "group": "progov",
+   "published": "2027-01-01T20:39:00Z",
+   "title": "İsrail, İran'la olası bir savaş için özel bir okul planı hazırladı",
+   "link": "https://www.dirilispostasi.com/israil-iranla-olasi-bir-savas-icin-ozel-bir-okul-plani-hazirladi",
+   "image": "https://dirilispostasicom.teimg.com/crop/1280x720/dirilispostasi-com/uploads/2027/01/thumbs-b-c-a904ba34e99bef69ec67e0d6ea2f663f-1.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T20:38:00Z",
+   "title": "ABD'de kamu kurumlarına siber saldırı alarmı: 5 eyalette OHAL kararı",
+   "link": "https://haberglobal.com/dunya/abdde-kamu-kurumlarina-siber-saldiri-alarmi-5-eyalette-ohal-karari-560855",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/abdde-kamu-kurumlarina-siber-saldiri-alarmi-5-eyalette-ohal-karari-1yk5.jpg",
+   "story": "abd-de-siber-saldiri-alarmi"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T20:38:00Z",
+   "title": "Hulusi Akar'dan fon iddialarına yanıt! Avukatından hukuki ve cezai işlem açıklaması",
+   "link": "https://www.cumhuriyet.com.tr/turkiye/hulusi-akar-dan-fon-iddialarina-yanit-avukatindan-hukuki-ve-cezai-islem-aciklamasi-2569963",
+   "image": "https://media.cumhuriyet.com.tr/Archive/77f11dbb-3d7c-4a86-96ef-613523b7ac3a.png",
+   "story": "hulusi-akar-in-fon-iddialari-ve-hukuki-sureci"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T20:34:58Z",
+   "title": "Abdullah Avcı'nın acı günü! Babası Muhsin Avcı hayatını kaybetti",
+   "link": "https://www.gazetepencere.com/spor/abdullah-avcinin-aci-gunu-babasi-muhsin-avci-hayatini-kaybetti-728672h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/01/abdullah-avcinin-aci-gunu-babasi-muhsin-avci-hayatini-kaybetti-v7ko.jpg",
+   "story": "abdullah-avci-nin-babasinin-vefati"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-01T20:33:00Z",
+   "title": "Şırnak Valisi Murat Sefa Demiryürek'in X hesabına erişim engeli getirildi",
+   "link": "https://www.karar.com/guncel-haberler/sirnak-valisi-murat-sefa-demiryurekin-x-hesabina-erisim-engeli-getirildi-2094083",
+   "image": "https://cdn.karar.com/news/1957852.jpg",
+   "story": "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T20:32:00Z",
+   "title": "Manisa'da siyasi deprem iddiası! Besim Dutlulu AK Parti'ye mi geçiyor?",
+   "link": "https://www.yeniakit.com.tr/haber/manisada-siyasi-deprem-iddiasi-besim-dutlulu-ak-partiye-mi-geciyor-2042098.html",
+   "image": "",
+   "story": "besim-dutlulu-nun-siyasi-gelecegi"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T20:29:00Z",
+   "title": "Hulusi Akar'ın avukatından fon iddialarına ilişkin açıklama",
+   "link": "https://www.birgun.net/haber/hulusi-akar-in-avukatindan-fon-iddialarina-iliskin-aciklama-755259",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/hulusi-akar-in-avukatindan-fon-iddialarina-iliskin-aciklama.jpg",
+   "story": "hulusi-akar-in-fon-iddialari-ve-hukuki-sureci"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T20:27:52Z",
+   "title": "ABD-Küba geriliminde yeni perde! Kongre'ye sunulan mektupta çarpıcı iddialar",
+   "link": "https://www.cnnturk.com/dunya/abd-kuba-geriliminde-yeni-perde-kongreye-sunulan-mektupta-carpici-iddialar-3519932",
+   "image": "",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T20:15:00Z",
+   "title": "İsrail televizyonu: Trump saatler içinde İran'a saldırı talimatı verebilir",
+   "link": "https://www.evrensel.net/haber/6016531/israil-televizyonu-trump-saatler-icinde-iran-a-saldiri-talimati-verebilir?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/323309.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T20:12:04Z",
+   "title": "ABD'de gerçekleşen siber saldırılar sonrası 5 eyalette olağanüstü hal",
+   "link": "https://www.yenicaggazetesi.com/abdde-gerceklesen-siber-saldirilar-sonrasi-5-eyalette-olaganustu-hal-1101012h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/abdde-gerceklesen-siber-saldirilar-sonrasi-5-eyalette-olaganustu-hal-hql8.jpg",
+   "story": "abd-de-siber-saldiri-alarmi"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T20:10:41Z",
+   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "link": "https://www.cnnturk.com/yerel-haberler/rize/rize-emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-3519935",
+   "image": "",
+   "story": "emine-erdogan-in-rize-kultur-ve-sanat-merkezi-ziyareti"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T20:09:00Z",
+   "title": "Richarlison, Trabzonspor'da ilk antrenmanına çıktı",
+   "link": "https://www.cumhuriyet.com.tr/spor/richarlison-trabzonspor-da-ilk-antrenmanina-cikti-2569959",
+   "image": "https://media.cumhuriyet.com.tr/Archive/1df54f95-4586-4d02-8a64-43a417acb295.jpg",
+   "story": "richarlison-un-trabzonspor-a-transferi"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T20:06:57Z",
+   "title": "Kasımpaşa'nın Titiz Berberi Mustafa Amca hayatını kaybetti! Abdullah Avcı'nın acı günü",
+   "link": "https://www.sozcu.com.tr/kasimpasa-nin-titiz-berberi-mustafa-amca-hayatini-kaybetti-abdullah-avci-nin-aci-gunu-p395546",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/depophotos18333638jpg-DqhvqftQhEOZ1xX6O7xXog.jpg",
+   "story": "abdullah-avci-nin-babasinin-vefati"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T20:03:44Z",
+   "title": "ABD baskısı gölgesinde 'devrim' kutlamaları! Küba: \"En ağır tehditler altındayız\"",
+   "link": "https://www.cnnturk.com/dunya/abd-baskisi-golgesinde-devrim-kutlamalari-kuba-en-agir-tehditler-altindayiz-3519933",
+   "image": "",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T20:02:20Z",
+   "title": "Başakşehir’in golcüsü Davie Selke, Almanya’ya transfer oldu",
+   "link": "https://www.cnnturk.com/spor/futbol/basaksehirin-golcusu-davie-selke-almanyaya-transfer-oldu-3519931",
+   "image": "",
+   "story": "basaksehirli-davie-selke-nin-transferi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T20:02:00Z",
+   "title": "Dışişleri'nden İsrail'in Gazze'deki saldırılarına kınama",
+   "link": "https://haberglobal.com/dunya/disislerinden-israilin-gazzedeki-saldirilarina-kinama-560853",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/disislerinden-israilin-gazzedeki-saldirilarina-kinama-95rq.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T19:59:00Z",
+   "title": "Dışişleri Bakanlığı, İsrail’in Gazze’deki saldırılarını kınadı",
+   "link": "https://www.ekonomim.com/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-kinadi-haberi-941131",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/12/28/disislerinden-kuba-aciklamasi-diyalog-yoluyla-cozulmesini-destekliyoruz-fyoe_cover.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "Dünya Gazetesi",
+   "group": "independent",
+   "published": "2027-01-01T19:57:00Z",
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e sert tepki: Bu durum derhal son bulmalı",
+   "link": "https://www.dunya.com/gundem/disisleri-bakanligindan-israile-sert-tepki-bu-durum-derhal-son-bulmali-haberi-852883",
+   "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t225829-u9fo_cover.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T19:57:00Z",
+   "title": "Kanal 12'ye konuşan İsrailli yetkililer: Trump, saatler içinde İran'a saldırı talimatı verebilir",
+   "link": "https://www.birgun.net/haber/kanal-12-ye-konusan-israilli-yetkililer-trump-saatler-icinde-iran-a-saldiri-talimati-verebilir-755255",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/kanal-12-ye-konusan-israilli-yetkililer-trump-saatler-icinde-iran-a-saldiri-talimati-verebilir.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T19:55:47Z",
+   "title": "Kadın basketbolunda Galatasaray ve Fenerbahçe'ye beş maç seyircisiz oynama cezası",
+   "link": "https://www.diken.com.tr/kadin-basketbolunda-galatasaray-ve-fenerbahceye-bes-mac-seyircisiz-oynama-cezasi/?utm_source=rss&utm_medium=rss&utm_campaign=kadin-basketbolunda-galatasaray-ve-fenerbahceye-bes-mac-seyircisiz-oynama-cezasi",
+   "image": "",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2027-01-01T19:55:26Z",
+   "title": "Dışişleri Bakanlığı'ndan İsrail'in Gazze'deki saldırılarına kınama",
+   "link": "https://www.milliyet.com.tr/gundem/disisleri-bakanligindan-israilin-gazzedeki-saldirilarina-kinama-7837845",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b380387c0312ab24ed2817c.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "NTV",
+   "group": "independent",
+   "published": "2027-01-01T19:54:07Z",
+   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "link": "https://www.ntv.com.tr/turkiye/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-1758329",
+   "image": "https://images.ntv.com.tr/images/AA-20270101-43514737-43514732-EMINE_ERDOGAN_RIZE_KULTUR_VE_SANAT_MERKEZINI_ZIYARET_ETTI-974365.jpg",
+   "story": "emine-erdogan-in-rize-kultur-ve-sanat-merkezi-ziyareti"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T19:53:10Z",
+   "title": "ABD istihbaratı: Küba, İHA konusunda kendisini geliştiriyor",
+   "link": "https://www.yenicaggazetesi.com/abd-istihbarati-kuba-iha-konusunda-kendisini-gelistiriyor-1101010h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/abd-istihbarati-kuba-iha-konusunda-kendisini-gelistiriyor-vzjk.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T19:52:00Z",
+   "title": "AVM'deki kişinin Fatma Betül Sayan Kaya olmadığı kendi karesiyle ortaya çıktı! Provokatör mü vekil mi belli değil..",
+   "link": "https://www.yeniakit.com.tr/haber/avmdeki-kisinin-fatma-betul-sayan-kaya-olmadigi-kendi-karesiyle-ortaya-cikti-provokator-mu-vekil-mi-belli-degil-2042096.html",
+   "image": "",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Sabah",
+   "group": "progov",
+   "published": "2027-01-01T19:51:48Z",
+   "title": "Dışişleri Bakanlığından İsrail'in Gazze'deki saldırılarına kınama",
+   "link": "https://www.sabah.com.tr/gundem/2027/01/01/disisleri-bakanligindan-israilin-gazzedeki-saldirilarina-kinama",
+   "image": "https://iasbh.tmgrup.com.tr/691fd8/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/disisleri-bakanligindan-israilin-gazzedeki-saldirilarina-kinama-1798833054448.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "Euronews Türkçe",
+   "group": "independent",
+   "published": "2027-01-01T19:51:22Z",
+   "title": "Yılın ilk günü İsrail'den Gazze'ye yeni saldırı: 7'si aynı aileden olmak üzere 18 Filistinli hayatını kaybetti",
+   "link": "https://tr.euronews.com/2027/01/01/yilin-ilk-gunu-israilden-gazzeye-yeni-saldiri-7si-ayni-aileden-olmak-uzere-18-filistinli-h",
+   "image": "",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "TRT Haber",
+   "group": "progov",
+   "published": "2027-01-01T19:49:00Z",
+   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "link": "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1760000/disisleri-bakanligi-depo-1761807.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T19:46:08Z",
+   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
+   "link": "https://www.sozcu.com.tr/bakan-ciftci-den-memur-alimina-iliskin-inceleme-talimati-p395547",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/mustafa-ciftci-memur-alimlarijpg-xWn2Q15mZka5Kcd5xLBIYw.jpg",
+   "story": "bakan-ciftci-nin-belediyelerdeki-memur-alimi-sorusturmasi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T19:41:00Z",
+   "title": "İstifa sinyali veren Besim Dutlulu AKP’ye geçecek mi?",
+   "link": "https://www.evrensel.net/haber/6016530/istifa-sinyali-veren-besim-dutlulu-akp-ye-gececek-mi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/296343.jpg",
+   "story": "besim-dutlulu-nun-siyasi-gelecegi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T19:40:00Z",
+   "title": "Abdullah Avcı'nın babası Muhsin Avcı vefat etti",
+   "link": "https://haberglobal.com/spor/abdullah-avcinin-babasi-muhsin-avci-vefat-etti-560849",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/abdullah-avcinin-babasi-muhsin-avci-vefat-etti-msil.jpg",
+   "story": "abdullah-avci-nin-babasinin-vefati"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T19:40:00Z",
+   "title": "Eric Fırtınası Fransa ve İngiltere'yi vurdu: 400 bin hane elektriksiz kaldı, ulaşım aksadı",
+   "link": "https://haberglobal.com/dunya/eric-firtinasi-fransa-ve-ingiltereyi-vurdu-400-bin-hane-elektriksiz-kaldi-ulasim-aksadi-560850",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/eric-firtinasi-fransa-ve-ingiltereyi-vurdu-400-bin-hane-elektriksiz-kaldi-ulasim-aksadi-erh2.jpg",
+   "story": "fransa-da-eric-firtinasi"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T19:35:23Z",
+   "title": "Trump ve Eisenkot İran'a yönelik olası askeri operasyonu görüştü",
+   "link": "https://www.yenicaggazetesi.com/trump-ve-eisenkot-irana-yonelik-olasi-askeri-operasyonu-gorustu-1101008h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/trump-ve-eisenkot-irana-yonelik-olasi-askeri-operasyonu-gorustu-ovy4.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T19:33:43Z",
+   "title": "Olaylı derbinin cezaları açıklandı! Galatasaray ve Fenerbahçe'ye ceza yağdı",
+   "link": "https://www.sozcu.com.tr/olayli-derbinin-cezalari-aciklandi-galatasaray-ve-fenerbahce-ye-ceza-yagdi-p395545",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/aa202612274347053743470535galatasaraycagdasfaktoringfenerbahcetarfinjpg-sMszTEEC90GnyxZgztVxoQ.jpg",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-01T19:33:00Z",
+   "title": "Abdullah Avcı'nın acı günü: Babası Muhsin Avcı hayatını kaybetti",
+   "link": "https://www.karar.com/spor-haberleri/abdullah-avcinin-aci-gunu-babasi-muhsin-avci-hayatini-kaybetti-2094081",
+   "image": "https://cdn.karar.com/news/1957849.jpg",
+   "story": "abdullah-avci-nin-babasinin-vefati"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T19:30:00Z",
+   "title": "Başakşehir, Davie Selke'yi Bundesliga'ya gönderdi",
+   "link": "https://haberglobal.com/spor/basaksehir-davie-selkeyi-bundesligaya-gonderdi-560848",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/basaksehir-davie-selkeyi-bundesligaya-gonderdi-rmar.jpg",
+   "story": "basaksehirli-davie-selke-nin-transferi"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-01T19:26:33Z",
+   "title": "Konya'daki bina faciasında bir tutuklama daha",
+   "link": "https://www.karar.com/guncel-haberler/konyadaki-bina-faciasinda-bir-tutuklama-daha-2094080",
+   "image": "https://cdn.karar.com/news/1957848.jpg",
+   "story": "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T19:26:00Z",
+   "title": "Abdullah Avcı'nın acı günü...Annesinin ardından babasını da kaybetti",
+   "link": "https://www.ekonomim.com/gundem/abdullah-avcinin-aci-gunuannesinin-ardindan-babasini-da-kaybetti-haberi-941129",
+   "image": "https://img.ekonomim.com/storage/files/images/2027/01/01/abdullah-avcinin-aci-gunuannesinin-ardindan-babasini-da-kaybetti-pux4_cover.jpg",
+   "story": "abdullah-avci-nin-babasinin-vefati"
+  },
+  {
+   "source": "Cumhuriyet",
+   "group": "opposition",
+   "published": "2027-01-01T19:24:00Z",
+   "title": "Körfez Basket'ten nefes kesen geri dönüş",
+   "link": "https://www.cumhuriyet.com.tr/spor/korfez-basket-ten-nefes-kesen-geri-donus-2569950",
+   "image": "https://media.cumhuriyet.com.tr/Archive/12df21dd-c515-4695-8b6d-d545cacff12f.jpg",
+   "story": "korfez-basketbol-takiminin-maclari"
+  },
+  {
+   "source": "CNN Türk",
+   "group": "progov",
+   "published": "2027-01-01T19:22:40Z",
+   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
+   "link": "https://www.cnnturk.com/yerel-haberler/konya/konyada-talha-sitesinin-cokmesi-sorusturmasinda-yapi-denetim-sorumlusu-tutuklandi-3519923",
+   "image": "",
+   "story": "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T19:21:31Z",
+   "title": "Şırnak Valisi Murat Sefa Demiryürek'in X hesabına erişim engeli",
+   "link": "https://www.yenicaggazetesi.com/sirnak-valisi-murat-sefa-demiryurekin-x-hesabina-erisim-engeli-1101006h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/sirnak-valisi-murat-sefa-demiryurekin-x-hesabina-erisim-engeli-2tjn.jpg",
+   "story": "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T19:20:00Z",
+   "title": "Davie Selke, Başakşehir'den Union Berlin'e transfer oldu",
+   "link": "https://www.evrensel.net/haber/6016529/davie-selke-basaksehir-den-union-berlin-e-transfer-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377149.jpg",
+   "story": "basaksehirli-davie-selke-nin-transferi"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T19:11:00Z",
+   "title": "7 Ocak'ta AK Parti'ye geçecek mi? Besim Dutlulu'dan 'rozet' iddiasına yanıt",
+   "link": "https://www.gazetepencere.com/gundem/7-ocakta-ak-partiye-gececek-mi-besim-dutluludan-rozet-iddiasina-yanit-728668h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/01/7-ocakta-ak-partiye-gececek-mi-besim-dutluludan-rozet-iddiasina-yanit-qumn.jpg",
+   "story": "besim-dutlulu-nun-siyasi-gelecegi"
+  },
+  {
+   "source": "NTV",
+   "group": "independent",
+   "published": "2027-01-01T19:10:33Z",
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "link": "https://www.ntv.com.tr/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-1758323",
+   "image": "https://images.ntv.com.tr/images/beyazet-325729.png",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T19:09:00Z",
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "link": "https://haberglobal.com/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-560847",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-5ua2.jpg",
+   "story": "bakan-ciftci-nin-belediyelerdeki-memur-alimi-sorusturmasi"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T19:07:34Z",
+   "title": "Richarlison sabah Trabzon'a geldi, ayağının tozuyla ilk antrenmanına çıktı",
+   "link": "https://www.yenicaggazetesi.com/richarlison-sabah-trabzona-geldi-ayaginin-tozuyla-ilk-antrenmanina-cikti-1101004h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/richarlison-sabah-trabzona-geldi-aksam-ilk-antrenmanina-cikti-yuxo.jpg",
+   "story": "richarlison-un-trabzonspor-a-transferi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T19:07:00Z",
+   "title": "Richarlison, Trabzonspor’daki ilk idmanında golünü attı",
+   "link": "https://haberglobal.com/spor/richarlison-trabzonspordaki-ilk-idmaninda-golunu-atti-560846",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/richarlison-trabzonspordaki-ilk-idmaninda-golunu-atti-3zaj.jpg",
+   "story": "richarlison-un-trabzonspor-a-transferi"
+  },
+  {
+   "source": "Hürriyet",
+   "group": "progov",
+   "published": "2027-01-01T19:04:00Z",
+   "title": "Siber saldırılar ABD'yi alarma geçirdi! 5 eyalette OHAL ilan edildi",
+   "link": "https://www.hurriyet.com.tr/dunya/siber-saldirilar-abdyi-alarma-gecirdi-5-eyalette-ohal-ilan-edildi-43434774",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37f81bf06522ad9bd07b37.jpg",
+   "story": "abd-de-siber-saldiri-alarmi"
+  },
+  {
+   "source": "Hürriyet",
+   "group": "progov",
+   "published": "2027-01-01T19:03:20Z",
+   "title": "Kadın basketbol derbisindeki olayların \"cezaları\" açıklandı!",
+   "link": "https://www.hurriyet.com.tr/sporarena/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi-43434778",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37f7f41b607ce7384f0ce3.jpg",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Milliyet",
+   "group": "progov",
+   "published": "2027-01-01T19:01:23Z",
+   "title": "ABD İran'a yeniden saldıracak mı? Türkiye barış için devrede",
+   "link": "https://www.milliyet.com.tr/dunya/abd-irana-yeniden-saldiracak-mi-turkiye-baris-icin-devrede-7837822",
+   "image": "https://image.milimaj.com/i/milliyet/75/460x340/6b37f3c4c0312ab24ed28165.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T19:01:00Z",
+   "title": "Körfez Basket, Bordo Bandırma’yı rahat yendi",
+   "link": "https://haberglobal.com/spor/korfez-basket-bordo-bandirmayi-rahat-yendi-560845",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/korfez-basket-bordo-bandirmayi-rahat-yendi-nfy8.jpg",
+   "story": "korfez-basketbol-takiminin-maclari"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T18:59:32Z",
+   "title": "Başsavcılıktan Fatma Betül Sayan Kaya açıklaması",
+   "link": "https://www.sozcu.com.tr/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-p395535",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/sayanjpg-JnWuKuW0202HUZSNKEudFQ.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T18:58:00Z",
+   "title": "Ortak Liste, İsrail ordusunun yeni yılın ilk gününde Gazze'de katliam yapmasını kınadı",
+   "link": "https://www.evrensel.net/haber/6016528/ortak-liste-israil-ordusunun-yeni-yilin-ilk-gununde-gazze-de-katliam-yapmasini-kinadi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377148.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T18:54:00Z",
+   "title": "Şırnak Valisi'nin X hesabına erişim engeli: \"Vali'nin bilgisi ve talimatı doğrultusunda alınan bir karar\"",
+   "link": "https://www.birgun.net/haber/sirnak-valisi-nin-x-hesabina-erisim-engeli-vali-nin-bilgisi-ve-talimati-dogrultusunda-alinan-bir-karar-755246",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/sirnak-valisi-nin-x-hesabina-erisim-engeli.jpg",
+   "story": "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T18:53:00Z",
+   "title": "Mucur Belediyesinde memur alımına ilişkin iddialar incelenecek... Bakan Çiftçi talimat verdi",
+   "link": "https://www.ekonomim.com/gundem/mucur-belediyesinde-memur-alimina-iliskin-iddialar-incelenecek-bakan-ciftci-talimat-verdi-haberi-941127",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/12/07/bakan-ciftciden-valilere-karsilama-ugurlama-genelgesi-konvoy-gosterisli-toren-ve-dronla-cekim-yasak-uldo_cover.jpg",
+   "story": "bakan-ciftci-nin-belediyelerdeki-memur-alimi-sorusturmasi"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T18:49:45Z",
+   "title": "Galatasaray ve Fenerbahçe'ye 5 maç seyircisiz oynama ve 4,5 milyon TL para cezası",
+   "link": "https://www.yenicaggazetesi.com/galatasaray-ve-fenerbahceye-5-mac-seyircisiz-oynama-ve-45-milyon-tl-para-cezasi-1101001h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/galatasaray-ve-fenerbahceye-5-mac-seyircisiz-oynama-ve-45-milyon-tl-para-cezasi-3eyb.jpg",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Diriliş Postası",
+   "group": "progov",
+   "published": "2027-01-01T18:46:00Z",
+   "title": "Kadın basketbol derbisindeki olayların \"cezaları\" açıklandı",
+   "link": "https://www.dirilispostasi.com/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi",
+   "image": "https://dirilispostasicom.teimg.com/crop/1280x720/dirilispostasi-com/uploads/2027/01/thumbs-b-c-a326f202efb37cf82b6ebec939ac1b7b.jpg",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "TRT Haber",
+   "group": "progov",
+   "published": "2027-01-01T18:42:00Z",
+   "title": "Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası",
+   "link": "https://www.trthaber.com/haber/gundem/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-968811.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gs-fb-basketbol-olay-depo-2514407.jpg",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Dünya Gazetesi",
+   "group": "independent",
+   "published": "2027-01-01T18:37:00Z",
+   "title": "Belediyelerde KPSS iddiaları gündem oldu: Bakan Çiftçi inceleme talimatı verdi",
+   "link": "https://www.dunya.com/gundem/belediyelerde-kpss-iddialari-gundem-oldu-bakan-ciftci-inceleme-talimati-verdi-haberi-852879",
+   "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t213944-xdha_cover.jpg",
+   "story": "bakan-ciftci-nin-belediyelerdeki-memur-alimi-sorusturmasi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T18:36:00Z",
+   "title": "Trump, Eisenkot ile görüştü: İran'a karşı yeni bir askeri harekat iddiası gündemde",
+   "link": "https://haberglobal.com/dunya/trump-eisenkot-ile-gorustu-irana-karsi-yeni-bir-askeri-harekat-iddiasi-gundemde-560844",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/trump-eisenkot-ile-gorustu-irana-karsi-yeni-bir-askeri-harekat-iddiasi-gundemde-hee1.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T18:36:00Z",
+   "title": "Trump'ın 2027'deki ilk işi: İsrail'le İran görüşmesi",
+   "link": "https://www.evrensel.net/haber/6016527/trump-in-2027-deki-ilk-isi-israil-le-iran-gorusmesi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/375962.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T18:36:00Z",
+   "title": "TBF, Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası verdi",
+   "link": "https://www.ekonomim.com/spor/tbf-galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-verdi-haberi-941124",
+   "image": "https://img.ekonomim.com/storage/files/images/2027/01/01/tbf-galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-verdi-ilj3_cover.jpg",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T18:33:00Z",
+   "title": "Bakan Çiftçi'den belediyelerdeki KPSS skandalına sert müdahale! Tek tek mercek altına alınacak",
+   "link": "https://www.yeniakit.com.tr/haber/bakan-ciftciden-belediyelerdeki-kpss-skandalina-sert-mudahale-tek-tek-mercek-altina-alinacak-2042090.html",
+   "image": "",
+   "story": "bakan-ciftci-nin-belediyelerdeki-memur-alimi-sorusturmasi"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T18:30:53Z",
+   "title": "İYİ Partili Çömez, 'Sayan Kaya AVM'ye mi gitti?' diye sordu; başsavcılık yalanladı",
+   "link": "https://www.diken.com.tr/iyi-partili-comez-sayan-kaya-avmye-mi-gitti-diye-sordu-bassavcilik-yalanladi/?utm_source=rss&utm_medium=rss&utm_campaign=iyi-partili-comez-sayan-kaya-avmye-mi-gitti-diye-sordu-bassavcilik-yalanladi",
+   "image": "",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T18:30:00Z",
+   "title": "Galatasaray ve Fenerbahçe'ye 5'er maç seyircisiz oynama cezası",
+   "link": "https://haberglobal.com/spor/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-560842",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-8rrz.jpg",
+   "story": "galatasaray-ve-fenerbahce-ye-verilen-seyircisiz-oynama-cezalari"
+  },
+  {
+   "source": "Euronews Türkçe",
+   "group": "independent",
+   "published": "2027-01-01T18:25:27Z",
+   "title": "Tavuk eti yetiştiricileri üretimi durdurdu, bakanlıktan açıklama geldi",
+   "link": "https://tr.euronews.com/2027/01/01/tavuk-eti-yetistiricileri-uretimi-durdurdu-bakanliktan-aciklama-geldi",
+   "image": "",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T18:25:00Z",
+   "title": "Trump 2027'in ilk görüşmesini İsrail Başbakanı Eisenkot ile yaptı: İran'a yeni saldırı masada",
+   "link": "https://www.ekonomim.com/dunya/trump-2027in-ilk-gorusmesini-israil-basbakani-eisenkot-ile-yapti-irana-yeni-saldiri-masada-haberi-941123",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/12/31/abd-baskani-trump-death-bets-yasasini-imzaladi-ynls_cover.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Ekonomim",
+   "group": "independent",
+   "published": "2027-01-01T18:23:00Z",
+   "title": "'Ev hapsindeki Fatma Betül Sayan Kaya AVM'de geziyor' iddiasına Başsavcılıktan açıklama",
+   "link": "https://www.ekonomim.com/gundem/ev-hapsindeki-fatma-betul-sayan-kaya-avmde-geziyor-iddiasina-bassavciliktan-aciklama-haberi-941122",
+   "image": "https://img.ekonomim.com/storage/files/images/2026/09/26/son-dakika-fatma-betul-sayan-kaya-ak-partiden-istifa-etti-c3br_cover.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Bianet",
+   "group": "opposition",
+   "published": "2027-01-01T18:22:00Z",
+   "title": "Trump'tan Küba bahanesiyle sosyalistlere \"antikomünist yasa\"yı uygulama tehdidi",
+   "link": "https://bianet.org/haber/trump-tan-kuba-bahanesiyle-sosyalistlere-antikomunist-yasa-yi-uygulama-tehdidi-326857",
+   "image": "https://static.bianet.org/haber/2027/01/01/trump-tan-kuba-bahanesiyle-sosyallistlere-antikomunist-yasa-yi-uygulama-tehdidi.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "TRT Haber",
+   "group": "progov",
+   "published": "2027-01-01T18:19:00Z",
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/mustafa-ciftciiha-2507441.jpg",
+   "story": "bakan-ciftci-nin-belediyelerdeki-memur-alimi-sorusturmasi"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T18:18:00Z",
+   "title": "2027'ye erişim engeliyle girdi: Şırnak Valisi'nin hesabı kapatıldı",
+   "link": "https://www.gazetepencere.com/gundem/2027ye-erisim-engeliyle-girdi-sirnak-valisinin-hesabi-kapatildi-728665h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/01/2027ye-erisim-engeliyle-girdi-sirnak-valisinin-hesabi-kapatildi-9io4.jpg",
+   "story": "sirnak-valisi-demiryurek-in-sosyal-medya-hesabina-erisim-engeli"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T18:10:00Z",
+   "title": "Axios: Trump, 2027'nin ilk gününde İsrail Başbakanı Eisenkot ile İran konusunu görüştü",
+   "link": "https://www.birgun.net/haber/axios-trump-2027-nin-ilk-gununde-israil-basbakani-eisenkot-ile-iran-konusunu-gorustu-755243",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/axios-trump-2027-nin-ilk-gununde-israil-basbakani-eisenkot-ile-iran-konusunu-gorustu.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Yeniçağ",
+   "group": "opposition",
+   "published": "2027-01-01T18:06:46Z",
+   "title": "Fatma Betül Sayan Kaya'nın ev hapsi tartışması: Başsavcılık yalanladı, Çömez fotoğraf paylaştı",
+   "link": "https://www.yenicaggazetesi.com/fatma-betul-sayan-kayanin-ev-hapsi-tartismasi-bassavcilik-yalanladi-comez-fotograf-paylasti-1100997h.htm",
+   "image": "https://img.yenicaggazetesi.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/fatma-betul-sayan-kayanin-ev-hapsi-tartismasi-bassavcilik-yalanladi-comez-fotograf-paylasti-bzax.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Diriliş Postası",
+   "group": "progov",
+   "published": "2027-01-01T18:06:00Z",
+   "title": "Axios: Trump ve İsrail Başbakanı İran'ı görüştü",
+   "link": "https://www.dirilispostasi.com/axios-trump-ve-israil-basbakani-irani-gorustu",
+   "image": "https://dirilispostasicom.teimg.com/crop/1280x720/dirilispostasi-com/uploads/2027/01/thumbs-b-c-9ea4820f9e38d300f808b330dfb2abd3.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T18:02:00Z",
+   "title": "ABD basını iddia etti: Trump İran'a yeniden saldıracak!",
+   "link": "https://www.gazetepencere.com/dis-haber/abd-basini-iddia-etti-trump-irana-yeniden-saldiracak-728664h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/01/abd-basini-iddia-etti-trump-irana-yeniden-saldiracak-2ofe.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Hürriyet",
+   "group": "progov",
+   "published": "2027-01-01T17:54:00Z",
+   "title": "ABD ve İsrail İran'a yeniden saldırmaya başladı... Türkiye'den savaşı durdurma atağı",
+   "link": "https://www.hurriyet.com.tr/dunya/live-abd-irana-yeniden-saldirabilir-turkiyeden-savasi-durdurma-atagi-43434749",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37e84af06522ad9bd07b25.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T17:50:22Z",
+   "title": "ABD'de bir eyalet daha 'siber acil durum' ilan etti",
+   "link": "https://www.diken.com.tr/abdde-bir-eyalet-daha-siber-acil-durum-ilan-etti/?utm_source=rss&utm_medium=rss&utm_campaign=abdde-bir-eyalet-daha-siber-acil-durum-ilan-etti",
+   "image": "",
+   "story": "abd-de-siber-saldiri-alarmi"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T17:44:07Z",
+   "title": "3 kişi hayatını kaybetmişti: Talha sitesinin çökmesinde yapı denetim sorumlusu tutuklandı",
+   "link": "https://www.sozcu.com.tr/3-kisi-hayatini-kaybetmisti-talha-sitesinin-cokmesinde-yapi-denetim-sorumlusu-tutuklandi-p395530",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/dhajpg-dFXy24HxEk6DsgcURXJgFw.jpg",
+   "story": "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T17:41:00Z",
+   "title": "Başsavcılıktan Fatma Betül Sayan Kaya iddialarına yalanlama",
+   "link": "https://haberglobal.com/gundem/bassavciliktan-fatma-betul-sayan-kaya-iddialarina-yalanlama-560837",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/bassavciliktan-fatma-betul-sayan-kaya-iddialarina-yalanlama-wfrx.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T17:35:00Z",
+   "title": "Fatma Betül Sayan Kaya AVM'ye mi gitti! Başsavcılık cevapladı",
+   "link": "https://www.yeniakit.com.tr/haber/fatma-betul-sayan-kaya-avmye-mi-gitti-bassavcilik-acikladi-2042084.html",
+   "image": "",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "NTV",
+   "group": "independent",
+   "published": "2027-01-01T17:29:25Z",
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "link": "https://www.ntv.com.tr/turkiye/3-kisi-hayatini-kaybetmisti-konyada-coken-binanin-yapi-sorumlusu-tutuklandi-1758312",
+   "image": "https://images.ntv.com.tr/images/AA-20261224-43443327-43443323-KONYADA_KISMEN_COKEN_6_KATLI_BINANIN_YIKIMINA_BASLANDI-416932-667007.png",
+   "story": "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu"
+  },
+  {
+   "source": "Dünya Gazetesi",
+   "group": "independent",
+   "published": "2027-01-01T17:29:00Z",
+   "title": "ABD'de siber saldırı alarmı: 5 eyalette OHAL ilan edildi",
+   "link": "https://www.dunya.com/dunya/abdde-siber-saldiri-alarmi-5-eyalette-ohal-ilan-edildi-haberi-852877",
+   "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t203051-xfcy_cover.jpg",
+   "story": "abd-de-siber-saldiri-alarmi"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T17:28:00Z",
+   "title": "Diaz-Canel'den Küba Devrimi'nin 68'inci yılı mesajı: \"Ya vatan ya ölüm, her zaman kazanacağız!\"",
+   "link": "https://www.birgun.net/haber/diaz-canel-den-kuba-devrimi-nin-68-inci-yili-mesaji-ya-vatan-ya-olum-her-zaman-kazanacagiz-755240",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/diaz-canel-den-kuba-devrimi-nin-68-inci-yili-mesaji-ya-vatan-ya-olum-her-zaman-kazanacagiz.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T17:13:00Z",
+   "title": "ABD'de siber saldırı alarmı! 5 eyalette OHAL ilan edildi!",
+   "link": "https://www.yeniakit.com.tr/haber/abdde-siber-saldiri-alarmi-5-eyalette-ohal-ilan-edildi-2042080.html",
+   "image": "",
+   "story": "abd-de-siber-saldiri-alarmi"
+  },
+  {
+   "source": "Karar",
+   "group": "opposition",
+   "published": "2027-01-01T17:08:00Z",
+   "title": "İYİ Partili Çömez’den Fatma Betül Sayan Kaya hakkında çarpıcı iddia: Ev hapsinde değil mi?",
+   "link": "https://www.karar.com/guncel-haberler/iyi-partili-comezden-fatma-betul-sayan-kaya-hakkinda-carpici-iddia-ev-2094077",
+   "image": "https://cdn.karar.com/news/1957844.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T17:06:00Z",
+   "title": "Ev hapsindeki Fatma Betül Sayan Kaya’nın AVM’ye gittiği iddiasına yalanlama",
+   "link": "https://www.evrensel.net/haber/6016521/ev-hapsindeki-fatma-betul-sayan-kaya-nin-avm-ye-gittigi-iddiasina-yalanlama?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/369357.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T17:02:00Z",
+   "title": "Beyaz et krizi iddiasına Bakanlık'tan sert yalanlama! Rakamlarla tek tek ifşa edildi",
+   "link": "https://www.yeniakit.com.tr/haber/beyaz-et-krizi-iddiasina-bakanliktan-sert-yalanlama-rakamlarla-tek-tek-ifsa-edildi-2042076.html",
+   "image": "",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T17:00:05Z",
+   "title": "Yağız Kaan Erdoğmuş ve Ediz Gürel gençlerde dünyanın bir ve iki numarası",
+   "link": "https://www.diken.com.tr/yagiz-kaan-erdogmus-ve-ediz-gurel-genclerde-dunyanin-bir-ve-iki-numarasi/?utm_source=rss&utm_medium=rss&utm_campaign=yagiz-kaan-erdogmus-ve-ediz-gurel-genclerde-dunyanin-bir-ve-iki-numarasi",
+   "image": "",
+   "story": "genc-satranccilarin-basarilari"
+  },
+  {
+   "source": "Hürriyet",
+   "group": "progov",
+   "published": "2027-01-01T16:53:00Z",
+   "title": "Konya'da çöken binada 3 kişi hayatını kaybetmişti! Yapı denetim sorumlusu tutuklandı",
+   "link": "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu-tutuklandi-43434719",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37d9ec201735047a86ee1a.jpg",
+   "story": "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T16:53:00Z",
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması: Arzda kesinti beklenmiyor",
+   "link": "https://www.evrensel.net/haber/6016520/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-arzda-kesinti-beklenmiyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377145.jpg",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T16:48:00Z",
+   "title": "Muradiye Deprem Kriz Koordinasyonu: Konteyner çalışmaları ağır aksak ilerliyor, barınma sorunu çözülemedi",
+   "link": "https://www.evrensel.net/haber/6016519/muradiye-deprem-kriz-koordinasyonu-konteyner-calismalari-agir-aksak-ilerliyor-barinma-sorunu-cozulemedi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/376094.jpg",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T16:47:00Z",
+   "title": "Genç milli satranççılar dünya sıralamasında 1 ve 2 numaraya yükseldi",
+   "link": "https://haberglobal.com/spor/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi-560832",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi-9nhh.jpg",
+   "story": "genc-satranccilarin-basarilari"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T16:45:47Z",
+   "title": "Satrançta büyük gurur! Sporcularımız dünya sıralamasında 1 ve 2 numaraya yükseldi",
+   "link": "https://www.sozcu.com.tr/satrancta-buyuk-gurur-sporcularimiz-dunya-siralamasinda-1-ve-2-numaraya-yukseldi-p395525",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/aa2026122743468671434686642026dunyahizliveyildirimsatrancsampiyonasindaikincigunbasladijpg-HbHYxY27G0Ge4fMxUSsMWA.jpg",
+   "story": "genc-satranccilarin-basarilari"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T16:42:00Z",
+   "title": "3 kişi yaşamını yitirmişti: Konya'da çöken binaya ilişkin soruşturmada yapı denetim sorumlusu tutuklandı",
+   "link": "https://www.birgun.net/haber/3-kisi-yasamini-yitirmisti-konya-da-coken-binaya-iliskin-sorusturmada-yapi-denetim-sorumlusu-tutuklandi-755232",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/3-kisi-yasamini-yitirmisti-konya-da-coken-binaya-iliskin-sorusturmada-yapi-denetim-sorumlusu-tutuklandi.jpg",
+   "story": "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T16:41:00Z",
+   "title": "3 kişi hayatını kaybetmişti: Talha sitesinin çökmesinde yapı denetim sorumlusu tutuklandı",
+   "link": "https://haberglobal.com/gundem/3-kisi-hayatini-kaybetmisti-talha-sitesinin-cokmesinde-yapi-denetim-sorumlusu-tutuklandi-560833",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/3-kisi-hayatini-kaybetmisti-talha-sitesinin-cokmesinde-yapi-denetim-sorumlusu-tutuklandi-nnds.jpg",
+   "story": "konya-da-coken-binada-3-kisi-hayatini-kaybetmisti-yapi-denetim-sorumlusu"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T16:38:00Z",
+   "title": "İsrail'in yılın ilk gününde Gazze'ye düzenlediği saldırılarda ölü sayısı 20'ye yükseldi",
+   "link": "https://www.birgun.net/haber/israil-in-yilin-ilk-gununde-gazze-ye-duzenledigi-saldirilarda-olu-sayisi-20-ye-yukseldi-755230",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/israil-in-yilin-ilk-gununde-gazze-ye-saldirilarinda-olu-sayisi-20-ye-yukseldi.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T16:33:00Z",
+   "title": "Genç milli satranççılar dünya sıralamasında 1 ve 2. numaraya yükseldi",
+   "link": "https://www.evrensel.net/haber/6016516/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/357062.jpg",
+   "story": "genc-satranccilarin-basarilari"
+  },
+  {
+   "source": "Artı Gerçek",
+   "group": "opposition",
+   "published": "2027-01-01T16:31:57Z",
+   "title": "Muradiye’de eğitime bir hafta ara",
+   "link": "https://artigercek.com/yasam/muradiyede-egitime-bir-hafta-ara-354510h",
+   "image": "https://image.artigercek.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/muradiyede-egitime-bir-hafta-ara-e9ci.jpg",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "Artı Gerçek",
+   "group": "opposition",
+   "published": "2027-01-01T16:26:54Z",
+   "title": "Gazeteci Hüseyin Aykol mezarı başında anıldı",
+   "link": "https://artigercek.com/guncel/gazeteci-huseyin-aykol-mezari-basinda-anildi-354509h",
+   "image": "https://image.artigercek.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/gazeteci-huseyin-aykol-mezari-basinda-anildi-7pj4.jpg",
+   "story": "gazeteci-huseyin-aykol-un-anilmasi"
+  },
+  {
+   "source": "Artı Gerçek",
+   "group": "opposition",
+   "published": "2027-01-01T16:20:44Z",
+   "title": "Köprü ve otoyol zamlarına tepki: 'Fon vurgunu, HGS vurgunu derken halka yükleniyorlar'",
+   "link": "https://artigercek.com/ekonomi/kopru-ve-otoyol-zamlarina-tepki-fon-vurgunu-hgs-vurgunu-derken-halka-yukleniyorlar-354508h",
+   "image": "https://image.artigercek.com/rcman/Cw150h84q95gc/storage/files/images/2027/01/01/kopru-ve-otoyol-zamlarina-tepki-fon-vurgunu-hgs-vurgunu-derken-halka-yukleniyorlar-gran.jpg",
+   "story": "yeni-yil-zamlari-ve-vergi-duzenlemeleri"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T16:15:00Z",
+   "title": "Fransa'da Eric Fırtınası: 2 vilayette kırmızı alarm, 400 bin hanede kesinti",
+   "link": "https://www.birgun.net/haber/fransa-da-eric-firtinasi-2-vilayette-kirmizi-alarm-400-bin-hanede-kesinti-755229",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/fransa-da-eric-firtinasi-2-vilayette-kirmizi-alarm-400-bin-hanede-kesinti.jpg",
+   "story": "fransa-da-eric-firtinasi"
+  },
+  {
+   "source": "Independent Türkçe",
+   "group": "independent",
+   "published": "2027-01-01T16:14:37Z",
+   "title": "Bakırhan, Hüseyin Aykol'u andı: Kürtlerin dostu, direnenlerin yoldaşıydı",
+   "link": "https://www.indyturk.com/node/787187/haber/bak%C4%B1rhan-h%C3%BCseyin-aykolu-and%C4%B1-k%C3%BCrtlerin-dostu-direnenlerin-yolda%C5%9F%C4%B1yd%C4%B1",
+   "image": "https://www.indyturk.com/sites/default/files/article/main_image/2027/01/01/1386716-1294102191.png",
+   "story": "gazeteci-huseyin-aykol-un-anilmasi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T16:11:00Z",
+   "title": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı",
+   "link": "https://www.evrensel.net/haber/6016514/abd-ordusu-iran-a-karsi-abluka-dahil-gorevlerde-20-den-fazla-gemisinin-oldugunu-acikladi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/367007.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T16:06:00Z",
+   "title": "Muradiye’de deprem nedeniyle okullar 1 hafta tatil edildi",
+   "link": "https://www.evrensel.net/haber/6016513/muradiye-de-deprem-nedeniyle-okullar-1-hafta-tatil-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377143.jpg",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "Sabah",
+   "group": "progov",
+   "published": "2027-01-01T16:04:45Z",
+   "title": "Tarım ve Orman Bakanlığı: “Beyaz et arzında bir kesinti veya daralma beklenmiyor”",
+   "link": "https://www.sabah.com.tr/gundem/2027/01/01/tarim-ve-orman-bakanligi-beyaz-et-arzinda-bir-kesinti-veya-daralma-beklenmiyor",
+   "image": "https://iasbh.tmgrup.com.tr/16e655/1200/675/0/0/960/540?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/tarim-ve-orman-bakanligi-beyaz-et-arzinda-bir-kesinti-veya-daralma-beklenmiyor-1798819421924.jpg",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T15:58:00Z",
+   "title": "Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi",
+   "link": "https://haberglobal.com/gundem/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-560830",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-tmbs.jpg",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "Sözcü",
+   "group": "opposition",
+   "published": "2027-01-01T15:57:03Z",
+   "title": "Başakşehir'in golcüsü Bundesliga yolunda! Bonservis bedeli belli oldu",
+   "link": "https://www.sozcu.com.tr/basaksehir-in-golcusu-bundesliga-yolunda-bonservis-bedeli-belli-oldu-p395521",
+   "image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2027/1/ekran-resmi-20270101-185623png-w4ZxjGtUKkapU9gxbFtDcA.png",
+   "story": "basaksehirli-davie-selke-nin-transferi"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T15:54:00Z",
+   "title": "Bu nasıl ev hapsi? 'Fatma Betül Sayan Kaya AVM gezerken mi görüldü'",
+   "link": "https://www.gazetepencere.com/gundem/bu-nasil-ev-hapsi-fatma-betul-sayan-kaya-avm-gezerken-mi-goruldu-728655h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2026/12/14/istisna-denilerek-tahliye-dilmisti-fatma-betul-sayan-kayanin-guldugunu-cok-gordum-agladigini-gormedim-unop.jpg",
+   "story": "fatma-betul-sayan-kaya-nin-ev-hapsi-tartismasi"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T15:52:00Z",
+   "title": "Gazeteci Hüseyin Aykol, ölümünün birinci yılında unutulmadı: “Direnen, mücadele eden ve onurlu bir barış arayanların yoldaşıydı”",
+   "link": "https://www.evrensel.net/haber/6016511/gazeteci-huseyin-aykol-olumunun-birinci-yilinda-unutulmadi-direnen-mucadele-eden-ve-onurlu-bir-baris-arayanlarin-yoldasiydi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377141.jpg",
+   "story": "gazeteci-huseyin-aykol-un-anilmasi"
+  },
+  {
+   "source": "Independent Türkçe",
+   "group": "independent",
+   "published": "2027-01-01T15:49:27Z",
+   "title": "Tarım ve Orman Bakanlığı: Beyaz et arzında kesinti beklenmiyor",
+   "link": "https://www.indyturk.com/node/787186/haber/tar%C4%B1m-ve-orman-bakanl%C4%B1%C4%9F%C4%B1-beyaz-et-arz%C4%B1nda-kesinti-beklenmiyor",
+   "image": "https://www.indyturk.com/sites/default/files/article/main_image/2027/01/01/1386715-1823973017.png",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Bloomberg HT",
+   "group": "progov",
+   "published": "2027-01-01T15:47:19Z",
+   "title": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
+   "link": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
+   "image": "https://geoim.bloomberght.com/l/2027/01/01/ver1798818535/3799427/jpg/1280x720",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Dünya Gazetesi",
+   "group": "independent",
+   "published": "2027-01-01T15:46:00Z",
+   "title": "Tavuk etine zam mı geliyor? Bakanlıktan beklenen açıklama geldi",
+   "link": "https://www.dunya.com/ekonomi/tavuk-etine-zam-mi-geliyor-bakanliktan-beklenen-aciklama-geldi-haberi-852873",
+   "image": "https://image.dunya.com/rcman/Cw1280h720q95gc/storage/files/images/2027/01/01/yeni-proje-2027-01-01t184925-lbf6_cover.jpg",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T15:43:00Z",
+   "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et' açıklaması: Gerekli tedbirler alınmaktadır",
+   "link": "https://haberglobal.com/gundem/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-gerekli-tedbirler-alinmaktadir-560829",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-gerekli-tedbirler-alinmaktadir-zrzb.jpg",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Bianet",
+   "group": "opposition",
+   "published": "2027-01-01T15:42:00Z",
+   "title": "Muradiye'de eğitime bir hafta ara verildi",
+   "link": "https://bianet.org/haber/muradiye-de-egitime-bir-hafta-ara-verildi-326854",
+   "image": "https://static.bianet.org/haber/2027/01/01/muradiye-de-egitime-bir-hafta-ara-verildi.jpeg",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "TRT Haber",
+   "group": "progov",
+   "published": "2027-01-01T15:41:00Z",
+   "title": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+   "link": "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/emine-erdogan-rize-2514380.jpg",
+   "story": "emine-erdogan-in-rize-kultur-ve-sanat-merkezi-ziyareti"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T15:40:00Z",
+   "title": "Üretici \"Bıçak kemiğe dayandı\" dedi, Bakanlık çözüm yerine rakam sıraladı",
+   "link": "https://www.birgun.net/haber/uretici-bicak-kemige-dayandi-dedi-bakanlik-cozum-yerine-rakam-siraladi-755227",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/uretici-bicak-kemige-dayandi-dedi-bakanlik-cozum-yerine-rakam-siraladi.jpg",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T15:38:04Z",
+   "title": "Muradiye'de okullar bir hafta daha tatil",
+   "link": "https://www.diken.com.tr/muradiyede-okullar-bir-hafta-daha-tatil/?utm_source=rss&utm_medium=rss&utm_campaign=muradiyede-okullar-bir-hafta-daha-tatil",
+   "image": "",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T15:36:00Z",
+   "title": "Eisenkot'tan İran'a saldırı ihtimaline ilişkin mesaj: \"Kararlarımızı sağduyuyla ve düşünerek alacağız\"",
+   "link": "https://www.birgun.net/haber/eisenkot-tan-iran-a-saldiri-ihtimaline-iliskin-mesaj-kararlarimizi-sagduyuyla-ve-dusunerek-alacagiz-755226",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/eisenkot-tan-iran-a-saldiri-ihtimaline-iliskin-mesaj-kararlarimizi-sagduyuyla-ve-dusunerek-alacagiz.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
+  },
+  {
+   "source": "Gazete Pencere",
+   "group": "independent",
+   "published": "2027-01-01T15:34:40Z",
+   "title": "Bakanlıktan tavuk açıklaması",
+   "link": "https://www.gazetepencere.com/ekonomi/bakanliktan-tavuk-aciklamasi-728654h",
+   "image": "https://i.gazetepencere.com/2/150/84/storage/files/images/2027/01/01/bakanliktan-tavuk-aciklamasi-7gce.jpg",
+   "story": "tarim-ve-orman-bakanligi-nin-beyaz-et-aciklamasi"
+  },
+  {
+   "source": "Bianet",
+   "group": "opposition",
+   "published": "2027-01-01T15:34:00Z",
+   "title": "Gazeteci Hüseyin Aykol mezarı başında anıldı",
+   "link": "https://bianet.org/haber/gazeteci-huseyin-aykol-mezari-basinda-anildi-326853",
+   "image": "https://static.bianet.org/haber/2027/01/01/gazeteci-huseyin-aykol-mezari-basinda-anildi.jpeg",
+   "story": "gazeteci-huseyin-aykol-un-anilmasi"
+  },
+  {
+   "source": "Sabah",
+   "group": "progov",
+   "published": "2027-01-01T15:29:43Z",
+   "title": "Emine Erdoğan Rize Kültür ve Sanat Merkezi’ni ziyaret etti!",
+   "link": "https://www.sabah.com.tr/gundem/2027/01/01/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti",
+   "image": "https://iasbh.tmgrup.com.tr/9fc4bc/1200/675/0/24/678/406?u=https://isbh.tmgrup.com.tr/sbh/2027/01/01/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-1798817326847.jpg",
+   "story": "emine-erdogan-in-rize-kultur-ve-sanat-merkezi-ziyareti"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T15:29:00Z",
+   "title": "İsrail'in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda 20 kişi hayatını kaybetti",
+   "link": "https://www.evrensel.net/haber/6016509/israil-in-yeni-yilin-ilk-gununde-gazze-ye-duzenledigi-saldirilarda-20-kisi-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377139.jpg",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
+  {
+   "source": "Yeni Akit",
+   "group": "progov",
+   "published": "2027-01-01T15:28:00Z",
+   "title": "Peş peşe depremler olmuştu! Okullar bir hafta tatil edildi",
+   "link": "https://www.yeniakit.com.tr/haber/pes-pese-depremler-olmustu-okullar-bir-hafta-tatil-edildi-2042064.html",
+   "image": "",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "Evrensel",
+   "group": "opposition",
+   "published": "2027-01-01T15:10:00Z",
+   "title": "Liseliler ABD'nin saldırısını konuşuyor: \"Emperyalizm sadece Küba’nın değil bizim de sorunumuz\"",
+   "link": "https://www.evrensel.net/haber/6016517/liseliler-abd-nin-saldirisini-konusuyor-emperyalizm-sadece-kuba-nin-degil-bizim-de-sorunumuz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/377127.jpg",
+   "story": "abd-ve-kuba-gerilimi"
+  },
+  {
+   "source": "NTV",
+   "group": "independent",
+   "published": "2027-01-01T15:06:54Z",
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "link": "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303",
+   "image": "https://images.ntv.com.tr/images/AW864402_02-717372-306178.jpg",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T15:02:00Z",
+   "title": "Bir ilçede okullar 1 hafta tatil edildi",
+   "link": "https://www.birgun.net/haber/bir-ilcede-okullar-1-hafta-tatil-edildi-755224",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/bir-ilcede-okullar-1-hafta-tatil-edildi.jpg",
+   "story": "muradiye-de-deprem-konutlari-calismalari-ve-egitime-ara"
+  },
+  {
+   "source": "Haber Global",
+   "group": "independent",
+   "published": "2027-01-01T15:01:00Z",
+   "title": "Richarlison'un Trabzonspor'daki forma numarası belli oldu",
+   "link": "https://haberglobal.com/spor/richarlisonun-trabzonspordaki-forma-numarasi-belli-oldu-560826",
+   "image": "https://i.haberglobal.com/storage/files/images/2027/01/01/richarlisonun-trabzonspordaki-forma-numarasi-belli-oldu-bqbd.jpg",
+   "story": "richarlison-un-trabzonspor-a-transferi"
+  },
+  {
+   "source": "Diken",
+   "group": "opposition",
+   "published": "2027-01-01T14:58:26Z",
+   "title": "Netanyahu veya Eisenkot fark etmiyor: İsrail yılın ilk günü Gazze'de 18 kişiyi öldürdü",
+   "link": "https://www.diken.com.tr/netanyahu-veya-eisenkot-fark-etmiyor-israil-yilin-ilk-gunu-gazzede-18-kisiyi-oldurdu/?utm_source=rss&utm_medium=rss&utm_campaign=netanyahu-veya-eisenkot-fark-etmiyor-israil-yilin-ilk-gunu-gazzede-18-kisiyi-oldurdu",
+   "image": "",
+   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
+  },
   {
    "source": "BBC Türkçe",
    "group": "independent",
@@ -6463,6 +8703,15 @@
    "link": "https://www.cumhuriyet.com.tr/turkiye/cekmekoy-de-suc-orgutune-yonelik-operasyon-3-gozalti-2569880",
    "image": "https://media.cumhuriyet.com.tr/Archive/270512a3-9658-4262-819f-adae7b030781.jpg",
    "story": "suc-orgutu-operasyonlari"
+  },
+  {
+   "source": "BirGün",
+   "group": "opposition",
+   "published": "2027-01-01T14:28:00Z",
+   "title": "ABD, 2026 yılında İran'ın yaklaşık 475 milyon dolarlık kripto para varlığına el koydu",
+   "link": "https://www.birgun.net/haber/abd-2026-yilinda-iran-in-yaklasik-475-milyon-dolarlik-kripto-para-varligina-el-koydu-755221",
+   "image": "https://static.birgun.net/resim/haber/2027/01/01/abd-2026-yilinda-iran-in-yaklasik-475-milyon-dolarlik-kripto-para-varligina-el-koydu.jpg",
+   "story": "abd-ve-israil-in-iran-a-saldirilari"
   },
   {
    "source": "Cumhuriyet",
@@ -6589,6 +8838,15 @@
    "link": "https://www.yeniakit.com.tr/haber/adalet-bakanligindan-dev-alim-mujdesi-1000-hakim-ve-savci-yardimcisi-alinacak-2042054.html",
    "image": "",
    "story": "adalet-bakanligi-personel-alimi"
+  },
+  {
+   "source": "Hürriyet",
+   "group": "progov",
+   "published": "2027-01-01T14:13:37Z",
+   "title": "Çin'den Küba'ya elektrik desteği",
+   "link": "https://www.hurriyet.com.tr/dunya/cinden-kubaya-elektrik-destegi-43434627",
+   "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b37b48df06522ad9bd07ad1.jpg",
+   "story": "abd-ve-kuba-gerilimi"
   },
   {
    "source": "Evrensel",
@@ -112249,146 +114507,9 @@
    "link": "https://www.ahaber.com.tr/gundem/2026/12/03/ekrem-imamoglunu-diploma-skandalinda-cinar-livane-ozerin-ifadesi-ortaya-cikti",
    "image": "https://iaahbr.tmgrup.com.tr/f42a2f/1200/1200/283/0/1084/800?u=https://iahbr.tmgrup.com.tr/2026/12/03/1796271118006.jpg",
    "story": "ekrem-imamoglu-nun-ikinci-diplomasi-ve-sorusturma-sureci"
-  },
-  {
-   "source": "TRT Haber",
-   "group": "progov",
-   "published": "2026-12-02T23:02:00Z",
-   "title": "Cafer Mahiroğlu'na yönelik soruşturmada 1 şüpheli gözaltına alındı",
-   "link": "https://www.trthaber.com/haber/gundem/cafer-mahirogluna-yonelik-sorusturmada-1-supheli-gozaltina-alindi-965261.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/halk-tv-cafer-mahiroglu-2506725.jpg",
-   "story": "halk-tv-ye-yonelik-fon-sorusturmasi-ve-gozaltilar"
-  },
-  {
-   "source": "TRT Haber",
-   "group": "progov",
-   "published": "2026-12-02T22:02:00Z",
-   "title": "Engelsiz Türkiye için yol haritası belirlendi",
-   "link": "https://www.trthaber.com/haber/gundem/engelsiz-turkiye-icin-yol-haritasi-belirlendi-965259.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/engelliler-destek-2508393.jpg",
-   "story": "engelliler-gunu-etkinlikleri-ve-hak-duzenlemeleri"
-  },
-  {
-   "source": "TRT Haber",
-   "group": "progov",
-   "published": "2026-12-02T21:15:00Z",
-   "title": "Bakan Tekin: Belçikadan alınan diploma hukuken geçersiz",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-tekin-belcikadan-alinan-diploma-hukuken-gecersiz-965258.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2146000/milli-egitim-bakani-yusuf-tekin-aa-2146513.jpg",
-   "story": "ekrem-imamoglu-nun-ikinci-diplomasi-ve-sorusturma-sureci"
-  },
-  {
-   "source": "Bianet",
-   "group": "opposition",
-   "published": "2026-12-02T19:40:00Z",
-   "title": "Trump: \"Türkiye S-400'lerden vazgeçmeyi kabul etti, F-35'leri vereceğiz\"",
-   "link": "https://bianet.org/haber/trump-turkiye-s-400-lerden-vazgecmeyi-kabul-etti-f-35-leri-verecegiz-326003",
-   "image": "https://static.bianet.org/haber/2026/12/02/trump-turkiye-s-400-lerden-vazgecmeyi-kabul-etti-f-35-leri-verecegiz.jpg",
-   "story": "bakan-guler-den-abd-ye-kritik-ziyaret-gundem-f-35-ve-savunma-sanayii"
-  },
-  {
-   "source": "Euronews Türkçe",
-   "group": "independent",
-   "published": "2026-12-02T19:20:14Z",
-   "title": "Özgür Özel: 'ODTÜ, VUB ile daha dün yeni sözleşme imzalamış'",
-   "link": "https://tr.euronews.com/2026/12/02/ozgur-ozel-odtu-vub-ile-daha-dun-yeni-sozlesme-imzalamis",
-   "image": "",
-   "story": "ekrem-imamoglu-nun-ikinci-diplomasi-ve-sorusturma-sureci"
-  },
-  {
-   "source": "Artı Gerçek",
-   "group": "opposition",
-   "published": "2026-12-02T19:19:24Z",
-   "title": "ODTÜ'den sonra Boğaziçi; İmamoğlu'nun mezun olduğu üniversite ile iş birlikleri askıya alındı",
-   "link": "https://artigercek.com/politika/odtuden-sonra-bogazici-imamoglunun-mezun-oldugu-universite-ile-is-birlikleri-askiya-alindi-353402h",
-   "image": "https://image.artigercek.com/rcman/Cw150h84q95gc/storage/files/images/2026/11/30/belcikadaki-universite-dogruladi-ekrem-imamoglu-diploma-aldi-spjz.jpg",
-   "story": "ekrem-imamoglu-nun-ikinci-diplomasi-ve-sorusturma-sureci"
-  },
-  {
-   "source": "TRT Haber",
-   "group": "progov",
-   "published": "2026-12-02T18:19:00Z",
-   "title": "Bakan Işıkhan'dan asgari ücret açıklaması",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-965245.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/vedat-isikhan-aa-2508344.jpg",
-   "story": "emek-ve-calisma-hayati-ile-yoksulluk-verileri"
-  },
-  {
-   "source": "Bianet",
-   "group": "opposition",
-   "published": "2026-12-02T17:54:00Z",
-   "title": "Michael Caine: “Gazze'nin çocuklarını doyurun”",
-   "link": "https://bianet.org/haber/michael-caine-gazze-nin-cocuklarini-doyurun-326002",
-   "image": "https://static.bianet.org/haber/2026/12/02/michael-caine-gazze-nin-cocuklarini-doyurun.jpg",
-   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
-  },
-  {
-   "source": "TRT Haber",
-   "group": "progov",
-   "published": "2026-12-02T16:50:00Z",
-   "title": "Türkiye, Suriye ve Ürdün'den ulaştırma iş birliği hamlesi",
-   "link": "https://www.trthaber.com/haber/gundem/turkiye-suriye-ve-urdunden-ulastirma-is-birligi-hamlesi-965241.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/ulastirma-bakanlari-aa-2508342.jpg",
-   "story": "turkiye-suriye-ve-urdun-den-ulastirma-is-birligi"
-  },
-  {
-   "source": "TRT Haber",
-   "group": "progov",
-   "published": "2026-12-02T16:21:00Z",
-   "title": "Bakan Fidan: Türkiye istikrarın korunması katkılarını sürdürecek",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-turkiye-istikrarin-korunmasi-katkilarini-surdurecek-965240.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2490000/hakan-fidan-trt-haber-2491015.jpg",
-   "story": "bakanliklar-arasi-diplomatik-ve-bolgesel-gorusmeler"
-  },
-  {
-   "source": "Euronews Türkçe",
-   "group": "independent",
-   "published": "2026-12-02T16:20:37Z",
-   "title": "Gazze'de sağanak yağış, yerinden edilmiş Filistinli ailelerin çadırlarını bastı",
-   "link": "https://tr.euronews.com/video/2026/12/02/gazzede-saganak-yagis-yerinden-edilmis-filistinli-ailelerin-cadirlarini-basti",
-   "image": "",
-   "story": "israil-in-gazze-ye-saldirilari-ve-insani-kriz"
-  },
-  {
-   "source": "TRT Haber",
-   "group": "progov",
-   "published": "2026-12-02T16:11:00Z",
-   "title": "Boğaziçi Üniversitesi, Vrije Universiteit Brussel ile ilişkilerini askıya aldı",
-   "link": "https://www.trthaber.com/haber/gundem/bogazici-universitesi-vrije-universiteit-brussel-ile-iliskilerini-askiya-aldi-965239.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/bogazici-universitesi-aa-2508341.jpg",
-   "story": "egitim-kurumlarinda-sorusturmalar-ve-idari-kararlar"
-  },
-  {
-   "source": "Euronews Türkçe",
-   "group": "independent",
-   "published": "2026-12-02T15:44:44Z",
-   "title": "Boğaziçi Üniversitesi, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya aldı",
-   "link": "https://tr.euronews.com/2026/12/02/bogazici-universitesi-imamoglunun-diploma-aldigi-vub-ile-is-birliklerini-askiya-aldi",
-   "image": "",
-   "story": "ekrem-imamoglu-nun-ikinci-diplomasi-ve-sorusturma-sureci"
-  },
-  {
-   "source": "CNN Türk",
-   "group": "progov",
-   "published": "2026-12-02T15:09:46Z",
-   "title": "YARIN ANKARA’DA OKULLAR TATİL Mİ? 3 Aralık Ankara Valiliği Okul Tatili Açıklaması! Ankara İçin Valilikten Kar Tatili Açıklaması Geldi Mi? Ankara Hava Durumu",
-   "link": "https://www.cnnturk.com/turkiye/yarin-ankarada-okullar-tatil-mi-3-aralik-ankara-valiligi-okul-tatili-aciklamasi-ankara-icin-valilikten-kar-tatili-aciklamasi-geldi-3500680",
-   "image": "",
-   "story": "meteorolojik-uyarilar-ve-hava-durumu"
-  },
-  {
-   "source": "CNN Türk",
-   "group": "progov",
-   "published": "2026-12-02T15:09:34Z",
-   "title": "SON DAKİKA... Trump'ın F-35 sözlerine Erdoğan'dan ilk açıklama",
-   "link": "https://www.cnnturk.com/turkiye/son-dakika-trumpin-f-35-sozlerine-erdogandan-ilk-aciklama-3500677",
-   "image": "",
-   "story": "bakan-guler-den-abd-ye-kritik-ziyaret-gundem-f-35-ve-savunma-sanayii"
   }
  ],
  "skipped": {
-  "https://www.cnnturk.com/spor/futbol/besiktastan-arjantinli-stoper-hamlesi-santiago-ramos-mingo-3500682": "2026-12-02T15:06:27Z",
-  "https://www.cnnturk.com/video/turkiye/susuz-yaz-kanal-dnin-dizisi-uc-kategoride-birinci-oldu-3500660": "2026-12-02T14:59:42Z",
   "https://www.sabah.com.tr/gundem/2026/12/04/emine-erdogandan-dunya-su-kayiplari-gunu-mesaji-her-damlasina-sahip-cikilmali": "2026-12-04T09:10:06Z",
   "https://www.sabah.com.tr/yazarlar/betul_usta/2026/12/04/bir-kelime-bin-islem-diplomaside-kelimeler-savasi": "2026-12-04T07:09:03Z",
   "https://www.sabah.com.tr/gundem/2026/12/04/iki-universiteden-ortak-mesaj-bilim-siyaset-ustudur": "2026-12-04T06:43:06Z",
@@ -112468,8 +114589,6 @@
   "https://www.trthaber.com/haber/gundem/turkiyenin-yeni-kizilelmasi-senede-100-kizilelma-uretmek-965310.html": "2026-12-03T09:00:00Z",
   "https://www.trthaber.com/haber/gundem/bakan-goktas-turkiye-demokrasi-tarihinde-caginin-otesinde-bir-adim-atti-965308.html": "2026-12-03T08:48:00Z",
   "https://www.trthaber.com/haber/gundem/5-ilde-uyusturucu-operasyonu-164-supheli-yakalandi-965306.html": "2026-12-03T08:15:00Z",
-  "https://www.trthaber.com/haber/gundem/iletisim-baskanliginda-yapay-zeka-caginda-iletisimin-donusumu-paneli-duzenlendi-965263.html": "2026-12-03T00:16:00Z",
-  "https://www.trthaber.com/haber/gundem/iletisim-baskanligi-gerceklik-krizi-yapay-zeka-caginda-dezenformasyon-paneli-duzenledi-965260.html": "2026-12-02T22:10:00Z",
   "https://www.aa.com.tr/tr/kultur/130-yillik-la-boheme-operasi-modern-yorumuyla-sahneye-tasiniyor/4147555": "2026-12-04T08:39:24Z",
   "https://www.aa.com.tr/tr/ekonomi/turkiye-alci-ureticileri-derneginden-deprem-guvenligi-ve-surdurulebilir-uretim-vurgusu/4147262": "2026-12-03T20:29:05Z",
   "https://www.aa.com.tr/tr/gundem/tbmm-komisyonunun-okul-saldirilarina-iliskin-raporu-bu-ay-tamamlanacak/4147719": "2026-12-04T10:15:03Z",
@@ -112607,7 +114726,6 @@
   "https://www.bbc.com/turkce/articles/c6qx5ygr88j2o?at_medium=RSS&at_campaign=rss": "2026-12-04T00:42:19Z",
   "https://www.bbc.com/turkce/articles/cmn908rprpj9o?at_medium=RSS&at_campaign=rss": "2026-12-04T00:51:40Z",
   "https://www.bbc.com/turkce/articles/cmqlq45p4l1do?at_medium=RSS&at_campaign=rss": "2026-12-03T11:08:07Z",
-  "https://www.bbc.com/turkce/articles/cx5y1qlvqzdeo?at_medium=RSS&at_campaign=rss": "2026-12-03T00:41:55Z",
   "https://www.dw.com/tr/seks-işçiliği-kural-ihlal-eden-müşteriye-ceza/a-80138912?maca=tur-rss-tur-all-1495-xml-mrss": "2026-12-04T09:15:00Z",
   "https://www.dw.com/tr/fon-krizi-türkiye-ekonomisinde-durgunluk-yaratır-mı/a-80138168?maca=tur-rss-tur-all-1495-xml-mrss": "2026-12-04T08:22:00Z",
   "https://www.dw.com/tr/yapay-zeka-türkiye-de-hangi-meslekleri-ortadan-kaldırabilir/a-80134868?maca=tur-rss-tur-all-1495-xml-mrss": "2026-12-04T05:39:00Z",
@@ -112638,11 +114756,6 @@
   "https://tr.euronews.com/video/2026/12/03/baja-californiada-siddetli-sel-yuzlerce-kisi-tahliye-edildi": "2026-12-03T07:05:34Z",
   "https://tr.euronews.com/video/2026/12/03/ukraynaya-yonelik-rus-saldirilari-en-az-24-olu-90dan-fazla-yarali": "2026-12-03T06:49:33Z",
   "https://tr.euronews.com/2026/12/03/abd-kongresi-epstein-dosyalari-tasarisini-trumpin-onayina-gonderdi": "2026-12-03T04:55:45Z",
-  "https://tr.euronews.com/2026/12/02/trumptan-suriyeye-askeri-yardimin-onunu-acan-karar": "2026-12-02T20:42:25Z",
-  "https://tr.euronews.com/2026/12/02/afrikanin-kiyi-kentleri-cokuyor-7-milyon-kisi-risk-altinda": "2026-12-02T20:17:58Z",
-  "https://tr.euronews.com/2026/12/02/ford-700-bin-araci-geri-cagiriyor-iki-kisi-zehirlenerek-olmus-olabilir": "2026-12-02T19:49:42Z",
-  "https://tr.euronews.com/2026/12/02/pasifikte-pes-pese-depremler-uyuyan-dev-gercekten-uyandi-mi": "2026-12-02T18:40:16Z",
-  "https://tr.euronews.com/video/2026/12/02/balkanlarda-sibirya-sogugu-sicakliklar-eksi-20-dereceye-kadar-dustu": "2026-12-02T17:00:38Z",
   "https://www.indyturk.com/node/786063/d%C3%BCnya/i%CC%87randa-vurulan-ilkokulun-enkaz%C4%B1-yas-ve-%C3%B6fkenin-sembol%C3%BCne-d%C3%B6n%C3%BC%C5%9Ft%C3%BC": "2026-12-04T10:38:44Z",
   "https://www.indyturk.com/node/786060/haber/%C5%9Fifa-ve-anlam-aray%C4%B1%C5%9F%C4%B1-nas%C4%B1l-istismara-d%C3%B6n%C3%BC%C5%9F%C3%BCyor-uzmanlar-ankarada-bulu%C5%9Fuyor": "2026-12-04T10:07:37Z",
   "https://www.indyturk.com/node/786059/bi%CC%87li%CC%87m/bilim-insanlar%C4%B1-abddeki-k%C3%B6pekbal%C4%B1%C4%9F%C4%B1-sald%C4%B1r%C4%B1lar%C4%B1n%C4%B1n-art%C4%B1%C5%9F%C4%B1na-kar%C5%9F%C4%B1-uyard%C4%B1": "2026-12-04T10:07:07Z",
@@ -113021,10 +115134,6 @@
   "https://artigercek.com/politika/esp-es-genel-baskani-murat-cepni-hakkinda-tahliye-karari-353408h": "2026-12-03T11:11:03Z",
   "https://artigercek.com/guncel/yolda-bulup-almadigi-telefon-nedeniyle-tutuklandi-isten-atildi-353407h": "2026-12-03T11:06:41Z",
   "https://artigercek.com/gozden-kacmasin/tarhanaya-lezzet-katiyor-100-gram-ekleyin-353404h": "2026-12-03T10:38:32Z",
-  "https://artigercek.com/yazarlar/tacim-simsek/erbil-bagdat-geriliminde-petrolun-rolu-353403": "2026-12-02T21:00:00Z",
-  "https://artigercek.com/politika/erdogan-ile-ozel-arasinda-okutma-polemigi-353401h": "2026-12-02T19:05:27Z",
-  "https://artigercek.com/politika/dem-erdogan-gorusmesinde-hasta-tutuklular-icin-aralik-ayi-beklentisi-353400h": "2026-12-02T18:56:00Z",
-  "https://artigercek.com/gozden-kacmasin/karnabaharin-gaz-yapmasini-azaltan-pisirme-yontemi-bir-tutam-eklemek-yeterli-353399h": "2026-12-02T18:31:58Z",
   "https://bianet.org/haber/madenlerde-en-az-1335-is-cinayeti-uretime-tesvik-var-is-guvenligi-sarti-yok-326048": "2026-12-04T08:28:00Z",
   "https://bianet.org/haber/iklim-krizinde-kent-bostanlarinin-onemi-artti-326043": "2026-12-04T08:10:00Z",
   "https://bianet.org/haber/suudi-arabistanda-dort-suriyeli-subay-hayatini-kaybetti-326042": "2026-12-04T07:45:00Z",
@@ -113049,9 +115158,6 @@
   "https://bianet.org/haber/odtu-ogrencilerinden-vub-kararina-tepki-bilim-saray-in-sopasi-olamaz-326008": "2026-12-03T06:23:00Z",
   "https://bianet.org/haber/ahmet-saymadi-tahliye-edildi-326007": "2026-12-03T06:02:00Z",
   "https://bianet.org/haber/engelli-kadin-dernegi-siddete-karsi-koruma-mekanizmalari-engelli-kadinlari-disliyor-326005": "2026-12-03T05:20:00Z",
-  "https://bianet.org/haber/gayrettepe-is-cinayeti-davasinda-mutalaa-5-sanik-icin-olasi-kastla-oldurme-326004": "2026-12-02T21:25:00Z",
-  "https://bianet.org/haber/israil-eisenkot-hukumeti-kurmaya-yakin-netanyahu-araplara-karsi-sokaga-sesleniyor-326001": "2026-12-02T17:24:00Z",
-  "https://bianet.org/haber/irak-ta-kriz-nasil-basladi-326000": "2026-12-02T15:57:00Z",
   "https://serbestiyet.com/gunun-yazilari/pesinen-soyleyeyim-talimatla-haber-yapiyor-kurbanlik-donemi-baslamistir-254926/": "2026-12-04T05:37:52Z",
   "https://serbestiyet.com/gunun-yazilari/uc-dinde-peygamberlik-254946/": "2026-12-04T08:14:43Z",
   "https://serbestiyet.com/haberler/terada-250-milyon-tlsi-kalan-ak-partili-is-insani-spk-ve-bddkya-dava-acacak-serefsizler-dandik-sirketlerinin-tahvillerini-koyarak-calmis-254950/": "2026-12-04T08:41:35Z",
@@ -145684,6 +147790,365 @@
   "https://serbestiyet.com/featured/tartismanin-dili-ne-olmali-256820/": "2027-01-01T13:34:56Z",
   "https://serbestiyet.com/featured/soylediklerinin-otesinde-bir-siyasetci-yavuz-agiralioglu-256797/": "2027-01-01T08:52:02Z",
   "https://serbestiyet.com/one-cikanlar/nihal-bengisu-karaca-cem-tuncer-ve-yildiray-ogur-ile-en-2026-256809/": "2027-01-01T09:18:08Z",
-  "https://serbestiyet.com/featured/yildiray-ogur-ve-yunus-emre-erdolen-konustu-2026yi-nasil-bilirdik-256800/": "2027-01-01T09:06:31Z"
+  "https://serbestiyet.com/featured/yildiray-ogur-ve-yunus-emre-erdolen-konustu-2026yi-nasil-bilirdik-256800/": "2027-01-01T09:06:31Z",
+  "https://www.sabah.com.tr/gundem/2027/01/01/yeni-yilin-ilk-gununde-sehitlere-vefa-vali-ustaoglu-ile-cemil-tugay-kadifekale-hava-sehitligini-ziyaret-etti": "2027-01-01T16:30:43Z",
+  "https://www.sabah.com.tr/gundem/2027/01/01/bakan-ciftci-ankarada-vatandaslarla-bir-araya-geldi": "2027-01-01T15:50:48Z",
+  "https://www.ahaber.com.tr/dunya/2027/01/01/tahranda-kritik-guvenlik-zirvesi-turkiye-dahil-6-ulke-bir-araya-geliyor": "2027-01-01T17:50:34Z",
+  "https://www.hurriyet.com.tr/sporarena/psgden-kenan-yildiza-servet-maasi-ve-imza-parasi-belli-oldu-43434765": "2027-01-01T18:19:00Z",
+  "https://www.hurriyet.com.tr/dunya/abde-ilk-yunanistandan-sosyal-medya-karari-43434626": "2027-01-01T14:08:43Z",
+  "https://www.hurriyet.com.tr/dunya/soguk-havaya-aldirmadilar-2027yi-denizde-kutladilar-43434655": "2027-01-01T15:04:24Z",
+  "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogana-memleketi-rizede-yogun-ilgi-43434685": "2027-01-01T15:32:24Z",
+  "https://www.hurriyet.com.tr/sporarena/fernando-musleradan-fenerbahce-derbisi-itirafi-ayak-bilegime-attilar-43434709": "2027-01-01T16:41:00Z",
+  "https://www.milliyet.com.tr/dunya/guney-kibrista-israil-alarmi-rum-basinindan-carpici-analiz-sessiz-isgal-7837849": "2027-01-01T20:14:21Z",
+  "https://www.milliyet.com.tr/dunya/avrupada-yilbasi-kutlamalarinda-4-kisi-oldu-yuzlerce-kisi-yaralandi-7837839": "2027-01-01T19:38:39Z",
+  "https://www.milliyet.com.tr/dunya/trump-2027nin-ilk-gununde-eisenkot-ile-gorustu-yeni-askeri-harekat-mi-geliyor-7837812": "2027-01-01T18:54:59Z",
+  "https://www.milliyet.com.tr/gundem/anadolu-otoyolunda-tahil-yuklu-iki-tir-carpisti-2-kisi-agir-yaralandi-7837867": "2027-01-01T21:01:40Z",
+  "https://www.milliyet.com.tr/gundem/polisten-kacarken-2-araca-carpti-ehliyetsiz-surucu-ve-arac-sahibine-421-bin-lira-ceza-7837833": "2027-01-01T19:06:16Z",
+  "https://www.cnnturk.com/turkiye/2027-resmi-tatiller-takvimi-bu-yil-ramazan-ve-kurban-bayrami-hangi-tarihlerde-bu-sene-kac-gun-resmi-tatil-var-3519981": "2027-01-01T22:46:35Z",
+  "https://www.cnnturk.com/video/turkiye/imamoglunun-diplomasi-icin-belcikaya-19-soru-3519974": "2027-01-01T22:45:25Z",
+  "https://www.cnnturk.com/yerel-haberler/hatay/arsuz/hatayda-restoranda-cikan-yangin-sonduruldu-3519982": "2027-01-01T22:45:41Z",
+  "https://www.cnnturk.com/turkiye/mirac-kandili-ne-zaman-yilin-ilk-mirac-kandili-hangi-tarihte-2027-kandil-tarihleri-3519976": "2027-01-01T22:30:04Z",
+  "https://www.cnnturk.com/yerel-haberler/erzurum/oltu/efkan-ala-simdi-ulkenin-ince-iscilige-ihtiyaci-var-3519977": "2027-01-01T22:30:41Z",
+  "https://www.cnnturk.com/video/dunya/dogu-akdenizde-yeni-denklem-trump-imzaladi-turkiye-detayi-dikkat-cekti-3519943": "2027-01-01T22:10:57Z",
+  "https://www.cnnturk.com/yerel-haberler/izmir/karsiyaka/izmirde-dur-ihtarina-uymayip-2-otomobile-carpan-surucu-ve-arac-sahibine-421-bin-lira-ceza-3519975": "2027-01-01T22:06:41Z",
+  "https://www.cnnturk.com/yerel-haberler/kirklareli/luleburgaz/luleburgazda-yilbasi-denetimleri-8-gozalti-3519973": "2027-01-01T21:48:41Z",
+  "https://www.cnnturk.com/yerel-haberler/izmir/buca/izmirde-1-kilo-150-gram-esrar-ele-gecirildi-2-gozalti-3519944": "2027-01-01T21:42:41Z",
+  "https://www.cnnturk.com/video/turkiye/is-yerlerinde-yeni-donem-otomatik-sok-cihazi-zorunlu-olacak-3519939": "2027-01-01T21:37:49Z",
+  "https://www.cnnturk.com/egitim/somestr-tatil-tarihi-okullarda-15-tatil-ne-zaman-2026-2027-yariyil-tatili-baslangici-ve-bitis-tarihi-belli-oldu-3519940": "2027-01-01T21:22:47Z",
+  "https://www.cnnturk.com/video/turkiye/arastirmacilara-gumruk-kolayligi-30-avro-ve-30-kilo-detayi-3519928": "2027-01-01T20:35:22Z",
+  "https://www.cnnturk.com/video/turkiye/siyasette-2027-kongre-yili-mhp-dem-parti-ve-chpde-kritik-degisim-hazirligi-3519926": "2027-01-01T20:19:42Z",
+  "https://www.cnnturk.com/video/turkiye/motosiklet-sahipleri-dikkat-1-ocakta-yeni-donem-basladi-3519930": "2027-01-01T20:19:55Z",
+  "https://www.cnnturk.com/yerel-haberler/ankara/msb-bayraktar-tb-3-aksazda-test-ve-deneme-faaliyetleri-icra-etti-3519936": "2027-01-01T20:08:40Z",
+  "https://www.cnnturk.com/yerel-haberler/ankara/msb-turk-hava-kuvvetlerine-ait-ucak-romanyada-kontrol-ucuslari-gerceklestirdi-3519937": "2027-01-01T20:06:41Z",
+  "https://www.cnnturk.com/yerel-haberler/mersin/toroslar/mersinde-sase-numaralari-kazinmis-24-motosiklet-ele-gecirildi-3-kisi-tutuklandi-3519934": "2027-01-01T20:00:41Z",
+  "https://www.cnnturk.com/turkiye/istanbul-elektrik-kesintisi-2-ocak-hangi-ilce-ve-mahallelerde-elektrik-olmayacak-istanbulda-elektrikler-ne-zaman-gelecek-3519927": "2027-01-01T19:59:14Z",
+  "https://www.cnnturk.com/yerel-haberler/antalya/alanya/elektrikli-bisikletiyle-2-metreden-dusup-oldu-3519925": "2027-01-01T19:42:41Z",
+  "https://www.cnnturk.com/turkiye/il-il-hava-durumu-tahminleri-saganak-uyarisi-geldi-yarin-havalar-nasil-olacak-3519924": "2027-01-01T19:34:13Z",
+  "https://www.cnnturk.com/video/dunya/rusya-ukrayna-hattinda-ateskes-krizi-binlerce-ihlal-iddiasi-3519920": "2027-01-01T19:29:47Z",
+  "https://www.trthaber.com/haber/gundem/filenin-sultanlari-dunyanin-en-iyi-9-takimi-968806.html": "2027-01-01T17:19:00Z",
+  "https://www.trthaber.com/haber/gundem/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti-968802.html": "2027-01-01T15:27:00Z",
+  "https://www.yenisafak.com/gundem/galatada-soz-gazze-ozgur-olana-dek-4887803": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/yasin-aktay/akademik-kaliteyi-kim-nasil-olcecek-4887804": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/tbmmnin-gundemi-ekonomi-oncelik-emekli-zammi-hal-yasasi-ve-spk-4887805": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/ikinci-ucus-icin-sevinc-cigliklari-4887806": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/erdogan-baba-ocaginda-4887807": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/79-gulle-dogum-gunu-kutlamasi-4887808": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/mit-100-yasinda-sahada-operasyon-masada-diplomasi-4887810": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/taha-kilinc/yarim-asirlik-cagri-4887811": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/dunya/trump-castro-ailesi-ulkeyi-terk-edecek-4887812": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/dunya/kays-said-rejimi-durumunu-aciklamiyor-gannusi-hastaneye-kaldirildi-4887814": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/omer-lekesiz/fetih-gunlerinin-saf-nesesi-4887817": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/hayat/yeni-yilin-ilk-bebekleri-4887819": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/nedret-ersanel/parantezin-kollari-kucaklamaz-hapseder-4887822": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/dunya/etiyopya-askerleri-catismalara-katildi-iddiasi-saldirilardan-kacan-sudanlilar-anlatti-4887824": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/dunya/gazzede-yeni-yil-katliamla-basladi-israil-bir-aileyi-daha-yok-etti-4887826": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/geriye-hikayeleri-kaldi-vefat-edenlerden-15i-son-yolculuklarina-ugurlandi-4887827": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/12-cocugunun-annesini-bicaklayarak-oldurdu-4887828": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/ali-saydam/manasiz-muhalefet-memlekete-yuk-olur-4887829": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/tarladan-eve-meslek-belgesi-4887830": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/memur-ve-emeklinin-maas-zammi-icin-gozler-4-ocakta-4887831": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/avro-ile-5-yilda-1-trilyonluk-ticaret-4887832": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/levent-yilmaz/2027de-finansmana-erisim-meselesi-4887833": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/ogrenci-butcesine-dijital-destek-4887834": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/1650-takim-antalyada-kamp-yapacak-4887835": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/ozgur-bayram-soylu/herkes-sussa-biz-susmayiz-4887836": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/yarisi-bizdenle-izmirde-donusum-hizlanacak-4887837": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/gumuste-son-45-yilin-en-sert-dususu-4887838": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/ekonomi/2026-enerjide-diplomasi-yili-oldu-4887839": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/hayat/sinema-adina-teessuf-ederiz-4887841": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/ismail-kilicarslan/berbat-bir-yildi-2026-4887842": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/chpde-koltuk-yeni-partide-kadro-savasi-4887843": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/mekkeden-kuduse-ayni-istikamette-4887844": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/aym-eski-sucu-memuriyete-engel-saymadi-4887845": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/yazarlar/serdar-tuncer/lami-cimi-yok-4887846": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/galeri/gundem/galatada-soz-gazze-ozgur-olana-dek-4887847": "2027-01-02T01:00:00Z",
+  "https://www.yenisafak.com/gundem/nigde-haberleri-amas-yolundaki-kazada-hafif-ticari-arac-ile-otomobil-carpisti-4887825": "2027-01-01T21:55:31Z",
+  "https://www.yenisafak.com/gundem/istanbulda-gecekondu-alevlere-teslim-oldu-icerideki-kisi-kurtarildi-4887823": "2027-01-01T21:51:45Z",
+  "https://www.yenisafak.com/galeri/gundem/hatayda-restoranda-yangin-panigi-patlamalar-panige-neden-oldu-4887821": "2027-01-01T21:49:21Z",
+  "https://www.yenisafak.com/galeri/gundem/aksarayda-alkollu-ve-ehliyetsiz-surucuye-319-bin-tl-ceza-uzerinden-uyusturucu-hap-cikti-4887818": "2027-01-01T21:41:05Z",
+  "https://www.yenisafak.com/video/gundem/12-yasindaki-nursima-hafiz-oldu-firin-ustasi-babasina-is-yerinde-duygulandiran-surpriz-4887815": "2027-01-01T21:34:50Z",
+  "https://www.yenisafak.com/dunya/new-yorkta-kamyonetteki-patlama-ortaligi-savas-alanina-cevirdi-sekiz-yarali-4887813": "2027-01-01T21:28:25Z",
+  "https://www.yenisafak.com/galeri/gundem/kendini-mehdi-ilan-etti-ardindan-yasanan-olay-dehsete-dusurdu-4887809": "2027-01-01T21:09:43Z",
+  "https://www.yenisafak.com/gundem/adiyamanda-otomobilin-carptigi-yaya-oldu-4887802": "2027-01-01T20:40:23Z",
+  "https://www.yenisafak.com/gundem/iki-aracin-carpistigi-kazada-minibus-direge-savruldu-yedi-yarali-4887801": "2027-01-01T20:38:18Z",
+  "https://www.yenisafak.com/dunya/guney-kibristan-israil-isgali-itirafi-sessizce-ele-geciriyorlar-4887800": "2027-01-01T20:31:52Z",
+  "https://www.yenisafak.com/galeri/gundem/kurt-surusu-ahiri-basti-30-koyun-telef-oldu-25-koyun-yaralandi-4887799": "2027-01-01T20:27:00Z",
+  "https://www.yenisafak.com/gundem/apartman-dairesinde-yangin-dort-kisi-dumandan-etkilendi-4887798": "2027-01-01T20:24:18Z",
+  "https://www.star.com.tr/guncel/tel-avivin-sinsi-kusatmasi-desifre-oldu-rum-kesiminde-sessiz-isgal-endisesi-haber-2063782/": "2027-01-01T22:46:00Z",
+  "https://www.star.com.tr/spor/fenerbahce-super-kupa-hazirliklarina-devam-etti-haber-2063781/": "2027-01-01T22:38:00Z",
+  "https://www.star.com.tr/dunya/yilbasi-ateskesi-bitti-savas-yeniden-gundemde-rusya-ve-ukrayna-birbirini-sucladi-haber-2063778/": "2027-01-01T22:27:00Z",
+  "https://www.star.com.tr/spor/dusan-vlahovic-besiktastan-ayrilacak-mi-manchester-united-iddialari-haber-2063775/": "2027-01-01T21:45:00Z",
+  "https://www.star.com.tr/spor/al-nassrdan-al-hilal-karsisinda-kritik-3-puan-haber-2063773/": "2027-01-01T20:45:00Z",
+  "https://www.yeniakit.com.tr/haber/corluda-yurekler-agza-geldi-ayni-aileden-4-kisi-hastaneye-kaldirildi-2042104.html": "2027-01-01T21:36:00Z",
+  "https://www.yeniakit.com.tr/haber/cizrelilerden-baskan-erdogana-odul-2042103.html": "2027-01-01T21:25:00Z",
+  "https://www.yeniakit.com.tr/haber/chpde-kurultay-kazani-kayniyor-muharrem-inceden-kemal-kilicdaroglu-ve-birlesme-cikisi-2042099.html": "2027-01-01T20:56:00Z",
+  "https://www.yeniakit.com.tr/haber/desticiden-micotakise-konstantinopolis-ayari-2042093.html": "2027-01-01T18:59:00Z",
+  "https://www.yeniakit.com.tr/haber/turkiyenin-dort-bir-yanindan-vatandaslar-mekkenin-fethi-ve-kudus-gecesini-kutlandi-2042085.html": "2027-01-01T18:01:00Z",
+  "https://www.yeniakit.com.tr/haber/suriyenin-guneyinde-skandal-provokasyon-israil-masasi-durziler-meydanda-bayrak-cekti-2042083.html": "2027-01-01T17:30:00Z",
+  "https://www.yeniakit.com.tr/haber/motosiklet-kazasi-1-olu-1-agir-yarali-2042081.html": "2027-01-01T17:23:00Z",
+  "https://www.yeniakit.com.tr/haber/korseli-zehir-kuryesinin-oyunu-havalimaninda-bozuldu-2042075.html": "2027-01-01T16:57:00Z",
+  "https://www.yeniakit.com.tr/haber/iste-turkiyenin-kahramani-telefondan-yaptigi-yonlendirmeyle-1-aylik-bebegin-hayatini-kurtardi-2042072.html": "2027-01-01T16:45:00Z",
+  "https://www.yeniakit.com.tr/haber/yunanistan-basbakani-kiryakos-micotakisten-istanbulda-skandal-ifadeler-fener-rum-patrikhanesinde-haddini-asti-2042070.html": "2027-01-01T16:35:00Z",
+  "https://www.yeniakit.com.tr/haber/avcilarda-arkadasini-bicaklayip-kacti-2042069.html": "2027-01-01T16:08:00Z",
+  "https://www.yeniakit.com.tr/haber/sivasta-yurekleri-daglayan-belgesel-100-yil-sonra-esir-dusen-dedelerin-mektuplari-gun-yuzune-cikti-2042066.html": "2027-01-01T15:41:00Z",
+  "https://www.yeniakit.com.tr/haber/tuzlada-silah-deposuna-baskin-103-tabanca-ele-gecirildi-2042065.html": "2027-01-01T15:34:00Z",
+  "https://www.yeniakit.com.tr/haber/fondaslarin-bir-yalani-daha-coktu-ekrem-15-temmuz-gecesi-brukseldeymis-2042063.html": "2027-01-01T15:21:19Z",
+  "https://www.yeniakit.com.tr/haber/bebek-sahilinde-suya-atlayan-yat-kaptani-hastaneye-kaldirildi-2042062.html": "2027-01-01T15:04:00Z",
+  "https://www.dirilispostasi.com/suriyede-hava-savunmasi-devrede": "2027-01-01T22:27:00Z",
+  "https://www.dirilispostasi.com/rusya-ukrayna-arasinda-yilbasi-ateskesi-sona-erdi": "2027-01-01T21:24:00Z",
+  "https://www.dirilispostasi.com/new-yorkta-kamyon-patlamasi-8-yarali": "2027-01-01T21:08:00Z",
+  "https://www.dirilispostasi.com/turkiye-ve-misirdan-bolgesel-istikrar-mesaji": "2027-01-01T19:45:00Z",
+  "https://www.dirilispostasi.com/suriye-yilbasi-saldirisi-planinin-engellendigini-duyurdu": "2027-01-01T19:43:00Z",
+  "https://www.dirilispostasi.com/avrupada-yilbasi-kutlamalarinda-4-kisi-oldu-yuzlerce-kisi-yaralandi": "2027-01-01T19:10:00Z",
+  "https://www.dirilispostasi.com/tayvan-lideri-laiden-trumpa-cin-tepkisi": "2027-01-01T18:51:00Z",
+  "https://www.dirilispostasi.com/etiyopya-basbakanindan-misira-arap-birligi-suclamasi": "2027-01-01T18:04:00Z",
+  "https://www.dirilispostasi.com/new-yorkta-park-halindeki-kamyon-patladi-7-yarali": "2027-01-01T18:03:00Z",
+  "https://www.dirilispostasi.com/pakistan-ve-hindistan-nukleer-tesislerin-listesini-karsilikli-paylasti": "2027-01-01T17:56:00Z",
+  "https://www.dirilispostasi.com/bati-seriada-israillilerin-saldirisinda-2-filistinli-cocuk-yaralandi": "2027-01-01T17:54:00Z",
+  "https://www.dirilispostasi.com/kirgizistan-bm-guvenlik-konseyinde-ilk-donemine-basladi": "2027-01-01T17:52:00Z",
+  "https://www.dirilispostasi.com/litvanya-ab-konseyi-baskanligini-devraldi": "2027-01-01T17:50:00Z",
+  "https://www.haberturk.com/gundem/cekmekoy-de-taksi-soforune-silah-ceken-supheli-tutuklandi-3939467": "2027-01-01T21:08:11Z",
+  "https://www.bloomberght.com/resmi-gazete-de-bugun-02012027-3799429": "2027-01-01T21:01:25Z",
+  "https://www.bloomberght.com/trump-ve-eisenkot-iran-i-gorustu-3799428": "2027-01-01T18:16:31Z",
+  "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426": "2027-01-01T15:30:17Z",
+  "https://www.ntv.com.tr/turkiye/fon-sorusturmasinda-yeni-tahliyeler-1758334": "2027-01-01T22:04:42Z",
+  "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-02-ocak-2027-1758333": "2027-01-02T02:30:01Z",
+  "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1758316": "2027-01-01T17:44:12Z",
+  "https://www.ntv.com.tr/turkiye/video-nefes-borusuna-kusmuk-kacan-bebek-112-gorevlisinin-yonlendirmesiyle-kurtarildi-1758310": "2027-01-01T16:12:44Z",
+  "https://www.ntv.com.tr/turkiye/kaan-1i-goren-ogrencilerin-sevinc-cigligi-1758308": "2027-01-01T15:56:32Z",
+  "https://www.ntv.com.tr/turkiye/erkek-arkadasini-bogarak-oldurdu-1758304": "2027-01-01T14:58:36Z",
+  "https://www.bbc.com/turkce/articles/cv0lln0prnplo?at_medium=RSS&at_campaign=rss": "2027-01-01T19:11:31Z",
+  "https://www.dw.com/tr/bm-barış-gücü-lübnan-dan-çekilme-sürecine-başladı/a-80331945?maca=tur-rss-tur-all-1495-xml-mrss": "2027-01-01T15:03:00Z",
+  "https://tr.euronews.com/video/2027/01/01/scheveningende-kuzey-denizine-yaklasik-on-bin-kisi-yilbasi-dalisi-yapti": "2027-01-01T15:02:59Z",
+  "https://www.indyturk.com/node/787191/haber/k%C4%B1sa-haberler": "2027-01-01T21:19:39Z",
+  "https://www.indyturk.com/node/787189/haber/77-barodan-cmk-%C3%BCcret-tarifesine-tepki-avukatl%C4%B1k-asgari-%C3%BCcret-tarifesi-ile": "2027-01-01T20:08:29Z",
+  "https://www.indyturk.com/node/787188/siyaset/desticiden-mi%C3%A7otakisin-konstantinopolis-ifadesine-tepki-d%C4%B1%C5%9Fi%C5%9Fleri-diplomatik": "2027-01-01T19:29:19Z",
+  "https://www.indyturk.com/node/787184/spor/hull-citynin-hocas%C4%B1ndan-%C5%9Fa%C5%9F%C4%B1rtan-itiraf-nerede-oldu%C4%9Funu-bilmiyorum": "2027-01-01T14:12:51Z",
+  "https://www.gazetepencere.com/ekonomi/aylik-mevduat-mi-yillik-sabit-faiz-mi-120-bin-tllik-fark-ortaya-cikti-728676h": "2027-01-01T22:19:03Z",
+  "https://www.gazetepencere.com/gundem/muharrem-inceden-kilicdaroglu-kusturulmemeli-cikisi-chp-ve-yeni-parti-birlesmek-zorunda-728674h": "2027-01-01T21:18:00Z",
+  "https://www.gazetepencere.com/ekonomi/emekliye-800-milyar-lira-nasil-dagitilacak-ozgur-erdursun-formulu-cikardi-728671h": "2027-01-01T20:07:00Z",
+  "https://www.gazetepencere.com/spor/fenerbahcede-surpriz-gelisme-yardimci-antrenorle-yollar-ayrildi-728670h": "2027-01-01T19:50:50Z",
+  "https://www.gazetepencere.com/spor/victor-osimhenin-galatasarayla-bagi-kopuyor-mu-son-kararini-verdi-728669h": "2027-01-01T19:33:56Z",
+  "https://www.gazetepencere.com/spor/fenerbahcenin-2027-28-cubuklu-formasi-sizdi-80ler-ve-90lara-donus-728667h": "2027-01-01T18:51:59Z",
+  "https://www.gazetepencere.com/gundem/yeni-partili-emirden-kopru-ve-otoyol-zammina-tepki-asgari-ucretin-yuzde-18i-gitti-728666h": "2027-01-01T18:27:25Z",
+  "https://www.gazetepencere.com/spor/chelseade-kadro-sizintisi-krizi-futbolculara-fpl-yasagi-728663h": "2027-01-01T17:57:22Z",
+  "https://www.gazetepencere.com/spor/brezilyali-genc-futbolcu-hayatini-kaybetti-728662h": "2027-01-01T17:33:44Z",
+  "https://www.gazetepencere.com/spor/ara-transfer-doneminde-bonservisiz-transfer-edilebilecek-en-degerli-10-futbolcu-728661h": "2027-01-01T17:23:00Z",
+  "https://www.gazetepencere.com/magazin/ebru-sahin-yeni-yili-6-derecede-suya-girerek-karsiladi-728660h": "2027-01-01T17:10:37Z",
+  "https://www.gazetepencere.com/gundem/osman-zolanin-eski-danismaninin-tahliyesine-yeni-partiden-tepki-728659h": "2027-01-01T16:54:25Z",
+  "https://www.gazetepencere.com/ekonomi/bankalarin-kredi-kartlarinda-kullanacagi-faiz-dilimleri-yururluge-girdi-728658h": "2027-01-01T16:40:27Z",
+  "https://www.gazetepencere.com/gundem/deva-partili-sahinden-iktidara-hic-mi-utanmiyorsunuz-728657h": "2027-01-01T16:31:32Z",
+  "https://www.gazetepencere.com/bilim-teknoloji/samsung-applea-zam-yapti-iphone-ve-macbook-fiyatlarina-artis-kapida-728656h": "2027-01-01T16:17:07Z",
+  "https://www.gazetepencere.com/magazin/hadise-ve-gokhan-alkan-flortu-yilbasi-gecesine-damga-vurdu-yanagindan-optu-728653h": "2027-01-01T15:11:11Z",
+  "https://medyascope.tv/2027/01/01/gulistan-sonuk-medyascopea-acikladi-goreve-iade-edilecek-mi-video/": "2027-01-01T17:23:50Z",
+  "https://medyascope.tv/2026/12/29/2026da-turkiyede-gazetecilik-gozalti-tutuklama-ev-hapsi-kayyim-ve-erisim-engelleri/": "2026-12-29T08:24:37Z",
+  "https://medyascope.tv/2027/01/01/tarik-celenk-yazdi-kufre-gulup-hicve-kizmak/": "2027-01-01T15:28:58Z",
+  "https://medyascope.tv/2027/01/01/serbay-senkal-anlatti-vatandasi-futbol-uzerinden-kavga-ettiriyorlar/": "2027-01-01T15:00:00Z",
+  "https://www.dunya.com/sektorler/turizm/yil-basinda-uc-gunluk-tatil-paketlerine-talep-patlamasi-peri-bacalarindan-kayak-pistlerine-rezervasyon-yarisi-haberi-852884": "2027-01-01T21:00:00Z",
+  "https://www.dunya.com/sektorler/otomotiv/turkiye-yollarinda-150-binden-fazla-togg-var-haberi-852885": "2027-01-01T21:00:00Z",
+  "https://www.dunya.com/gundem/ninelerinin-maasi-kesilince-ortaya-cikti-haberleri-olmadan-tasinmislar-haberi-852876": "2027-01-01T16:24:00Z",
+  "https://www.dunya.com/ekonomi/kendi-isini-kurmak-isteyenlere-6-fikir-35-dolarla-basladi-bir-ayda-119-bin-dolar-ciro-yapti-haberi-852871": "2027-01-01T15:00:00Z",
+  "https://www.ekonomim.com/foto-galeri/ekonomi/emekli-maas-zamminda-dikkat-ceken-hesaplama-kimi-30-bin-kimi-34-bin-tl-alabilir-galeri-941148": "2027-01-02T02:30:00Z",
+  "https://www.ekonomim.com/dunya/iran-karsi-saldiriya-gecti-bu-kez-israilde-sirenler-caliyor-haberi-941147": "2027-01-01T23:31:00Z",
+  "https://www.ekonomim.com/foto-galeri/aktuel/a101de-butce-dostu-hafta-gidadan-deterjana-kacirilmayacak-firsatlar-a101-2-8-ocak-s1-galeri-941141": "2027-01-01T21:28:00Z",
+  "https://www.ekonomim.com/foto-galeri/aktuel/televizyon-alacaklar-dikkat-bim-iki-farkli-ekran-secenegiyle-geliyor-bim-10-16-ocak-galeri-941140": "2027-01-01T21:20:00Z",
+  "https://www.ekonomim.com/foto-galeri/aktuel/bim-aktuel-katalogunda-yeni-haftanin-urunleri-belli-oldu-bim-8-14-ocak-s1-galeri-941139": "2027-01-01T21:08:00Z",
+  "https://www.ekonomim.com/foto-galeri/yasam/tarihte-bugun-2-ocak-galeri-941125": "2027-01-01T21:00:00Z",
+  "https://www.ekonomim.com/ekonomi/buyuk-bilanco-ucuz-etiket-zorlu-sinav-haberi-941132": "2027-01-01T21:00:00Z",
+  "https://www.ekonomim.com/sektorler/emlak/konut-sektorunde-kredide-indirim-fiyatta-artis-bekleniyor-haberi-941135": "2027-01-01T21:00:00Z",
+  "https://www.ekonomim.com/spor/brezilyali-genc-futbolcu-arthur-sales-hayatini-kaybetti-haberi-941133": "2027-01-01T20:18:00Z",
+  "https://www.ekonomim.com/dunya/ingiltereden-iran-karari-diplomatik-personel-gecici-olarak-cekildi-haberi-941126": "2027-01-01T18:40:00Z",
+  "https://www.ekonomim.com/sehirler/gebze-muteahhitlerinden-ortak-uretim-modeli-haberi-941121": "2027-01-01T18:20:00Z",
+  "https://www.ekonomim.com/sehirler/asriad-kocaeli-yeni-yilda-etki-alanini-genisletecek-haberi-941120": "2027-01-01T18:17:00Z",
+  "https://haberglobal.com/gundem/hatayda-restoranda-yangin-panigi-art-arda-patlamalar-yasandi-560861": "2027-01-01T21:37:00Z",
+  "https://haberglobal.com/gundem/adiyamanda-otomobilin-carptigi-yasli-adam-yasamini-yitirdi-560859": "2027-01-01T21:09:00Z",
+  "https://haberglobal.com/dunya/new-yorkta-kamyonette-patlama-cok-sayida-yarali-var-560858": "2027-01-01T21:02:00Z",
+  "https://haberglobal.com/resmi-ilanlar/umraniye-belediye-baskanligi-560713": "2027-01-01T21:00:00Z",
+  "https://haberglobal.com/spor/wilfried-singoya-dogum-gunu-pastasini-sara-ikram-etti-560856": "2027-01-01T20:56:00Z",
+  "https://haberglobal.com/spor/super-kupada-basin-toplantilari-ortak-duzenlenecek-560854": "2027-01-01T20:40:00Z",
+  "https://haberglobal.com/spor/fenerbahcede-kazys-maksvytis-ile-yollar-ayrildi-560852": "2027-01-01T19:53:00Z",
+  "https://haberglobal.com/gundem/bursada-evinde-fenalasan-gencten-aci-haber-560851": "2027-01-01T19:44:00Z",
+  "https://haberglobal.com/dunya/endonezyada-otomobil-ile-kamyon-carpisti-cok-sayida-olu-ve-yarali-var-560843": "2027-01-01T18:26:00Z",
+  "https://haberglobal.com/spor/filenin-sultanlari-yilin-takimlari-siralamasinda-9-oldu-560841": "2027-01-01T18:05:00Z",
+  "https://haberglobal.com/dunya/ingiltere-irandaki-personelini-gecici-olarak-geri-cektigini-acikladi-560840": "2027-01-01T17:56:00Z",
+  "https://haberglobal.com/dunya/taylandda-havai-fisek-faciasi-olu-ve-yarali-var-560839": "2027-01-01T17:52:00Z",
+  "https://haberglobal.com/spor/altay-tuna-uzumcunun-yerini-mesut-toros-ile-doldurdu-560836": "2027-01-01T17:37:00Z",
+  "https://haberglobal.com/gundem/arnavutkoyde-feci-kaza-otomobil-duvara-carpti-olu-ve-yaralilar-var-560838": "2027-01-01T17:37:00Z",
+  "https://haberglobal.com/spor/24-yasindaki-arthur-sales-hayatini-kaybetti-560835": "2027-01-01T17:15:00Z",
+  "https://haberglobal.com/gundem/antalyada-elektrikli-bisikletiyle-2-metreden-dusen-kisi-hayatini-kaybetti-560834": "2027-01-01T17:08:00Z",
+  "https://haberglobal.com/spor/kojo-oppong-emre-belozoglu-harika-bir-karaktere-sahip-560831": "2027-01-01T16:04:00Z",
+  "https://haberglobal.com/gundem/adanada-dehset-birlikte-yasadigi-adami-bogarak-oldurdu-560828": "2027-01-01T15:22:00Z",
+  "https://haberglobal.com/spor/barcelonanin-yeni-hocasi-paolo-galbiati-oldu-560827": "2027-01-01T15:09:00Z",
+  "https://www.sozcu.com.tr/super-kupa-maclari-oncesi-tff-den-kritik-karar-p395560": "2027-01-01T22:07:21Z",
+  "https://www.sozcu.com.tr/besiktas-buyuk-asama-katetmisti-fenerbahce-gece-yarisi-devreye-girdi-p395558": "2027-01-01T21:50:46Z",
+  "https://www.sozcu.com.tr/rusya-ukrayna-arasindaki-ateskes-sona-erdi-p395556": "2027-01-01T21:30:52Z",
+  "https://www.sozcu.com.tr/soforun-duyarliligi-hayat-kurtardi-p395550": "2027-01-01T20:31:38Z",
+  "https://www.sozcu.com.tr/futbol-dunyasi-sokta-brezilyali-futbolcu-24-yasinda-hayatini-kaybetti-p395540": "2027-01-01T18:50:31Z",
+  "https://www.sozcu.com.tr/herkes-sahalara-donmesini-bekliyordu-icardi-den-buyuk-surpriz-evleniyor-p395537": "2027-01-01T18:21:19Z",
+  "https://www.sozcu.com.tr/fenerbahce-den-kiralik-gitti-baska-birine-donustu-performansiyla-ingiltere-yi-salladi-p395532": "2027-01-01T17:54:08Z",
+  "https://www.sozcu.com.tr/evine-birkac-metre-kala-canindan-oldu-p395528": "2027-01-01T17:22:45Z",
+  "https://www.sozcu.com.tr/besiktas-ta-beklenmedik-gelisme-milli-futbolcu-ayrilik-talebini-yonetime-bildirdi-p395527": "2027-01-01T17:00:40Z",
+  "https://www.sozcu.com.tr/fernando-muslera-dan-yillar-sonra-olay-kadikoy-itirafi-ayak-bilegime-geldi-p395524": "2027-01-01T16:27:59Z",
+  "https://www.sozcu.com.tr/arda-guler-i-isyan-ettiren-olay-collere-getirdiler-internet-yok-p395523": "2027-01-01T16:16:46Z",
+  "https://www.sozcu.com.tr/pandemi-donemini-hatirlatan-tablo-uzman-isim-o-tarihe-dikkat-cekti-p395519": "2027-01-01T15:47:39Z",
+  "https://www.sozcu.com.tr/yapay-zeka-kontrolden-cikti-maas-ve-e-devlet-sistemleri-hedefte-mi-p395517": "2027-01-01T15:37:04Z",
+  "https://www.sozcu.com.tr/galatasaray-dan-ayrilacak-olan-futbolcunun-sozlesmesine-fenerbahce-ve-besiktas-yasagi-koyuldu-p395516": "2027-01-01T15:00:20Z",
+  "https://www.sozcu.com.tr/besiktas-yeni-yil-bombasini-patlatiyor-italiano-eski-gol-makinesini-getiriyor-p395379": "2027-01-01T07:19:44Z",
+  "https://www.cumhuriyet.com.tr/turkiye/yurttaslarin-yasal-duzenleme-bekledigi-konular-meclis-gundemine-giremedi-akp-ye-gecen-vekillerin-teklifleri-muhalefette-kaldi-2569896": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/secim-donemini-de-kapsayacak-olan-toplu-sozlesmeler-bu-yil-imzalanacak-emekcinin-cetin-yili-2569897": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/tkh-genel-baskani-aysel-tekerek-sosyalist-gucbirligi-calismalarini-anlatti-sol-partiler-2027-ye-nasil-hazirlaniyor-2569900": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/19-iscinin-yasamini-yitirdigi-sirketin-ihracat-verileri-aciklanmadi-o-da-sirmis-2569901": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/meclis-in-yeni-yil-gundemi-emekli-zammi-fon-duzenlemesi-hal-kanunu-ve-nafaka-2569902": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/fon-krizinde-butun-yollar-arican-a-cikiyor-kim-koruyor-neden-sorusturulmuyor-2569903": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/ankara-yil-boyu-direnislere-sahne-oldu-madenciler-ve-ogretmenler-haklarini-grevle-aldi-2569904": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/turkiye-nin-degerli-topraklari-yine-ranta-acildi-yalnizca-4-ced-olumsuz-karari-verildi-2569905": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/altay-tankinda-bir-soz-daha-tutulmadi-2007-den-2026-ya-projenin-kilit-anlari-2569906": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/oner-yagci/bagimsizlik-sevdasi-2569907": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/cizerler/ciddiyet-2-ocak-2027-2569930": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/guc-denge-ve-sosyal-uyumsuzluk-cihat-karaali-2569932": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/oktay-eksi/karisik-kafayla-2569933": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/mustafa-balbay/2027-nasil-gecer-2569934": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen/direnisin-simgesi-kuba-2569936": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/miyase-ilknur/demirtas-i-tasfiye-plani-2569937": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/murat-agirel/homeros-tan-yasadisi-bahise-2569938": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/mehmet-ali-guller/abd-ye-uc-geri-adimin-anlami-2569939": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/isik-kansu/erenkoy-istasyonundaki-degisim-2569942": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/eren-aysan/kuba-icin-jose-marti-nin-yarim-kalan-mektubu-2569944": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/jale-ozgenturk/yoksullugun-ekonomisi-2569945": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/cizerler/kim-kime-dum-duma-2-ocak-2027-2569946": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/cizerler/cizgilik-2-ocak-2027-2569948": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/basin-2026-yi-baski-altinda-gecirdi-basin-emekcileri-hapsedildi-ekranlar-karartildi-2569952": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/ibrahim-akkaya-98-yasinda-yeniden-hukuk-fakultesi-ogrencisi-oldu-70-yillik-hikayem-2569953": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/hastaya-yardimci-olan-hemsire-hakkinda-tutanak-iddiasi-yardima-savunma-2569955": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/yazarlar/yalin-gunduz/yeni-yildan-on-dilegim-2569957": "2027-01-02T01:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/kayseri-de-bag-evindeki-konteynerde-yangin-1-olu-2569969": "2027-01-01T21:54:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/sultangazi-de-minibus-karsi-seride-gecti-feci-kazada-7-kisi-yaralandi-2569966": "2027-01-01T21:10:00Z",
+  "https://www.cumhuriyet.com.tr/astroloji/sansli-kapilar-ocak-ayinda-aciliyor-hayatinda-beklenmedik-gelismeler-yasayacak-5-burc-2569965": "2027-01-01T21:05:00Z",
+  "https://www.cumhuriyet.com.tr/astroloji/2027-ye-askla-baslayacaklar-ocak-ayinda-ruh-esini-bulabilecek-5-burc-2569964": "2027-01-01T20:42:00Z",
+  "https://www.cumhuriyet.com.tr/spor/super-kupa-yari-finalleri-oncesi-ortak-basin-toplantisi-yapilacak-2569962": "2027-01-01T20:35:00Z",
+  "https://www.cumhuriyet.com.tr/gurme/film-gecelerinin-yeni-favorisi-ev-yapimi-pirinc-yufkasi-cipsi-tarifi-2569961": "2027-01-01T20:13:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/arabasinda-yuksek-sesli-muzik-keyfi-27-bin-tl-ye-mal-oldu-2569960": "2027-01-01T20:09:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/77-barodan-cmk-ucret-tarifesine-ortak-tepki-adalet-avukatin-emegi-yok-sayilarak-tesis-edilemez-2569958": "2027-01-01T20:00:00Z",
+  "https://www.cumhuriyet.com.tr/turkiye/kyk-yurdunda-toplu-zehirlenme-yaklasik-150-ogrenci-etkilendi-2569951": "2027-01-01T19:28:00Z",
+  "https://www.birgun.net/makale/haklarimizin-kagit-uzerinde-olmadigi-bir-gelecek-mumkun-755265": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/2026-nin-ekoloji-bilancosu-memleket-ihalede-halk-nobette-755261": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/trump-yeni-yila-antikomunist-histeriyle-girdi-antikomunist-yasa-yururlukte-755260": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/asrin-vurgununda-tahliye-zinciri-23-kisi-serbest-755258": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/cumhuriyet-tarihine-damga-vuran-buyuk-soygun-saray-dan-borsaya-fon-vurgunu-755257": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/tkdf-nin-2026-raporu-bir-yilda-en-az-390-kadin-hayattan-koparildi-755252": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/2026-kentlerin-talan-yili-oldu-rant-yagma-kusatma-755251": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/emekcinin-zammi-vergiyle-eriyecek-755248": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/bir-yilin-ardindan-mucadele-de-umut-da-bizim-755264": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/talan-duzenine-karsi-birlesik-mucadele-755263": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/2026-hukukun-hizi-dozerin-gucu-755262": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/egitimde-rejim-insasi-abd-nin-maarifi-fuller-in-yeni-turkiye-si-755241": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/emek-dusmani-politikalar-uzayli-istilasindan-hallice-simsek-programinin-2026-bilancosu-755256": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/kitler-doviz-kiskacinda-48-2-milyar-tllik-zarar-755254": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/takvim-degisti-direnis-surdu-vesuvius-iscileri-yeni-yili-emek-obasinda-karsiladi-755250": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/kubanin-affedilmeyen-sucu-755242": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/10-veriyle-2026-yilinda-ekonomi-755239": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/denetim-yoksa-guvenlik-yok-755237": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/yeni-yili-karsilarken-755238": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/hapishaneye-yeni-yil-karti-755236": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/makale/harry-potterin-arkasindaki-imparatorluk-755235": "2027-01-02T02:00:00Z",
+  "https://www.birgun.net/haber/botas-152-daimi-isci-alacak-755253": "2027-01-01T19:45:00Z",
+  "https://www.birgun.net/haber/kuyumcuya-sahte-altin-satmaya-calisirken-yakalanan-3-supheli-tutuklandi-755247": "2027-01-01T18:45:00Z",
+  "https://www.birgun.net/haber/paris-te-4-8-ocak-ta-bazi-okullarin-ve-kampuslerin-yakinlarinda-eylem-yapilmasi-yasaklandi-755245": "2027-01-01T18:42:00Z",
+  "https://www.birgun.net/haber/ingiltere-iran-daki-personelini-geri-cekti-755244": "2027-01-01T18:01:00Z",
+  "https://www.birgun.net/haber/arnavutkoy-de-istinat-duvarina-carpan-otomobilin-surucusu-yasamini-yitirdi-755234": "2027-01-01T17:04:00Z",
+  "https://www.birgun.net/haber/mersinde-sase-numaralari-kazinmis-24-motosiklet-ele-gecirildi-3-kisi-tutuklandi-755233": "2027-01-01T17:01:00Z",
+  "https://www.birgun.net/haber/zelenski-danimarka-basbakani-frederiksen-ile-avrupa-birligi-uyelik-surecini-gorustu-755231": "2027-01-01T16:48:00Z",
+  "https://www.birgun.net/haber/turhan-comez-in-fatma-betul-sayan-kaya-avm-ye-gitti-mi-sorusu-tartisma-yaratti-savcilik-ve-gurlek-yalanladi-755228": "2027-01-01T16:10:00Z",
+  "https://www.birgun.net/haber/antalya-aciklarindaki-4-bin-700-yillik-batik-bbc-nin-yilin-bilimsel-kesifleri-listesinde-755225": "2027-01-01T14:50:00Z",
+  "https://www.birgun.net/makale/aparat-futbolun-hukukla-imtihani-755222": "2027-01-01T14:42:00Z",
+  "https://www.birgun.net/haber/yeni-parti-den-mehmet-simsek-in-2027-beklentilerine-tepki-755220": "2027-01-01T14:11:00Z",
+  "https://www.evrensel.net/haber/6016499/diyarbakir-da-surec-tartismalari-masayi-yikan-iktidardi-demirtas-serbest-birakilmali?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T21:20:00Z",
+  "https://www.evrensel.net/haber/6016502/van-da-kayyim-ve-surec-tartismasi-hukuku-ahmet-ile-abdullah-diye-ayirirsan-olmaz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T21:18:00Z",
+  "https://www.evrensel.net/haber/6016508/1-yilda-156-siyanurlu-maden-projesine-ced-onayi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T21:17:00Z",
+  "https://www.evrensel.net/haber/6016533/botas-152-daimi-isci-alacak-basvurular-ne-zaman-nereden-yapilacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T20:34:00Z",
+  "https://www.evrensel.net/haber/6016532/yeni-partili-murat-emir-den-kopru-zammina-tepki-asgari-ucretin-yuzde-18-i-gitti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T20:30:00Z",
+  "https://www.evrensel.net/haber/6016526/paris-te-4-8-ocak-ta-bazi-okullarin-ve-kampuslerin-yakinlarinda-eylem-yapilmasi-yasaklandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T18:26:00Z",
+  "https://www.evrensel.net/haber/6016525/lubnan-da-hizbullah-protestolarinda-24-guvenlik-gorevlisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T18:13:00Z",
+  "https://www.evrensel.net/haber/6016524/kolombiya-da-askeri-us-yakinlarinda-bombali-arac-saldirisi-2-olu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T17:52:00Z",
+  "https://www.evrensel.net/haber/6016523/iran-da-polis-helikopteriyle-irtibat-kesildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T17:46:00Z",
+  "https://www.evrensel.net/haber/6016522/a-milli-kadin-voleybol-takimi-tum-branslarda-yilin-en-iyi-9-takimi-secildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T17:35:00Z",
+  "https://www.evrensel.net/haber/6016518/unifil-lubnan-dan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T16:41:00Z",
+  "https://www.evrensel.net/haber/6016515/israillilerin-yuzde-70-i-ulkede-ic-catismadan-endise-duyuyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T16:18:00Z",
+  "https://www.evrensel.net/haber/6016512/arnavutkoy-de-otomobil-istinat-duvarina-carpti-2-si-agir-5-kisi-yaralandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T16:01:00Z",
+  "https://www.evrensel.net/haber/6016510/darica-ekmek-ve-gul-den-vesuvius-iscilerine-dayanisma-ziyareti-vesuvius-iscisi-kazaninca-hepimiz-kazanacagiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T15:43:00Z",
+  "https://www.evrensel.net/haber/6016506/birecik-te-ges-projesi-protesto-edildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T15:00:00Z",
+  "https://www.evrensel.net/haber/6016505/spot-elektrik-piyasasinda-yarin-fiyat-3-bin-700-liraya-kadar-cikacak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T14:52:00Z",
+  "https://www.evrensel.net/haber/6016504/spot-dogal-gaz-piyasasinda-islem-hacmi-geriledi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T14:50:00Z",
+  "https://www.evrensel.net/haber/6016503/hakkari-de-hasta-kardan-kapanan-yollarda-branda-ile-ambulansa-tasindi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication": "2027-01-01T14:49:00Z",
+  "https://www.diken.com.tr/hangi-siteler-kac-gundur-erisime-engelli/?utm_source=rss&utm_medium=rss&utm_campaign=hangi-siteler-kac-gundur-erisime-engelli": "2027-01-01T20:44:50Z",
+  "https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/?utm_source=rss&utm_medium=rss&utm_campaign=britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi": "2027-01-01T16:02:32Z",
+  "https://www.karar.com/guncel-haberler/diyarbakirdan-81-il-ve-4-ulkeye-satiyor-90-yerli-uretimle-280-kisiye-2094088": "2027-01-01T23:34:00Z",
+  "https://www.karar.com/dunya-haberleri/new-york-post-trump-yeni-hava-saldirilarina-yesil-isik-yakabilir-2094085": "2027-01-01T21:43:10Z",
+  "https://www.karar.com/guncel-haberler/zamla-bitti-zamla-basladi-2026ya-durdurulamayan-enflasyon-damga-vurdu-2094078": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/teknoloji-haberleri/2027de-neler-olacak-2094079": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/omer-erdem/eski-yillar-yeni-umutlar-meselesi-1610409": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/ismet-berkan/meseleleri-mesele-etmezseniz-ortada-mesele-kalmaz-1610410": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/ali-bayramoglu/dip-akinti-1610411": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/ibrahim-kiras/senin-gercegin-sana-benim-gercegim-bana-1610412": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/aynur-tas/hayali-gercege-donusturme-yili-1610419": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/mustafa-karaalioglu/var-mi-bu-islere-bakacak-biri-1610414": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/salih-cenap-baydar/gunde-bes-ogun-yiyen-dusman-1610415": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/gulay-erdemli/2027de-neler-olacak-1610416": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/osman-sert1/tasada-ve-kivancta-ortak-olamayan-ulke-1610417": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/yazarlar/akif-beki/baretle-smokini-bulusturan-muzecilik-gecesi-1610418": "2027-01-01T21:01:00Z",
+  "https://www.karar.com/teknoloji-haberleri/abdden-kuresel-dijital-guvenlik-uyarisi-taylan-yildizdan-turkiyeye-2094082": "2027-01-01T20:26:47Z",
+  "https://www.karar.com/ekonomi-haberleri/motorinde-indirim-sevinci-kisa-surdu-yilin-ilk-zammi-icin-tarih-2094076": "2027-01-01T16:34:38Z",
+  "https://www.karar.com/guncel-haberler/bbc-yilin-en-onemli-7-bilimsel-kesfini-derledi-ilk-sirada-turkiye-var-2094075": "2027-01-01T16:18:00Z",
+  "https://www.karar.com/guncel-haberler/esaretten-yazdilar-ailelerine-ulasmadi-yillar-sonra-gun-yuzune-cikan-2094074": "2027-01-01T15:54:09Z",
+  "https://www.karar.com/spor-haberleri/psg-kenan-yildizdan-vazgecmiyor-servet-odemeye-hazir-2094073": "2027-01-01T15:27:07Z",
+  "https://www.karar.com/spor-haberleri/besiktasin-yildizina-avrupadan-6-talip-olaitan-ayrilik-kararini-verdi-2094072": "2027-01-01T15:21:40Z",
+  "https://www.karar.com/spor-haberleri/fenerbahceden-balogun-hamlesi-gorusmeler-basladi-2094071": "2027-01-01T14:59:23Z",
+  "https://www.karar.com/spor-haberleri/tanju-colaktan-okan-buruka-dikkat-cekici-sozler-okanin-bu-kadar-basarili-2094070": "2027-01-01T14:57:51Z",
+  "https://www.yenicaggazetesi.com/new-yorkta-kamyonette-patlama-2si-agir-8-yarali-1101017h.htm": "2027-01-01T21:45:00Z",
+  "https://www.yenicaggazetesi.com/nostradamusun-2027-kehanetleri-yeniden-gundemde-trabzon-ve-iran-vurgusu-1101015h.htm": "2027-01-01T21:30:00Z",
+  "https://www.yenicaggazetesi.com/emekliden-caldiniz-1101016h.htm": "2027-01-01T21:19:01Z",
+  "https://www.yenicaggazetesi.com/tc-hakimler-ve-savcilar-kurulu-1100802h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-erzurum-icra-dairesi-1100804h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-bursa-sulh-hukuk-mahkemeleri-satis-memurlugu-1100806h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-mudanya-aile-mahkemesinden-ilan-1100807h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/gelibolu-sulh-hukuk-mahkemesinden-ilan-1100809h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/antalya-27-asliye-ceza-mahkemesi-ilan-1100811h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/antalya-27-asliye-ceza-mahkemesi-ilan-1100812h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/antalya-27-asliye-ceza-mahkemesi-ilan-1100816h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-datca-icra-dairesi-1100817h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-yuksekova-sulh-hukuk-mahkemesi-1100820h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-datca-icra-dairesi-1100823h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-sereflikochisar-2-asliye-hukuk-mahkemesi-1100846h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-ankara-28-asliye-ceza-mahkemesi-1100847h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-bolu-2-sulh-hukuk-mahkemesinden-1100849h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-birecik-3-asliye-hukuk-mahkemesi-1100850h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/bolu-1-aile-mahkemesinden-ilan-1100851h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-birecik-3-asliye-hukuk-mahkemesi-1100852h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/tc-kucukcekmece-icra-dairesi-1100854h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/fon-vurgunu-hangi-mutabakatin-sonucu-1100981h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/2027-birbirimize-iyi-gelelim-1100984h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/kobiler-alarm-veriyor-2027de-kepenk-kapatma-dalgasi-buyuyebilir-1100985h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/don-don-kelebek-1100988h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/o-sesin-yilbasi-gelenegi-bozulmadi-1100991h.htm": "2027-01-01T21:01:00Z",
+  "https://www.yenicaggazetesi.com/otomobilinde-yuksek-sesle-muzik-dinleyen-surucuye-27-bin-tl-ceza-1101013h.htm": "2027-01-01T20:45:20Z",
+  "https://www.yenicaggazetesi.com/bursada-31-yasindaki-genc-evinde-fenalasarak-hayatini-kaybetti-1101011h.htm": "2027-01-01T19:54:17Z",
+  "https://www.yenicaggazetesi.com/balikesirde-arizalanan-balikci-teknesindeki-5-kisi-kurtarildi-1101009h.htm": "2027-01-01T19:43:02Z",
+  "https://www.yenicaggazetesi.com/alkollu-ve-ehliyetsiz-surucuye-319-bin-tl-ceza-cezaevine-giderim-hak-ettim-1101007h.htm": "2027-01-01T19:31:39Z",
+  "https://www.yenicaggazetesi.com/ankarada-yapay-zeka-destekli-trafik-yonetimi-20-kavsakta-devreye-alindi-1101005h.htm": "2027-01-01T19:16:33Z",
+  "https://www.yenicaggazetesi.com/arnavutkoyde-otomobil-istinat-duvarina-carpti-1-olu-4-yarali-1101003h.htm": "2027-01-01T18:57:15Z",
+  "https://www.yenicaggazetesi.com/emre-ozpeynirci-volkswagen-golf-2028de-turkiye-pazarindan-cekilebilir-1101002h.htm": "2027-01-01T18:55:12Z",
+  "https://www.yenicaggazetesi.com/istanbulda-kacak-silah-atolyesine-baskin-103-tabanca-ele-gecirildi-1101000h.htm": "2027-01-01T18:33:06Z",
+  "https://www.yenicaggazetesi.com/cin-deniz-suyundan-aritma-islemi-olmadan-hidrojen-uretmeyi-basardi-1100999h.htm": "2027-01-01T18:27:05Z",
+  "https://www.yenicaggazetesi.com/istanbul-izmir-arasi-otomobille-gidis-donusun-maliyeti-11-bin-tlyi-asti-1100998h.htm": "2027-01-01T18:24:46Z",
+  "https://kisadalga.net/yazar/guzel-olani-gorebilmek-142732": "2027-01-01T21:10:00Z",
+  "https://bianet.org/haber/otelin-tabelasi-degisti-878-iscinin-12-8-milyon-tl-alacagi-odenmeden-kaldi-326859": "2027-01-01T22:30:00Z",
+  "https://bianet.org/haber/avustralya-konut-hakki-nin-gerceklesmesi-baskent-bolgesinde-yasal-yukumluluk-oldu-326858": "2027-01-01T21:53:00Z",
+  "https://bianet.org/haber/2027-cezaevlerine-kurt-mahpuslara-hak-ihlalleriyle-geldi-326856": "2027-01-01T16:43:00Z",
+  "https://bianet.org/haber/fethi-abdullah-30-yil-sonra-ozgurlugune-kavustu-ama-ggm-ye-goturuldu-326855": "2027-01-01T15:50:00Z",
+  "https://bianet.org/haber/ekrem-imamoglu-2027-adil-secim-ve-temiz-sandik-icin-seferberlik-yilidir-326852": "2027-01-01T15:26:00Z",
+  "https://bianet.org/haber/kekova-daki-5-bin-yillik-batik-bbc-nin-2026-nin-en-onemli-bilimsel-gelismeleri-listesinde-326851": "2027-01-01T15:21:00Z",
+  "https://bianet.org/haber/yeni-parti-yeni-yilda-silivri-kapilarinda-yeniden-bir-arada-olacagiz-326829": "2027-01-01T01:17:00Z",
+  "https://serbestiyet.com/featured/ingiltere-tahrandaki-elcilik-personelini-cekti-turkiye-dahil-bes-ulkenin-disisleri-bakanlari-irana-gidiyor-256827/": "2027-01-01T21:00:29Z",
+  "https://serbestiyet.com/featured/new-york-posttan-turkiyede-gecen-nostradamus-kehaneti-trabzonu-isgal-etmek-icin-irandan-gelecek-256823/": "2027-01-01T20:50:30Z"
  }
 }
